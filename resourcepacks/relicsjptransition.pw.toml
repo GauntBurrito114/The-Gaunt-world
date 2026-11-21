@@ -1,0 +1,13 @@
+name = "Relics & Reliquified Artifacts -  Japanese Translation Pack"
+filename = "RelicsReliquified Artifacts_JP_26.5.28.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/cOg36Lzz/versions/doKc7jjO/RelicsReliquified%20Artifacts_JP_26.5.28.zip"
+hash-format = "sha512"
+hash = "f54af1d8f4abe59f7ab8465dad605cf9e8317c5e86ef0ff2272675ba9a3215c101d8e210ecdb9f14ef651b62be7a4d2b804f16ee678dac4df7cfa07920a90385"
+
+[update]
+[update.modrinth]
+mod-id = "cOg36Lzz"
+version = "doKc7jjO"

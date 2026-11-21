@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "B": {
+      "item": "iceandfire:dragonforge_lightning_brick"
+    },
+    "H": {
+      "item": "iceandfire:lightning_dragon_heart"
+    },
+    "I": {
+      "item": "cataclysm:ignitium_ingot"
+    }
+  },
+  "pattern": [
+    "BIB",
+    "BHB",
+    "BBB"
+  ],
+  "result": {
+    "id": "iceandfire:dragonforge_lightning_core_disabled"
+  },
+  "show_notification": true
+}

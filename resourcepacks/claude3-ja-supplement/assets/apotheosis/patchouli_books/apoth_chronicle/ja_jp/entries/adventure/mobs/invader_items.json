@@ -1,0 +1,17 @@
+{
+    "name": "ボスのアイテム",
+    "icon": "minecraft:ender_chest",
+    "category": "apotheosis:adventure/mobs",
+	"flag": "apotheosis:adventure",
+	"sortnum": 2,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Apothicボスはそれぞれ、フルエンチャントの装備に加えて、ちょうど1つの称号付きアイテムを身に着けている。$(p)この称号付きアイテムは倒すと必ずドロップし、レアリティはボスと同じになる。$(p)付いている称号は、通常より強いことが多い。"
+        },
+		{
+			"type": "patchouli:text",
+			"text": "ボスを倒して得られる戦利品はこのアイテムだけだが、それだけの価値はあるだろう。$(p)元の持ち主の形見として、どのアイテムにも名前の前にボスの名前が付く。"
+		}
+	]
+}

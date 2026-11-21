@@ -1,0 +1,4 @@
+{
+  "apothic_attributes:cooldown_reduction": "クールダウン短縮",
+  "apothic_attributes:cooldown_reduction.desc": "発動する能力や効果のクールダウンを短くする。クールダウンには ⌛ の記号が使われる。"
+}

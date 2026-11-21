@@ -1,0 +1,22 @@
+{
+  "item.kubejs.blood_moon_horn": "血月の角笛",
+  "item.kubejs.crimson_eclipse_horn": "紅蝕の角笛",
+  "item.kubejs.blood_moon_shard": "血月の欠片",
+  "item.kubejs.crimson_eclipse_crystal": "紅蝕の結晶",
+  "item.kubejs.crimson_eclipse_pearl": "紅蝕の真珠",
+  "kubejs.blood_moon.already_pending": "すでに角笛は吹かれている。月が昇るのを待て",
+  "kubejs.blood_moon.already_active": "すでに血の月が昇っている",
+  "kubejs.blood_moon.cannot_sleep": "角笛の呼び声が耳から離れず、眠れない……",
+  "kubejs.blood_moon.tooltip.blood_moon_horn": "吹くと次に来る夜に血の月を呼ぶ",
+  "kubejs.blood_moon.tooltip.crimson_eclipse_horn": "吹くと次に来る夜に超血の月を呼ぶ",
+  "kubejs.blood_moon.tooltip.no_sleep": "吹いてから月が沈むまで眠れない",
+  "kubejs.blood_moon.tooltip.blood_moon_shard": "血の月・超血の月の間に倒した敵が落とす",
+  "kubejs.blood_moon.tooltip.crimson_eclipse_crystal": "超血の月の間に倒した敵が落とす",
+  "kubejs.blood_moon.tooltip.uses_shard": "使い道: イグニチウム・カーシウム強化の鍛冶型、レジェンダリーインク、紅蝕の角笛",
+  "kubejs.blood_moon.tooltip.uses_crystal": "使い道: 紅蝕の真珠",
+  "kubejs.blood_moon.tooltip.crimson_eclipse_pearl": "神々の真珠が紅蝕の月の光を吸ったもの。Zenith の芯になる",
+  "kubejs.blood_moon.scheduled.blood_moon.tonight": "角笛が響く……今夜は赤月が昇るだろう。",
+  "kubejs.blood_moon.scheduled.blood_moon.next_night": "角笛が響く……次の夜は赤月が昇るだろう。",
+  "kubejs.blood_moon.scheduled.super_blood_moon.tonight": "角笛が響く……今夜は紅蝕の月が世界を呑み込むだろう。",
+  "kubejs.blood_moon.scheduled.super_blood_moon.next_night": "角笛が響く……次の夜は紅蝕の月が世界を呑み込むだろう。"
+}

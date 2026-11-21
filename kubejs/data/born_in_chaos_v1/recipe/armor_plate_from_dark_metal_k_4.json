@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "born_in_chaos_v1:dark_upgrade"
+  },
+  "base": [
+    {
+      "item": "minecraft:netherite_leggings"
+    },
+    {
+      "item": "twilightforest:yeti_leggings"
+    },
+    {
+      "item": "twilightforest:knightmetal_leggings"
+    },
+    {
+      "item": "aether:valkyrie_leggings"
+    }
+  ],
+  "addition": {
+    "item": "born_in_chaos_v1:armor_plate_from_dark_metal"
+  },
+  "result": {
+    "id": "born_in_chaos_v1:dark_metal_armor_leggings"
+  }
+}

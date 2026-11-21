@@ -1,0 +1,7 @@
+{
+    "name": "ワールドレベル",
+    "description": "あなたが強くなるにつれて、周りの世界もまた強くなっていく。$(p)この章では、Apothicワールドレベルについて、何が変わるのか、どう解放するのか、どう切り替えるのかを解説する。",
+    "icon": "apotheosis:textures/gui/book/summit_icon.png",
+    "flag": "apotheosis:adventure",
+    "parent": "apotheosis:adventure/adventure"
+}

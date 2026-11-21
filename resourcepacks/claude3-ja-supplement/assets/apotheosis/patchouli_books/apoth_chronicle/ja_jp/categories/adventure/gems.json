@@ -1,0 +1,7 @@
+{
+    "name": "ジェムとソケット",
+    "description": "輝く石は、いつだって人の目を引くものだ。$(p)Apothicジェムを探してみよう。称号付きアイテムにソケットすると、さまざまなボーナスを与えてくれるアイテムである。",
+    "icon": "apotheosis:gem",
+	"flag": "apotheosis:adventure",
+	"parent": "apotheosis:adventure/adventure"
+}

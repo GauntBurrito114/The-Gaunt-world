@@ -1,0 +1,28 @@
+{
+    "name": "Apothicボス",
+    "icon": "minecraft:beacon",
+    "category": "apotheosis:adventure/mobs",
+	"flag": "apotheosis:adventure",
+	"sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "奇妙な音、不思議なメッセージ、そして空から降り注ぐ巨大な光の柱……$(p)すべてがApothicボスの襲来を告げている！"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "出現の仕組み",
+			"text": "Apothicボスは、通常Mobがスポーンできる地上に、まれに現れる。$(p)出現すると、大きな音、ステータスメッセージ、ビーコンの光の柱で知らされる。$(p)出現しやすさは、ワールドレベルとディメンションによって変わる。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ボスのレアリティ",
+			"text": "ボスにはそれぞれレアリティがあり、名前と輪郭の色で分かる。$(p)レアリティの高いボスほど強いが、その分良い戦利品を落とす。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "戦利品",
+			"text": "ボスは$(l:apotheosis:adventure/mobs/invader_items)特別な称号付きアイテム$()を必ず落とし、元になったMobの通常の戦利品に加えて、ボーナスの戦利品を落とすこともある。$(p)ジェムを落とす確率も高い。"
+		}
+	]
+}

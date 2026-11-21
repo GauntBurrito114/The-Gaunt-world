@@ -1,0 +1,7 @@
+{
+    "name": "ApothicのMob",
+    "description": "Apotheosisは、ワールドに現れるさまざまな種類のMobを追加する。$(p)この章では、どのようなMobがいて、どこで出会えるのかを解説する。",
+    "icon": "apotheosis:boss_summoner",
+	"flag": "apotheosis:adventure",
+	"parent": "apotheosis:adventure/adventure"
+}

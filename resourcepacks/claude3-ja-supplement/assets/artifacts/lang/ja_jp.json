@@ -1,0 +1,8 @@
+{
+  "artifacts.config.client.showArtifactsOnPlayers.description.0": "装備しているアーティファクトをプレイヤーの見た目に表示するかどうか",
+  "artifacts.config.client.showArtifactsOnPlayers.description.1": "この設定はクライアント側だけのもので、他のプレイヤーからの見え方は変わりません",
+  "artifacts.config.client.showArtifactsOnPlayers.title": "プレイヤーにアーティファクトを表示",
+  "artifacts.config.items.scarf_of_invisibility.hidesEffectParticles.description": "透明化のスカーフが、すべてのステータス効果のパーティクルを出さないようにするかどうか",
+  "artifacts.config.items.scarf_of_invisibility.hidesEffectParticles.title": "効果のパーティクルを隠す",
+  "artifacts.tooltip.ability.damage_immunity.burn_from_stepping": "熱い床によるダメージから身を守ります"
+}

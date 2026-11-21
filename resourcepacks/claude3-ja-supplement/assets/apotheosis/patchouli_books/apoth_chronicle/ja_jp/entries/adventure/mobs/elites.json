@@ -1,0 +1,17 @@
+{
+    "name": "エリート",
+    "icon": "minecraft:skeleton_skull",
+    "category": "apotheosis:adventure/mobs",
+	"flag": "apotheosis:adventure",
+	"sortnum": 3,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "ワールドのあちこちで、名前の付いたMobや強化されたMobを見かけることがある。$(p)それはおそらく$(9)Apothicエリート$()だ。"
+        },
+		{
+			"type": "patchouli:text",
+			"text": "これらのMobは、通常のMobの代わりにランダムで現れる。$(p)Apothicボスのような派手な登場はしないので、油断しないように。$(p)称号付きアイテムを落とすこともある。"
+		}
+	]
+}

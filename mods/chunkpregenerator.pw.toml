@@ -1,0 +1,20 @@
+filename = 'Chunk-Pregenerator-Neoforge-1.21-4.5.4.jar'
+name = 'Chunk-Pregenerator'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Chunk-Pregenerator-Neoforge-1.21-4.5.4'
+
+[download]
+hash = '926745e6657d7206c8d11b1b8a6a42b96d3eed3d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 8748909
+project-id = 267193
+
+[[x-prismlauncher-dependencies]]
+addonId = '898104'
+type = 'REQUIRED'

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "born_in_chaos_v1:dark_upgrade"
+  },
+  "base": [
+    {
+      "item": "minecraft:netherite_chestplate"
+    },
+    {
+      "item": "twilightforest:yeti_chestplate"
+    },
+    {
+      "item": "twilightforest:knightmetal_chestplate"
+    },
+    {
+      "item": "aether:valkyrie_chestplate"
+    }
+  ],
+  "addition": {
+    "item": "born_in_chaos_v1:armor_plate_from_dark_metal"
+  },
+  "result": {
+    "id": "born_in_chaos_v1:dark_metal_armor_chestplate"
+  }
+}

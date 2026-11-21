@@ -1,0 +1,13 @@
+name = "The Zenith Sword"
+filename = "zenith-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ih5wvqRL/versions/2dyYwLYb/zenith-1.1.2.jar"
+hash-format = "sha512"
+hash = "c643aa0972c49394ca34855021cb8c6229b3b5a010cd6fed3dcb879f81da1d1915bf4d42be7b05ba689c75795115f4ebc112345b974202ffea469d37d43484ca"
+
+[update]
+[update.modrinth]
+mod-id = "Ih5wvqRL"
+version = "2dyYwLYb"

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NSN",
+    "#O#",
+    "N#N"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:blaze_powder"
+    },
+    "N": {
+      "item": "minecraft:nether_bricks"
+    },
+    "O": {
+      "item": "minecraft:netherite_upgrade_smithing_template"
+    },
+    "S": {
+      "item": "kubejs:blood_moon_shard"
+    }
+  },
+  "result": {
+    "id": "cataclysm:ignitium_upgrade_smithing_template",
+    "count": 1
+  }
+}

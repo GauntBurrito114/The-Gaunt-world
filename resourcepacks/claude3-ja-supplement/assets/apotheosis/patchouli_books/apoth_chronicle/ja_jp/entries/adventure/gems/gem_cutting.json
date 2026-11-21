@@ -1,0 +1,19 @@
+{
+    "name": "ジェムの加工",
+    "icon": "apotheosis:gem_cutting_table",
+    "category": "apotheosis:adventure/gems",
+	"flag": "apotheosis:adventure",
+	"sortnum": 5,
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+			"recipe": "apotheosis:gem_cutting_table",
+			"text": "$(9)ジェム加工台$()は、$(l:apotheosis:adventure/gems/gems)ジェム$()のアップグレードに使う。$(p)ジェムのアップグレードには通常、$(9)ジェムの粉$()、$(9)レアリティ素材$()、そして同じ純度のジェムがもう1つ必要になる。"
+		},
+		{
+			"title": "アップグレードのコスト",
+            "type": "patchouli:text",
+            "text": "ジェムのアップグレードのコストは、純度が上がるほど高くなる。$(p)強いジェムほど、多くの$(9)ジェムの粉$()と、より上位の$(9)レアリティ素材$()が必要になる。$(p)正確なコストはJEIで確認できる。"
+        }
+	]
+}

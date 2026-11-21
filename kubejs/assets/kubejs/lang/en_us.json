@@ -1,0 +1,22 @@
+{
+  "item.kubejs.blood_moon_horn": "Blood Moon Horn",
+  "item.kubejs.crimson_eclipse_horn": "Crimson Eclipse Horn",
+  "item.kubejs.blood_moon_shard": "Blood Moon Shard",
+  "item.kubejs.crimson_eclipse_crystal": "Crimson Eclipse Crystal",
+  "item.kubejs.crimson_eclipse_pearl": "Crimson Eclipse Pearl",
+  "kubejs.blood_moon.already_pending": "The horn has already been blown. Wait for the moon to rise",
+  "kubejs.blood_moon.already_active": "A blood moon is already in the sky",
+  "kubejs.blood_moon.cannot_sleep": "The horn's call rings in your ears. You cannot sleep...",
+  "kubejs.blood_moon.tooltip.blood_moon_horn": "Blow to summon a Blood Moon on the next night",
+  "kubejs.blood_moon.tooltip.crimson_eclipse_horn": "Blow to summon a Super Blood Moon on the next night",
+  "kubejs.blood_moon.tooltip.no_sleep": "You cannot sleep until the moon sets",
+  "kubejs.blood_moon.tooltip.blood_moon_shard": "Dropped by enemies slain during a Blood Moon or Super Blood Moon",
+  "kubejs.blood_moon.tooltip.crimson_eclipse_crystal": "Dropped by enemies slain during a Super Blood Moon",
+  "kubejs.blood_moon.tooltip.uses_shard": "Used in: Ignitium and Cursium upgrade templates, Legendary Ink, Crimson Eclipse Horn",
+  "kubejs.blood_moon.tooltip.uses_crystal": "Used in: Crimson Eclipse Pearl",
+  "kubejs.blood_moon.tooltip.crimson_eclipse_pearl": "A Godforged Pearl that drank the light of the crimson eclipse. The core of the Zenith",
+  "kubejs.blood_moon.scheduled.blood_moon.tonight": "The horn echoes... Tonight, a red moon will rise.",
+  "kubejs.blood_moon.scheduled.blood_moon.next_night": "The horn echoes... Next night, a red moon will rise.",
+  "kubejs.blood_moon.scheduled.super_blood_moon.tonight": "The horn echoes... Tonight, the crimson eclipse will swallow the world.",
+  "kubejs.blood_moon.scheduled.super_blood_moon.next_night": "The horn echoes... Next night, the crimson eclipse will swallow the world."
+}

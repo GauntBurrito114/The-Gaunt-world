@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "cataclysm:ignitium_ingot"
+  },
+  "base": [
+    {
+      "item": "deeperdarker:warden_leggings"
+    },
+    {
+      "item": "born_in_chaos_v1:dark_metal_armor_leggings"
+    },
+    {
+      "item": "twilightforest:fiery_leggings"
+    }
+  ],
+  "result": {
+    "id": "cataclysm:ignitium_leggings"
+  },
+  "template": {
+    "item": "cataclysm:ignitium_upgrade_smithing_template"
+  }
+}

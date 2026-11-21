@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "deeperdarker:reinforced_echo_shard"
+  },
+  "base": [
+    {
+      "item": "minecraft:netherite_chestplate"
+    },
+    {
+      "item": "twilightforest:yeti_chestplate"
+    },
+    {
+      "item": "twilightforest:knightmetal_chestplate"
+    },
+    {
+      "item": "aether:valkyrie_chestplate"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "deeperdarker:warden_chestplate"
+  },
+  "template": {
+    "item": "deeperdarker:warden_upgrade_smithing_template"
+  }
+}

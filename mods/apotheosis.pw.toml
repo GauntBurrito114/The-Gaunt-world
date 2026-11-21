@@ -1,0 +1,53 @@
+filename = 'Apotheosis-1.21.1-8.8.0.jar'
+name = 'Apotheosis'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21.1-8.8.0'
+
+[download]
+hash = '8ae7848b2a01d407be31f4e3879cb6ec6a10310f1786625dcd5026c350a854ace0fe097388293bdd4f2ce7fe2d44aab007f08475e5c59c7f21de80137b9aa643'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/rqFWfVlz/versions/nEWTeHFF/Apotheosis-1.21.1-8.8.0.jar'
+
+[update.modrinth]
+mod-id = 'rqFWfVlz'
+version = 'nEWTeHFF'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nU0bVIaL'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'pL8MtgqY'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'DfxVkOAO'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'UVtY3ZAC'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'DGaH8Rh0'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'tCkE8p2N'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mH8wdmqr'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nvQzSEkH'
+type = 'OPTIONAL'

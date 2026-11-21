@@ -1,0 +1,17 @@
+{
+    "name": "ボスダンジョン",
+    "icon": "minecraft:spawner",
+    "category": "apotheosis:adventure/mobs",
+	"flag": "apotheosis:adventure",
+	"sortnum": 1,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "大地の奥深く、古代の洞窟には隠された建造物があり、称号の計り知れない力が眠っている。その力を自由に持ち去れるなら嬉しい驚きだが、あいにく$(9)ボススポナー$()に封じられたボスが守っている。"
+        },
+		{
+			"type": "patchouli:text",
+			"text": "地下には、この建造物がいくつかの種類で存在する。どのダンジョンにもボススポナーが1つと、戦利品のチェストがいくつかある。近づくとボススポナーが作動し、ボスが解き放たれる。"
+		}
+	]
+}

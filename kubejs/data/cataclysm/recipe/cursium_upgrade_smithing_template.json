@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#S#",
+    "NON",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:gold_ingot"
+    },
+    "N": {
+      "item": "cataclysm:black_steel_ingot"
+    },
+    "O": {
+      "item": "minecraft:netherite_upgrade_smithing_template"
+    },
+    "S": {
+      "item": "kubejs:blood_moon_shard"
+    }
+  },
+  "result": {
+    "id": "cataclysm:cursium_upgrade_smithing_template",
+    "count": 1
+  }
+}
