@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/aether-common.toml"
+hash = "c392db74660cff3dd0ca1bd9edad6ca34ba03222f3f0806a36c84ea1c465ac46"
+
+[[files]]
+file = "config/curios-common.toml"
+hash = "3e22ea9887e569aed7a8d4a40ab8ccdaf414a39e07aa78183beabb35559dfb22"
+
+[[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
 hash = "eaee2fed8ccba298d572c0098102e214b497dd2f369006494016743c42cd1107"
 
@@ -187,6 +195,16 @@ hash = "1c37915ba8dc7b709da46c261563acb2f9a661eb5b9b18d709b75cb1a340f621"
 [[files]]
 file = "kubejs/startup_scripts/zenith_defaults.js"
 hash = "3c44b0aef0240f20e3f0769011ef981ca23b7f1c2bc680ce4e3cf272bf22ffb3"
+
+[[files]]
+file = "mods/accessories-compat-layer.pw.toml"
+hash = "b77da93300cfb9a239aa33ad731f9672ae3c74d3218aa149df89449962cb8594"
+metafile = true
+
+[[files]]
+file = "mods/accessories.pw.toml"
+hash = "2017362c793d95887d38b3353abb7c77f212175e82ed848296575ea0e466b7d7"
+metafile = true
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
