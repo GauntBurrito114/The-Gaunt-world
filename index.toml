@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/accessories.json5"
+hash = "68e0bb2814e951b50774f93c56cba2c4859ce25a6d5e56e677a86708ffa43343"
+
+[[files]]
 file = "config/aether-common.toml"
 hash = "c392db74660cff3dd0ca1bd9edad6ca34ba03222f3f0806a36c84ea1c465ac46"
 
@@ -392,6 +396,11 @@ hash = "39074dc93296139f29b081165b7b6e3d235b6b185e62a29b809a652a8e07381f"
 metafile = true
 
 [[files]]
+file = "mods/cut-through.pw.toml"
+hash = "4c16ee75d3b04443e96d854eec79344293963e9f4beaaf8e7215023e8ef53b88"
+metafile = true
+
+[[files]]
 file = "mods/data-anchor.pw.toml"
 hash = "64bdeecf2b2217fc22d5237a6bcc3b5f54a4352233040aaa0dbec4e8216f6536"
 metafile = true
@@ -673,7 +682,7 @@ metafile = true
 
 [[files]]
 file = "mods/relics-mod.pw.toml"
-hash = "382069e769283348f1747a238f4181df7672df42ac7032cc9ea153279e39a3d6"
+hash = "98ae27f0381f08ada1be2336d2afc106d8cfa99057e6262556570e5877d9b094"
 metafile = true
 
 [[files]]
