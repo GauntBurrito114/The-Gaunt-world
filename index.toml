@@ -13,6 +13,10 @@ file = "config/curios-common.toml"
 hash = "3e22ea9887e569aed7a8d4a40ab8ccdaf414a39e07aa78183beabb35559dfb22"
 
 [[files]]
+file = "config/sophisticatedinventoryinteractions-client.toml"
+hash = "7084b06f7bb6f98ad91852e6666b8b163cba2b1c683a282c2e936e2598729318"
+
+[[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
 hash = "eaee2fed8ccba298d572c0098102e214b497dd2f369006494016743c42cd1107"
 
@@ -517,7 +521,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "d67acaebfdb4a1b19db01ae3bf6cbd251eeb417cf4dc62dba5075eae20eb2aeb"
+hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
@@ -749,6 +753,10 @@ metafile = true
 file = "mods/sophisticated-storage.pw.toml"
 hash = "9793c029df34ef518f8333563e225d1b683fc5256ca5caf0fbb2fb3bd4d2e3cb"
 metafile = true
+
+[[files]]
+file = "mods/spellbooksyncfix-1.0.0.jar"
+hash = "b813a50b949efaf9ab1d20eafe14c758e0bd5d60cd2ec04fe8c3d6b18b8c3b28"
 
 [[files]]
 file = "mods/structory.pw.toml"
