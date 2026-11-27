@@ -185,6 +185,10 @@ file = "kubejs/data/irons_spellbooks/recipe/alchemist_cauldron/brew_legendary_in
 hash = "1a68f58fe2b364ed1676be6bcd2a72075fcf95d7a2d1ade2329ab1db6e8f4351"
 
 [[files]]
+file = "kubejs/data/minecraft/enchantment/unbreaking.json"
+hash = "7844efe6dc40df55047a7b60bc79382ed27bd46f5ee4be155772e651b9079190"
+
+[[files]]
 file = "kubejs/server_scripts/blood_moon.js"
 hash = "778758e4fcda437bf00c32400a3f8a14759fa5d0509c1d7be1acd5f6bbb797a3"
 
@@ -203,6 +207,10 @@ hash = "45ec3b8c6bab78553b658bc7a98c32ac89334d6f02ab864d02e1c594bd27b61c"
 [[files]]
 file = "kubejs/server_scripts/zenith.js"
 hash = "8daae43d70786e8fbe6b875c03c5bd2683bdccdf3116739844fc0b9ae12ed7ed"
+
+[[files]]
+file = "kubejs/startup_scripts/armor_durability.js"
+hash = "a19be38a5cf9e98703672fef1274e695056b32a2db7220bf43728a7cde760d60"
 
 [[files]]
 file = "kubejs/startup_scripts/blood_moon_items.js"
