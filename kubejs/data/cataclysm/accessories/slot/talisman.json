@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "amount": 0,
+  "operation": "set",
+  "order": 180,
+  "icon": "cataclysm:item/empty_talisman_slot",
+  "validators": [
+    "accessories:tag",
+    "accessories:component"
+  ]
+}

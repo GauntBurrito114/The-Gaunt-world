@@ -10,7 +10,7 @@ hash = "c392db74660cff3dd0ca1bd9edad6ca34ba03222f3f0806a36c84ea1c465ac46"
 
 [[files]]
 file = "config/curios-common.toml"
-hash = "3e22ea9887e569aed7a8d4a40ab8ccdaf414a39e07aa78183beabb35559dfb22"
+hash = "4ce0bd34b13e7ba2848e27791707daa9245a18b62c95b22533c271fad3afc747"
 
 [[files]]
 file = "config/sophisticatedinventoryinteractions-client.toml"
@@ -18,11 +18,11 @@ hash = "7084b06f7bb6f98ad91852e6666b8b163cba2b1c683a282c2e936e2598729318"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "eaee2fed8ccba298d572c0098102e214b497dd2f369006494016743c42cd1107"
+hash = "8bfb1825878def74a05c12ef9d086ba8668deeb0b821ddfd33653bada78eef21"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/ja_jp.json"
-hash = "d9ea2ca802a297acd391120bd76adf3dd0093afaa51af35490db498d08868a41"
+hash = "fbbbae1834c89c8dad78308c73aed4499c64a0d8fee7cfc74b998fb957140a56"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/blood_moon_horn.json"
@@ -89,6 +89,10 @@ file = "kubejs/data/born_in_chaos_v1/recipe/armor_plate_from_dark_metal_k_5.json
 hash = "351fa96f132a370122fa2fe02790f34758299fcf881686bc11ce559a054b30ef"
 
 [[files]]
+file = "kubejs/data/cataclysm/accessories/slot/talisman.json"
+hash = "4c0c702dbb987949dbd33a693bf99f1823a30e2316c9021d9bde3dc9fbf4ec15"
+
+[[files]]
 file = "kubejs/data/cataclysm/recipe/cursium_upgrade_smithing_template.json"
 hash = "06aeb25ac293e433cd4e4835706ce92231644b7e27b290fd2b46209b42599ce2"
 
@@ -127,6 +131,14 @@ hash = "54a3656f6a02de8eb3bf90a151740fc0837608b945b19bcf5c8ae5ff294210bf"
 [[files]]
 file = "kubejs/data/cataclysm/recipe/smithing/ignitium_leggings.json"
 hash = "a3321688441ed35d8ba5ffb2fac57371de232913db8f134d2f990782b5bef76f"
+
+[[files]]
+file = "kubejs/data/curios/tags/item/belt.json"
+hash = "00dd2ae4b2c5efd6d04423ba6adb918535a68199ae5a325f75ab8b2fd26abf4e"
+
+[[files]]
+file = "kubejs/data/curios/tags/item/ring.json"
+hash = "83eebf98ea616ecb40da771fa2d7840caafe187dad00d9688caa26abf708f3ca"
 
 [[files]]
 file = "kubejs/data/deeperdarker/recipe/reinforced_echo_shard.json"
@@ -199,6 +211,10 @@ hash = "15d330e808f6f5b345afa96222b1d0828cc46f8345b34665334e0b80c7c30a17"
 [[files]]
 file = "kubejs/startup_scripts/born_in_chaos_no_flies.js"
 hash = "1c37915ba8dc7b709da46c261563acb2f9a661eb5b9b18d709b75cb1a340f621"
+
+[[files]]
+file = "kubejs/startup_scripts/cataclysm_ring_slot.js"
+hash = "ab72396f03e58af0a24cf931b13b3e4ac78b531fdb895b90c68ad6b801cd2956"
 
 [[files]]
 file = "kubejs/startup_scripts/zenith_defaults.js"
