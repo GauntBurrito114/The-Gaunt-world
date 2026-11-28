@@ -567,6 +567,11 @@ hash = "0b9254a90d65559c886b25c0bad03b7e3f3bc21186b533115e62600e86f2a626"
 metafile = true
 
 [[files]]
+file = "mods/iron-furnaces.pw.toml"
+hash = "cd73757a8c093f490d5c7673ad17f4404622a485234b79dc43efa0e67788d66e"
+metafile = true
+
+[[files]]
 file = "mods/irons-jewelry.pw.toml"
 hash = "7814a67bb5a241361d2456d4e76e148f42fc9957bc06dc8a794ca70f31a2d3c4"
 metafile = true
