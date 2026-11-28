@@ -189,6 +189,10 @@ file = "kubejs/data/irons_spellbooks/recipe/alchemist_cauldron/brew_legendary_in
 hash = "1a68f58fe2b364ed1676be6bcd2a72075fcf95d7a2d1ade2329ab1db6e8f4351"
 
 [[files]]
+file = "kubejs/data/minecraft/enchantment/mending.json"
+hash = "33b7d21fe43ed73a1cdf71167c372f5944f226dae3c0246e76d43302442ca1fd"
+
+[[files]]
 file = "kubejs/data/minecraft/enchantment/unbreaking.json"
 hash = "7844efe6dc40df55047a7b60bc79382ed27bd46f5ee4be155772e651b9079190"
 
