@@ -1,7 +1,7 @@
 {
   "root": {
     "title": "戦士の心得",
-    "description": "最大体力 +2\n攻め続けて捌き続ける。途切れさせないほど強くなる",
+    "description": "最大体力 +2。\n連撃のランク: 攻撃を当て続けるとランク(D→C→B→A→S)が上がり、攻撃力と攻撃速度が上がる(S で +25%・+15%)。3 秒当てないと 1 段下がる。攻撃を受けるとゲージが減る(足りないと 1 段下がる)。上がり方は武器の振りが遅いほど大きい\n攻め続けて捌き続ける。途切れさせないほど強くなる",
     "icon": {
       "type": "item",
       "data": {
@@ -22,17 +22,23 @@
           "value": 2,
           "operation": "addition"
         }
+      },
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "gauntskills.combo_rank"
+        }
       }
     ],
     "cost": 2
   },
   "b0_ability": {
-    "title": "連撃のランク",
-    "description": "攻撃を当て続けるとランク(D→C→B→A→S)が上がり、攻撃力と攻撃速度が上がる(S で +25%・+15%)。3 秒当てないと 1 段下がる。攻撃を受けるとゲージが減る(足りないと 1 段下がる)。上がり方は武器の振りが遅いほど大きい",
+    "title": "闘気の鎧",
+    "description": "近接攻撃で与えたダメージの 10% が黄色いハート(緩衝)として溜まる。上限は 1 ハート + 連撃のランク 1 段ごとに 1 ハート(S で 6 ハート)。3 秒攻撃しないと、毎秒ハート半分ずつ消える",
     "icon": {
       "type": "item",
       "data": {
-        "item": "minecraft:blaze_powder"
+        "item": "minecraft:golden_chestplate"
       }
     },
     "frame": {
@@ -45,7 +51,7 @@
       {
         "type": "puffish_skills:tag",
         "data": {
-          "tag": "gauntskills.combo_rank"
+          "tag": "gauntskills.battle_aura"
         }
       }
     ],
@@ -349,12 +355,12 @@
     "cost": 1
   },
   "b0_tip": {
-    "title": "闘気の鎧",
-    "description": "近接攻撃で与えたダメージの 10% が黄色いハート(緩衝)として溜まる。上限は 1 ハート + 連撃のランク 1 段ごとに 1 ハート(S で 6 ハート)。3 秒攻撃しないと、毎秒ハート半分ずつ消える",
+    "title": "奥義",
+    "description": "連撃のランクが S のとき、しゃがみながら攻撃を当てると S を使って大技を放つ。周り 4 ブロックの敵に、与えたダメージの 250% を与えて吹き飛ばす。ランクは A に下がる",
     "icon": {
       "type": "item",
       "data": {
-        "item": "minecraft:golden_chestplate"
+        "item": "minecraft:mace"
       }
     },
     "frame": {
@@ -367,7 +373,7 @@
       {
         "type": "puffish_skills:tag",
         "data": {
-          "tag": "gauntskills.battle_aura"
+          "tag": "gauntskills.ougi"
         }
       }
     ],
@@ -697,7 +703,7 @@
   },
   "b1_tip": {
     "title": "武器投げ",
-    "description": "【キー: 操作設定の「能力の発動」】持っている武器を投げつけ、当たった敵を貫いて手元へ戻る。戻るまで武器は使えない。待ち時間 12 秒",
+    "description": "【キー: 操作設定の「能力の発動」】持っている武器を投げつけ(約 26 ブロック)、当たった敵を貫いて手元へ戻る。行きと帰りの両方で当たる。戻る前でも攻撃できる。待ち時間 12 秒",
     "icon": {
       "type": "item",
       "data": {
@@ -1043,12 +1049,12 @@
     "cost": 1
   },
   "b2_tip": {
-    "title": "渇きの極み",
-    "description": "ライフスティール +2%、攻撃速度 +5%",
+    "title": "不屈",
+    "description": "倒れるほどのダメージを受けても、トーテムのように踏みとどまる(体力 30% で復帰、再生 II 5 秒・耐性 II 3 秒)。5 分に 1 回。不死のトーテムを持っていれば、そちらが先に使われる",
     "icon": {
       "type": "item",
       "data": {
-        "item": "minecraft:nether_star"
+        "item": "minecraft:totem_of_undying"
       }
     },
     "frame": {
@@ -1059,19 +1065,9 @@
     },
     "rewards": [
       {
-        "type": "puffish_skills:attribute",
+        "type": "puffish_skills:tag",
         "data": {
-          "attribute": "apothic_attributes:life_steal",
-          "value": 0.02,
-          "operation": "addition"
-        }
-      },
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:generic.attack_speed",
-          "value": 0.05,
-          "operation": "multiply_base"
+          "tag": "gauntskills.last_stand"
         }
       }
     ],
