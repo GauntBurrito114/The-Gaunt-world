@@ -262,7 +262,7 @@ hash = "6cf44f431d2aac412a219b765562538542cdbfac677c8e171eecbc6f5bf75ca2"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mage/definitions.json"
-hash = "4fa37f9308f90048d2ad9c951e6e1e85b0ff18d31b03b3d892911f58e5c9d553"
+hash = "1bba3ae148dfc9adfa6f81711e0f64e7f0a0efac37ee9ead08752f3820d14533"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mage/experience.json"
@@ -685,7 +685,7 @@ metafile = true
 
 [[files]]
 file = "mods/gauntabilities-1.0.0.jar"
-hash = "98327f5eaf43992517ff7de8f801b2c3fb89ed97a53adf7fa8f8a90166f80cf7"
+hash = "5ea7ce9da468a5b4495faef62f046474eec8d6efddc302432d2c7a2e40e7afa0"
 
 [[files]]
 file = "mods/geckolib.pw.toml"
