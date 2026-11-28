@@ -302,7 +302,7 @@ hash = "6cf44f431d2aac412a219b765562538542cdbfac677c8e171eecbc6f5bf75ca2"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/warrior/definitions.json"
-hash = "a608166138bc8b8bd09119807e513daa7574c869d2d267a863a76bfb501971b9"
+hash = "87ab668553d4bb3f632e15499c0c08ab101ce3de6e579de735ba703c88d173ef"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/warrior/experience.json"
@@ -689,7 +689,7 @@ metafile = true
 
 [[files]]
 file = "mods/gauntabilities-1.0.0.jar"
-hash = "4d877417b7351f3be0799214616593ff2e5797a9dd21282d90d94367ba292ba2"
+hash = "f54fb1e8c14ebea56f7464dcef3eac6ca4842dbb3e0f1fa6f69988c56e122a2b"
 
 [[files]]
 file = "mods/geckolib.pw.toml"
