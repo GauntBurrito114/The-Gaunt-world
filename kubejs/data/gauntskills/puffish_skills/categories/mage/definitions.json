@@ -375,7 +375,7 @@
   },
   "b1_ability": {
     "title": "魂の還流",
-    "description": "近く(16 ブロック)で敵が倒れると、マナが回復し(敵の最大体力の 20%)、呪文の待ち時間がそれぞれ 3% 縮む",
+    "description": "近く(16 ブロック)で敵が倒れると、マナが回復し(敵の最大体力の 20%)、呪文の待ち時間が 0.5 秒縮む",
     "icon": {
       "type": "item",
       "data": {
@@ -746,7 +746,7 @@
     "cost": 2
   },
   "b2_l0_0": {
-    "title": "クールダウンの短縮 +1%",
+    "title": "クールダウンの短縮 +3%",
     "description": "護りの枝",
     "icon": {
       "type": "item",
@@ -765,7 +765,7 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "irons_spellbooks:cooldown_reduction",
-          "value": 0.01,
+          "value": 0.03,
           "operation": "addition"
         }
       }
@@ -773,7 +773,7 @@
     "cost": 1
   },
   "b2_l0_1": {
-    "title": "クールダウンの短縮 +1%",
+    "title": "クールダウンの短縮 +3%",
     "description": "護りの枝",
     "icon": {
       "type": "item",
@@ -792,7 +792,7 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "irons_spellbooks:cooldown_reduction",
-          "value": 0.01,
+          "value": 0.03,
           "operation": "addition"
         }
       }
@@ -800,7 +800,7 @@
     "cost": 1
   },
   "b2_l0_2": {
-    "title": "クールダウンの短縮 +1%",
+    "title": "クールダウンの短縮 +3%",
     "description": "護りの枝",
     "icon": {
       "type": "item",
@@ -819,7 +819,7 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "irons_spellbooks:cooldown_reduction",
-          "value": 0.01,
+          "value": 0.03,
           "operation": "addition"
         }
       }
@@ -827,7 +827,7 @@
     "cost": 1
   },
   "b2_l0_3": {
-    "title": "クールダウンの短縮 +1%",
+    "title": "クールダウンの短縮 +3%",
     "description": "護りの枝",
     "icon": {
       "type": "item",
@@ -846,7 +846,7 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "irons_spellbooks:cooldown_reduction",
-          "value": 0.01,
+          "value": 0.03,
           "operation": "addition"
         }
       }
@@ -854,7 +854,7 @@
     "cost": 1
   },
   "b2_l0_4": {
-    "title": "クールダウンの短縮 +1%",
+    "title": "クールダウンの短縮 +3%",
     "description": "護りの枝",
     "icon": {
       "type": "item",
@@ -873,7 +873,7 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "irons_spellbooks:cooldown_reduction",
-          "value": 0.01,
+          "value": 0.03,
           "operation": "addition"
         }
       }
@@ -881,7 +881,7 @@
     "cost": 1
   },
   "b2_l0_5": {
-    "title": "クールダウンの短縮 +1%",
+    "title": "クールダウンの短縮 +3%",
     "description": "護りの枝",
     "icon": {
       "type": "item",
@@ -900,7 +900,7 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "irons_spellbooks:cooldown_reduction",
-          "value": 0.01,
+          "value": 0.03,
           "operation": "addition"
         }
       }
