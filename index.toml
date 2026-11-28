@@ -9,6 +9,10 @@ file = "config/aether-common.toml"
 hash = "c392db74660cff3dd0ca1bd9edad6ca34ba03222f3f0806a36c84ea1c465ac46"
 
 [[files]]
+file = "config/apotheosis/enchantments.cfg"
+hash = "eaa8452060923ecd605b826db761c3882251b2ce84ba095805d7e1fba700bf32"
+
+[[files]]
 file = "config/curios-common.toml"
 hash = "4ce0bd34b13e7ba2848e27791707daa9245a18b62c95b22533c271fad3afc747"
 
