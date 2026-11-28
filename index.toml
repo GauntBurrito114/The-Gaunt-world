@@ -262,7 +262,7 @@ hash = "6cf44f431d2aac412a219b765562538542cdbfac677c8e171eecbc6f5bf75ca2"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mage/definitions.json"
-hash = "1bba3ae148dfc9adfa6f81711e0f64e7f0a0efac37ee9ead08752f3820d14533"
+hash = "1d549928eee5d03a940003bb2c8b37cd1c69de09da5230b9e10140b06a2ac9ae"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mage/experience.json"
@@ -351,6 +351,10 @@ hash = "778758e4fcda437bf00c32400a3f8a14759fa5d0509c1d7be1acd5f6bbb797a3"
 [[files]]
 file = "kubejs/server_scripts/born_in_chaos_no_flies.js"
 hash = "3a22e786184d883c1169a5a3ef0a37929b9a8ea1a06d882f9fe234549c9e5f07"
+
+[[files]]
+file = "kubejs/server_scripts/class_command.js"
+hash = "8ef6ba196cdd52db2d8e011696b7f9d71e7b438ecf168e48b6cc4f1cf1ecf52b"
 
 [[files]]
 file = "kubejs/server_scripts/mob_level_command.js"
@@ -685,7 +689,7 @@ metafile = true
 
 [[files]]
 file = "mods/gauntabilities-1.0.0.jar"
-hash = "5ea7ce9da468a5b4495faef62f046474eec8d6efddc302432d2c7a2e40e7afa0"
+hash = "f1346c9d95f31f1b3381d9e4089aa44edb3a864afc59b76618b1c86b76d751ce"
 
 [[files]]
 file = "mods/geckolib.pw.toml"
