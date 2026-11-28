@@ -9,6 +9,10 @@ file = "config/aether-common.toml"
 hash = "c392db74660cff3dd0ca1bd9edad6ca34ba03222f3f0806a36c84ea1c465ac46"
 
 [[files]]
+file = "config/apotheosis/apothic_attributes.cfg"
+hash = "5534a5e37d4db043386aa7f9167dcf3f1efe8c71f2022c65bfab20d9ac6a3c48"
+
+[[files]]
 file = "config/apotheosis/enchantments.cfg"
 hash = "eaa8452060923ecd605b826db761c3882251b2ce84ba095805d7e1fba700bf32"
 
@@ -320,6 +324,10 @@ metafile = true
 file = "mods/attributes.pw.toml"
 hash = "139e203c58f0888977fd21084e21ac7c357de2f989da4de0f90d9fad9cba7294"
 metafile = true
+
+[[files]]
+file = "mods/attrunify-1.0.0.jar"
+hash = "53f56d95b94ed87d4eb6ca367004b6c0a636754c680fa4b82ca7288ed3a791f6"
 
 [[files]]
 file = "mods/azurelib.pw.toml"
