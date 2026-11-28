@@ -1,0 +1,13 @@
+{
+  "title": "採掘",
+  "description": "全員が育てられる生活のツリー",
+  "extra_description": "経験値: ツルハシで掘れるブロック 0.5、鉱石 8",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:iron_pickaxe"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/stone.png",
+  "unlocked_by_default": true
+}

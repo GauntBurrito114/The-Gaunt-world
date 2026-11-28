@@ -1,0 +1,13 @@
+{
+  "title": "探索",
+  "description": "全員が育てられる生活のツリー",
+  "extra_description": "経験値: 歩いた・走った・泳いだ距離(100 m で 5、エリトラは 3 割)",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:compass"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/adventure.png",
+  "unlocked_by_default": true
+}

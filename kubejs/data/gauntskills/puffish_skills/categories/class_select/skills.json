@@ -1,0 +1,20 @@
+{
+  "warrior_0": {
+    "definition": "warrior",
+    "x": -60,
+    "y": 0,
+    "root": true
+  },
+  "archer_1": {
+    "definition": "archer",
+    "x": 0,
+    "y": 0,
+    "root": true
+  },
+  "mage_2": {
+    "definition": "mage",
+    "x": 60,
+    "y": 0,
+    "root": true
+  }
+}

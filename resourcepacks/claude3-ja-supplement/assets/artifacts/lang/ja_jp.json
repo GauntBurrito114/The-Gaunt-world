@@ -4,5 +4,6 @@
   "artifacts.config.client.showArtifactsOnPlayers.title": "プレイヤーにアーティファクトを表示",
   "artifacts.config.items.scarf_of_invisibility.hidesEffectParticles.description": "透明化のスカーフが、すべてのステータス効果のパーティクルを出さないようにするかどうか",
   "artifacts.config.items.scarf_of_invisibility.hidesEffectParticles.title": "効果のパーティクルを隠す",
-  "artifacts.tooltip.ability.damage_immunity.burn_from_stepping": "熱い床によるダメージから身を守ります"
+  "artifacts.tooltip.ability.damage_immunity.burn_from_stepping": "熱い床によるダメージから身を守ります",
+  "player.entity_experience": "エンティティ経験値(→ 経験値取得倍率)"
 }

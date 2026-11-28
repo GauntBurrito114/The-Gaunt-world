@@ -1,4 +1,9 @@
 {
   "apothic_attributes:cooldown_reduction": "クールダウン短縮",
-  "apothic_attributes:cooldown_reduction.desc": "発動する能力や効果のクールダウンを短くする。クールダウンには ⌛ の記号が使われる。"
+  "apothic_attributes:cooldown_reduction.desc": "発動する能力や効果のクールダウンを短くする。クールダウンには ⌛ の記号が使われる。",
+  "apothic_attributes:armor_pierce": "防御力貫通",
+  "apothic_attributes:armor_shred": "防御力破壊",
+  "apothic_attributes:projectile_damage": "飛び道具ダメージ倍率(矢を含む)",
+  "apothic_attributes:projectile_damage.desc": "自身が放つすべての飛び道具のダメージの増加率。矢やトライデントも含む",
+  "apothic_attributes:arrow_damage": "矢ダメージ倍率(→ 飛び道具ダメージ倍率)"
 }

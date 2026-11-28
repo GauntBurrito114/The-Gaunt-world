@@ -1,0 +1,6 @@
+{
+  "gui.sophisticatedbackpacks.status.mob_catcher_mobs_need_advanced": "捕獲中のモブには、モブ捕獲機能・改が必要です",
+  "gui.sophisticatedbackpacks.status.mob_catcher_no_space": "%s×%sのまとまった空きスロットがありません",
+  "gui.sophisticatedbackpacks.status.mob_catcher_passengers_blocked": "何かを乗せている、または何かに乗っているモブは捕獲できません",
+  "gui.sophisticatedbackpacks.status.mob_catcher_too_large": "このモブには%sスロットが必要ですが、この捕獲機能の上限は%sスロットです"
+}

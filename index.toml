@@ -177,6 +177,150 @@ file = "kubejs/data/enhancedcelestials/enhancedcelestials/lunar/event/super_bloo
 hash = "d989e5ae9cca1d94d6bd5da90729007a888cc5101466b5b0a202301a5dcb2098"
 
 [[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/archer/category.json"
+hash = "06a5862cd84795fa77e18c4e81789d9b5b07fa7138e7d25ea6d4df0980dbecb2"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/archer/connections.json"
+hash = "6cf44f431d2aac412a219b765562538542cdbfac677c8e171eecbc6f5bf75ca2"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/archer/definitions.json"
+hash = "2c1b6ee8ddf5cd925ece3e8445ba5ebc90816951c269dcd7ad11e9844af5f8a1"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/archer/experience.json"
+hash = "786b58b01ee1a2569b19b21ea6181d8de0bcc9400a53f23f98aac8b9592ee5b8"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/archer/skills.json"
+hash = "aefcac0967db87ec18ab4cb7d5d6f466410ebf90f6d93b6d32cb72c3c7c1db9f"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/class_select/category.json"
+hash = "d97c30726da869ce2edae86fd06cfe9e6908f8fde4021cad81fbc43a03a5b58c"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/class_select/connections.json"
+hash = "37f16fddf288583b00abc513a8a74b0d9a5cf9503b2a1bb885cb35ceb971d44d"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/class_select/definitions.json"
+hash = "6c9ef5bd0a55a42c88db1cd3848b4129e6289a2843a15eaf686a6cac109b28fd"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/class_select/skills.json"
+hash = "a7bd4e2cf4b83ad3da21ab622dc59f57ec2b484e0029236b7c85d6882cc01d76"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/exploration/category.json"
+hash = "0d79d9c217ea4414c09be104904a2bcb1f075ea6cf60e1dc8711f0acea3375b4"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/exploration/connections.json"
+hash = "cb1c59684ae8f56e92cc0f76a9bb8ad8917de0163bfaacef6e71e7e9fc9bc659"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/exploration/definitions.json"
+hash = "3a97e938d2647a1d5a193b4cd520b4d200df8a6c409823cdee7fe3caab5216da"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/exploration/experience.json"
+hash = "f7e80b873bb2cf53854fdc2d98471ea4ecdd8f82b65c529535c1b8c44fcc4434"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/exploration/skills.json"
+hash = "991c35635333b8c7f8401630c694e7d3a6965f346597d2c7728f96d4e2c47413"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/forestry/category.json"
+hash = "ce49d33e5b4b7a26b12e14ae598db58d6c17857a952619d59066295b9ecb69ee"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/forestry/connections.json"
+hash = "3bda84ac84fc657ed0b2e6059b2a4f3e3230fe3fe4409cce72af8f77c0b3d1f0"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/forestry/definitions.json"
+hash = "527a23ba24f69f3df6cb2266a9aebb30e78e65e972235d54158b26f48436f2c9"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/forestry/experience.json"
+hash = "ee35fef1aadd4dcde597efd9c5656e8b690850fcf8d87029822577d4740d590c"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/forestry/skills.json"
+hash = "21dbf209aaa3be6f7e7b0d0986dce789f4be31f035fd52a0d3ba9ae59f8339b0"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/mage/category.json"
+hash = "33e22392288d6e7b373f67560d47db3973d2008f91599765f1423ede38a6174d"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/mage/connections.json"
+hash = "6cf44f431d2aac412a219b765562538542cdbfac677c8e171eecbc6f5bf75ca2"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/mage/definitions.json"
+hash = "ee06f09418039a54852e3e893ac38c99d534e401073b7bb616d0e0957d6b6cc7"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/mage/experience.json"
+hash = "f827c5de10705827eef0e1898635ea5f51949ed5c3e04a9ba6bfedf7c5bca704"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/mage/skills.json"
+hash = "aefcac0967db87ec18ab4cb7d5d6f466410ebf90f6d93b6d32cb72c3c7c1db9f"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/mining/category.json"
+hash = "9b306a76e9d4b6f89a5f72870bcbc8ab63dcf015632c056a657456b8dd1e2b17"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/mining/connections.json"
+hash = "dbf1fa8cc057e74121f98fbb52bb45573822ba89400d3b892dfb510c9b32f760"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/mining/definitions.json"
+hash = "126c05f549b92832546f8efa00c9afa1077896d2f6ebd66f911ed6f5e99cd0d9"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/mining/experience.json"
+hash = "2cf4be741c253e946f9a9f0d2d3019753e5c54c6edf65db47e935b595afa9199"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/mining/skills.json"
+hash = "64fbfd4b4d45d389718a70db050fa43d7ef15e8abc8951bf927fabb255c00683"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/warrior/category.json"
+hash = "4310cdb4c056088d697116c0dd5f6c56d9c4fb472fb7c2493acd617da66649c6"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/warrior/connections.json"
+hash = "6cf44f431d2aac412a219b765562538542cdbfac677c8e171eecbc6f5bf75ca2"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/warrior/definitions.json"
+hash = "86b0cceee86ae924f26b0015e70234b053497be8a5fd0166d5f7708bedf78f99"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/warrior/experience.json"
+hash = "f02c690717757947e0d083035248b7e23eb3ad6495622d5559ac729c302d9cb2"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/categories/warrior/skills.json"
+hash = "aefcac0967db87ec18ab4cb7d5d6f466410ebf90f6d93b6d32cb72c3c7c1db9f"
+
+[[files]]
+file = "kubejs/data/gauntskills/puffish_skills/config.json"
+hash = "dc40982bc0a5085157abbf8440a4eebc8c1e6b3729ea7f419416632b57f7b328"
+
+[[files]]
+file = "kubejs/data/gauntskills/tags/damage_type/ars_spell.json"
+hash = "57145e498a27371d2ea7902c95de619dcd6e159d218a7f3f4a8696c190987475"
+
+[[files]]
 file = "kubejs/data/iceandfire/recipe/dragonforge_fire_core_disabled.json"
 hash = "8ead98f45929b589bbbf028c3106b11f682d1438e62b5867debb3a2dfe3e3a7b"
 
@@ -540,6 +684,10 @@ hash = "320810701022098a72aec7b907adba156bd2615aeb0c30576d7f46c1abe0325c"
 metafile = true
 
 [[files]]
+file = "mods/gauntabilities-1.0.0.jar"
+hash = "98327f5eaf43992517ff7de8f801b2c3fb89ed97a53adf7fa8f8a90166f80cf7"
+
+[[files]]
 file = "mods/geckolib.pw.toml"
 hash = "7b394aa3e05b8d4e45b60a6a9883b192e3bbfca61cf95e7135d7d891438e3a6f"
 metafile = true
@@ -722,6 +870,11 @@ metafile = true
 [[files]]
 file = "mods/playeranimator.pw.toml"
 hash = "1f4af0a0979005da848569d5b3f888d97d85ff38f0b9fb4e39c80ace9bd5ca6c"
+metafile = true
+
+[[files]]
+file = "mods/pufferfishs-unofficial-additions.pw.toml"
+hash = "3a37a1911cee7925936f8720012eb00bcf4fbae5771a0869e4ce61e405eac91b"
 metafile = true
 
 [[files]]
@@ -946,6 +1099,10 @@ file = "resourcepacks/artifacts-neoforge-13.2.1_Japanese_Language_Pack_mine-tech
 hash = "d91296d19fa60f85dab51e1ab41c686cfaba815f9dbd94f558a3695d347b34f9"
 
 [[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/aces_spell_utils/lang/ja_jp.json"
+hash = "0338292ce91a34bd7a24a4fa233f97f74f4f2222456d32c8b57fe604cc9bbcd0"
+
+[[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/apotheosis/lang/ja_jp.json"
 hash = "ddd970243d99ad036ac3e23d47b7de7d1754495bbd602c117bcfe02ef45d35e9"
 
@@ -1007,7 +1164,7 @@ hash = "d5b319cfbb70421ee3ff4d20ba56cc4b7a71b8e121233a0c14364458a76b2215"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/apothic_attributes/lang/ja_jp.json"
-hash = "f020a16d08280dee7fde0b860a882ba6c762b9cc0bd9469e659b0eb54b3eee5e"
+hash = "6af52ebb872c24dcf31d055545c4aea92f2b76ce2f7122a9766e7419c01e35e2"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/apothic_enchanting/lang/ja_jp.json"
@@ -1019,19 +1176,43 @@ hash = "f75a6c501e2720b8ea0a11775a42622e04f98174b7302f0b98ad8dbe37489151"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/ars_nouveau/lang/ja_jp.json"
-hash = "387257db17426ddf885195b13486c60955fde27f89114cc650f227175668a79a"
+hash = "6bd839a4b4e62b2a0a022ffee1e62673a8c5b5c4a6ced269440e5fca7cf845a8"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/artifacts/lang/ja_jp.json"
-hash = "60a28aa9cdf35666ad93fe60d0da62bbde01142876378968adcf3356373801a5"
+hash = "4fdfd02b96e7ccf390f92b7872965007612debb75f4bcdee1c8308ee5f778343"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/born_in_chaos_v1/lang/ja_jp.json"
 hash = "8bafc76afd260858f031556f4b50d36e93408574b3e0a2f635e3323264f80376"
 
 [[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/cataclysm/lang/ja_jp.json"
+hash = "9eb16e34b493b054f62442fecab601d34f2606702edf779e93249381660a9c9b"
+
+[[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/cataclysm_spellbooks/lang/ja_jp.json"
+hash = "8e4e447056050b05520063d90c3c0296e39466dd21bed473530c16d0240087ed"
+
+[[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/ftbultimine/lang/ja_jp.json"
+hash = "5081e6cce31a811ac133b220dd6a9d58049cb88d8a35597383b6ca3cc52e1926"
+
+[[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/irons_apothic/lang/ja_jp.json"
 hash = "6ae79e82c14ceb4dd276616c18b9688b707b63adb0f6af4aa8632b067329f4c7"
+
+[[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/irons_lib/lang/ja_jp.json"
+hash = "2e840fd91e679b93d9daad83e22381d3bebe2c50f1ec524d8a09c55cedc13a47"
+
+[[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/irons_spellbooks/lang/ja_jp.json"
+hash = "575b59c21cc5dbbd964b7c40522b1a159297ecdfc3e27e93c74d28c9c3cf98fd"
+
+[[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/minecraft/lang/ja_jp.json"
+hash = "bd0505c48e129559c943ddfc141ecc4983d13ec0ecad114956a957600254652c"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/placebo/lang/ja_jp.json"
@@ -1039,11 +1220,15 @@ hash = "770c427f2ebe2a7f63d99f43f281688c78f456fcb7d3b6b0d516c174f39d7767"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/simplyswords/lang/ja_jp.json"
-hash = "7316e6691777cbc790b32bf6bb84cd02a652dc3ea4425cc325f205d43c45d890"
+hash = "ad175e33a7b167ecb26d66b0e281d1a4fa63a6b972ba528307117e4400544bf4"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/simplytooltips/lang/ja_jp.json"
 hash = "8e984d694db3d7b774819d9fd7ca7b7f98a057af8edc4e3155f23261731df7f9"
+
+[[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/sophisticatedbackpacks/lang/ja_jp.json"
+hash = "0948b12f701c9a8755542af57b3fa8df84e3337b091910d9ab44d4dff2399100"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/xaerobetterpvp/lang/ja_jp.json"

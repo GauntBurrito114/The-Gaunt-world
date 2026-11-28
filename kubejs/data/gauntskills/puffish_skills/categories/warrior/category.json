@@ -1,0 +1,13 @@
+{
+  "title": "戦士",
+  "description": "攻め続けて捌き続ける。途切れさせないほど強くなる",
+  "extra_description": "経験値: 近接攻撃で与えたダメージで経験値が入る(1 発 40 まで)\n短所(職業を選んだ時点で付く): 飛び道具ダメージ −20%、魔法威力 −20%",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:iron_sword"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/nether.png",
+  "unlocked_by_default": false
+}

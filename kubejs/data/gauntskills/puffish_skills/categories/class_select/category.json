@@ -1,0 +1,14 @@
+{
+  "title": "職業選び",
+  "description": "職業を 1 つ選ぶと、その職業のツリーが開く",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:lectern"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/stone.png",
+  "unlocked_by_default": true,
+  "exclusive_root": true,
+  "starting_points": 1
+}

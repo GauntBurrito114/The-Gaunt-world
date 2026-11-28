@@ -1,0 +1,13 @@
+{
+  "title": "伐採・農業",
+  "description": "全員が育てられる生活のツリー",
+  "extra_description": "経験値: 原木 2、作物の収穫 1〜3、釣り 3",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:iron_axe"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/adventure.png",
+  "unlocked_by_default": true
+}

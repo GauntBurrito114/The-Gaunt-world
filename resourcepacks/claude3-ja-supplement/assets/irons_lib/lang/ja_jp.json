@@ -1,0 +1,16 @@
+{
+  "attribute.name.irons_lib.armor_pierce": "防御力貫通",
+  "attribute.name.irons_lib.armor_pierce.desc": "対象の防御力をこの数値だけ無視する",
+  "attribute.name.irons_lib.arrow_damage": "矢ダメージ倍率(→ 飛び道具ダメージ倍率)",
+  "attribute.name.irons_lib.arrow_damage.desc": "矢のような飛び道具のダメージを割合で上げる",
+  "attribute.name.irons_lib.crit_damage": "クリティカルダメージ",
+  "attribute.name.irons_lib.crit_damage.desc": "クリティカルヒットの倍率を割合で上げる",
+  "attribute.name.irons_lib.dodge_chance": "回避率",
+  "attribute.name.irons_lib.dodge_chance.desc": "受けるダメージを一定の確率で無効にする",
+  "attribute.name.irons_lib.experience_gained": "経験値取得倍率",
+  "attribute.name.irons_lib.experience_gained.desc": "Mob やブロックから得られる経験値を割合で増やす",
+  "attribute.name.irons_lib.healing_received": "回復効率",
+  "attribute.name.irons_lib.healing_received.desc": "受ける回復量を割合で増やす",
+  "attribute.name.irons_lib.mining_speed": "採掘速度",
+  "attribute.name.irons_lib.mining_speed.desc": "採掘速度を割合で上げる"
+}

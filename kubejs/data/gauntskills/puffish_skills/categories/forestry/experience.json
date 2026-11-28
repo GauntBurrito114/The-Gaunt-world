@@ -1,0 +1,61 @@
+{
+  "level_limit": 20,
+  "experience_per_level": {
+    "type": "expression",
+    "data": {
+      "expression": "30 + 20 * level"
+    }
+  },
+  "sources": [
+    {
+      "type": "puffish_skills:mine_block",
+      "data": {
+        "variables": {
+          "log": {
+            "operations": [
+              {
+                "type": "get_mined_block_state"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "block": "#minecraft:logs"
+                }
+              },
+              {
+                "type": "switch",
+                "data": {
+                  "true": 1,
+                  "false": 0
+                }
+              }
+            ]
+          }
+        },
+        "experience": "log * 2"
+      }
+    },
+    {
+      "type": "pufferfish_unofficial_additions:harvest_crops",
+      "data": {
+        "variables": {
+          "crops": {
+            "operations": [
+              {
+                "type": "dropped_crops"
+              }
+            ]
+          }
+        },
+        "experience": "min(crops, 3)"
+      }
+    },
+    {
+      "type": "pufferfish_unofficial_additions:fishing",
+      "data": {
+        "variables": {},
+        "experience": "3"
+      }
+    }
+  ]
+}

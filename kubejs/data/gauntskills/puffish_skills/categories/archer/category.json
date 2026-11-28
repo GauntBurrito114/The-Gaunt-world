@@ -1,0 +1,13 @@
+{
+  "title": "弓使い",
+  "description": "じっくり引き絞った一矢で、群れごと崩す",
+  "extra_description": "経験値: 飛び道具で与えたダメージで経験値が入る(1 発 40 まで)\n短所(職業を選んだ時点で付く): 攻撃力 −20%、魔法威力 −20%",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:bow"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/husbandry.png",
+  "unlocked_by_default": false
+}

@@ -1,0 +1,72 @@
+{
+  "level_limit": 50,
+  "experience_per_level": {
+    "type": "expression",
+    "data": {
+      "expression": "50 + 45 * level"
+    }
+  },
+  "sources": [
+    {
+      "type": "puffish_skills:deal_damage",
+      "data": {
+        "variables": {
+          "ok": {
+            "operations": [
+              {
+                "type": "get_damage_source"
+              },
+              {
+                "type": "get_type"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "damage_type": "minecraft:player_attack"
+                }
+              },
+              {
+                "type": "switch",
+                "data": {
+                  "true": 1,
+                  "false": 0
+                }
+              }
+            ]
+          },
+          "dummy": {
+            "operations": [
+              {
+                "type": "get_damaged_living_entity"
+              },
+              {
+                "type": "get_type"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "entity_type": "dummmmmmy:target_dummy"
+                }
+              },
+              {
+                "type": "switch",
+                "data": {
+                  "true": 1,
+                  "false": 0
+                }
+              }
+            ]
+          },
+          "damage": {
+            "operations": [
+              {
+                "type": "get_dealt_damage"
+              }
+            ]
+          }
+        },
+        "experience": "ok * (1 - dummy) * min(damage, 40)"
+      }
+    }
+  ]
+}
