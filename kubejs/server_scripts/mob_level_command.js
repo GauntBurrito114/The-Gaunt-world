@@ -1,14 +1,17 @@
 // RPG Mob Leveling System の mob のレベルを変えるコマンド /moblevel (claude4)
 // ユーザーの要望 (2026-10-09): mod には好きなレベルにするコマンドが無い(/rml は inspect・recalculate・config・distance だけ)。
 //   ユーザーの決定: 新しく湧く mob のレベルをディメンションごとに固定できるようにする。固定はワールドに保存し、解除するまで続ける。
-//   今いる mob のレベル変更・計算に戻す・今のレベル表示も入れる。どれも OP(権限 2)専用
+//   今のレベル表示も入れる。どれも OP(権限 2)専用
+// ユーザーの決定 (2026-11-29): 今いる mob だけを変える set <対象>・reset はなくし、湧く mob の固定を上の階層に上げる。
+//   今いる mob にも反映したいときは、固定した後に /kill で入れ替える
 //
-//   /moblevel set <対象> <レベル>              今いる mob のレベルを変える
-//   /moblevel reset <対象>                     変えたレベルを外し、経過日数での計算に戻す
-//   /moblevel get <対象>                       今のレベルを表示する
-//   /moblevel spawn set <レベル> [ディメンション]  そのディメンションで新しく湧く mob のレベルを固定する(省略時は今いるディメンション)
-//   /moblevel spawn clear [ディメンション]        固定を解除する
-//   /moblevel spawn list                       固定しているディメンションの一覧
+//   /moblevel set <レベル> [ディメンション]  そのディメンションで新しく湧く mob のレベルを固定する(省略時は今いるディメンション)
+//   /moblevel clear [ディメンション]         固定を解除する
+//   /moblevel list                           固定しているディメンションの一覧
+//   /moblevel get <対象>                     mob 1 体の今のレベルを表示する
+//
+// 【古い】2026-10-09〜11-28 の構文: set <対象> <レベル>・reset <対象>・get <対象>・spawn set/clear/list。
+//   固定の値(サーバーの永続データ)はそのまま引き継ぐ
 //
 // mod の仕組み(2.0.7 の jar を javap で確認、2026-10-09):
 //   - レベルはエンティティのタグ am_level_<数値> に保存され、am_got_level が「レベル付け済み」の印。
@@ -56,20 +59,14 @@ function mlSpawnLevels(server) {
 // そのままだとクライアントは経過日数で計算したレベルを出してしまう(2026-10-09 ユーザーの確認)。
 // そこで、このコマンドでレベルを決めた mob に印のタグ ML_TAG_SYNCED を付け、レベルをクライアントへ送る
 // (受け取り: client_scripts/mob_level_display.js が、クライアント側のエンティティに am_level_ のタグを付ける)。
-// 送るのは (1) レベルを変えたとき(そのワールドの全員へ) (2) プレイヤーがその mob を見え始めたとき(PlayerEvent$StartTracking)。
-// (2) はワールドに入り直したときや、遠くから近づいたときも含む。エンティティの ID はサーバー全体で重ならないので、全員に送ってよい
+// 送るのは、プレイヤーがその mob を見え始めたとき(PlayerEvent$StartTracking)。湧いた直後・ワールドに入り直したとき・
+// 遠くから近づいたときを含む
 const ML_TAG_SYNCED = 'claude4_moblevel'
 const ML_CHANNEL = 'claude4_moblevel'
 
 function mlSyncData(entity) {
   var stored = $MlStorage.getStoredLevel(entity)
   return { id: entity.getId(), level: stored == null ? -1 : Number(stored) }
-}
-
-function mlSyncToAll(server, entity) {
-  var data = mlSyncData(entity)
-  var it = server.getPlayerList().getPlayers().iterator()
-  while (it.hasNext()) it.next().sendData(ML_CHANNEL, data)
 }
 
 // 設定でレベルを固定した mob(Mowzie's のボスなど)か。固定の mob は mod の決まりに従い、変えない
@@ -98,55 +95,6 @@ function mlValidLevel(source, level) {
   return false
 }
 
-// 対象のうち、mod がレベルを付ける mob だけを返す(プレイヤーや対象外の mob を除く)
-function mlLevelable(targets) {
-  var list = []
-  var it = targets.iterator()
-  while (it.hasNext()) {
-    var entity = it.next()
-    if (!$MlClassification.shouldSkip(entity)) list.push(entity)
-  }
-  return list
-}
-
-function mlSetCommand(source, targets, level) {
-  if (!mlValidLevel(source, level)) return 0
-  var mobs = mlLevelable(targets)
-  if (mobs.length === 0) {
-    source.sendFailure(Text.of('レベルを付けられる mob がいません'))
-    return 0
-  }
-  var locked = 0
-  var server = source.getServer()
-  mobs.forEach(entity => {
-    if (mlApply(entity, level)) mlSyncToAll(server, entity)
-    else locked++
-  })
-  var message = mobs.length + ' 体のレベルを ' + level + ' にしました'
-  if (locked > 0) message += '(うち ' + locked + ' 体は設定でレベルが固定されているため変わりません)'
-  mlTell(source, message)
-  return mobs.length
-}
-
-function mlResetCommand(source, targets) {
-  var mobs = mlLevelable(targets)
-  if (mobs.length === 0) {
-    source.sendFailure(Text.of('レベルを付けられる mob がいません'))
-    return 0
-  }
-  // recalculate はタグを消して経過日数から求め直すので、これだけで計算に戻る。クライアントの表示も計算後のレベルに合わせる
-  var server = source.getServer()
-  mobs.forEach(entity => {
-    $MlRmlApi.recalculate(entity)
-    if (entity.getTags().contains(ML_TAG_SYNCED)) {
-      mlSyncToAll(server, entity)
-      entity.removeTag(ML_TAG_SYNCED)
-    }
-  })
-  mlTell(source, mobs.length + ' 体のレベルを経過日数での計算に戻しました')
-  return mobs.length
-}
-
 function mlGetCommand(source, entity) {
   if ($MlClassification.shouldSkip(entity)) {
     source.sendFailure(Text.of('この mob にはレベルが付きません'))
@@ -157,7 +105,7 @@ function mlGetCommand(source, entity) {
   return level
 }
 
-function mlSpawnSetCommand(source, level, dimensionLevel) {
+function mlFixCommand(source, level, dimensionLevel) {
   if (!mlValidLevel(source, level)) return 0
   var server = source.getServer()
   var levels = mlSpawnLevels(server)
@@ -168,7 +116,7 @@ function mlSpawnSetCommand(source, level, dimensionLevel) {
   return 1
 }
 
-function mlSpawnClearCommand(source, dimensionLevel) {
+function mlClearCommand(source, dimensionLevel) {
   var server = source.getServer()
   var levels = mlSpawnLevels(server)
   var dimension = mlDimensionId(dimensionLevel)
@@ -182,7 +130,7 @@ function mlSpawnClearCommand(source, dimensionLevel) {
   return 1
 }
 
-function mlSpawnListCommand(source) {
+function mlListCommand(source) {
   var levels = mlSpawnLevels(source.getServer())
   var keys = []
   var it = levels.getAllKeys().iterator()
@@ -203,27 +151,19 @@ ServerEvents.commandRegistry(event => {
   event.register(Commands.literal('moblevel')
     .requires(source => source.hasPermission(2))
     .then(Commands.literal('set')
-      .then(Commands.argument('targets', Arguments.ENTITIES.create(event))
-        .then(Commands.argument('level', Arguments.INTEGER.create(event))
-          .executes(ctx => mlSetCommand(ctx.getSource(), Arguments.ENTITIES.getResult(ctx, 'targets'), Number(Arguments.INTEGER.getResult(ctx, 'level')))))))
-    .then(Commands.literal('reset')
-      .then(Commands.argument('targets', Arguments.ENTITIES.create(event))
-        .executes(ctx => mlResetCommand(ctx.getSource(), Arguments.ENTITIES.getResult(ctx, 'targets')))))
+      .then(Commands.argument('level', Arguments.INTEGER.create(event))
+        .executes(ctx => mlFixCommand(ctx.getSource(), Number(Arguments.INTEGER.getResult(ctx, 'level')), ctx.getSource().getLevel()))
+        .then(Commands.argument('dimension', Arguments.DIMENSION.create(event))
+          .executes(ctx => mlFixCommand(ctx.getSource(), Number(Arguments.INTEGER.getResult(ctx, 'level')), Arguments.DIMENSION.getResult(ctx, 'dimension'))))))
+    .then(Commands.literal('clear')
+      .executes(ctx => mlClearCommand(ctx.getSource(), ctx.getSource().getLevel()))
+      .then(Commands.argument('dimension', Arguments.DIMENSION.create(event))
+        .executes(ctx => mlClearCommand(ctx.getSource(), Arguments.DIMENSION.getResult(ctx, 'dimension')))))
+    .then(Commands.literal('list')
+      .executes(ctx => mlListCommand(ctx.getSource())))
     .then(Commands.literal('get')
       .then(Commands.argument('target', Arguments.ENTITY.create(event))
-        .executes(ctx => mlGetCommand(ctx.getSource(), Arguments.ENTITY.getResult(ctx, 'target')))))
-    .then(Commands.literal('spawn')
-      .then(Commands.literal('set')
-        .then(Commands.argument('level', Arguments.INTEGER.create(event))
-          .executes(ctx => mlSpawnSetCommand(ctx.getSource(), Number(Arguments.INTEGER.getResult(ctx, 'level')), ctx.getSource().getLevel()))
-          .then(Commands.argument('dimension', Arguments.DIMENSION.create(event))
-            .executes(ctx => mlSpawnSetCommand(ctx.getSource(), Number(Arguments.INTEGER.getResult(ctx, 'level')), Arguments.DIMENSION.getResult(ctx, 'dimension'))))))
-      .then(Commands.literal('clear')
-        .executes(ctx => mlSpawnClearCommand(ctx.getSource(), ctx.getSource().getLevel()))
-        .then(Commands.argument('dimension', Arguments.DIMENSION.create(event))
-          .executes(ctx => mlSpawnClearCommand(ctx.getSource(), Arguments.DIMENSION.getResult(ctx, 'dimension')))))
-      .then(Commands.literal('list')
-        .executes(ctx => mlSpawnListCommand(ctx.getSource())))))
+        .executes(ctx => mlGetCommand(ctx.getSource(), Arguments.ENTITY.getResult(ctx, 'target'))))))
 })
 
 // 固定したディメンションで新しく湧く mob に、固定のレベルを付ける

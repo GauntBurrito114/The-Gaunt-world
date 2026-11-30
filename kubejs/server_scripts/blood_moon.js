@@ -10,6 +10,9 @@
 //
 // Enhanced Celestials の setLunarEvent は、昼に呼ぶと時刻をその日の夜まで進めてしまう。
 // そこで角笛では「予約」をサーバーの永続データに残し、予約した夜が来た瞬間(夜のうち)に setLunarEvent を呼ぶ。
+// 「予約した夜」は日数では決めない。夜に吹いたら「一度昼を見るまで待つ」印を付け、印が無いときに夜になったら起こす。
+// 【古い】前は「何日目の夜」を予約していたが、/time set は日数ごと時刻を上書きする(例: 2 日目に /time set 13000 → 0 日目の夜)ので、
+//   予約した日が来なくなり、角笛も「すでに吹かれている」で吹けなくなった(2026-11-30 ユーザーの報告、ログで確認)
 // 変数名に Bm を付けているのは、同じサーバースクリプト同士で名前がぶつからないようにするため
 const $BmEC = Java.loadClass('dev.corgitaco.enhancedcelestials.EnhancedCelestials')
 const $BmECRegistry = Java.loadClass('dev.corgitaco.enhancedcelestials.api.EnhancedCelestialsRegistry')
@@ -24,7 +27,6 @@ const $BmBedSleepingProblem = Java.loadClass('net.minecraft.world.entity.player.
 const BM_DAY_LENGTH = 24000   // Enhanced Celestials のオーバーワールドの day_length
 const BM_NIGHT_START = 13000  // 夜の始まり(1 日の中の tick)
 const BM_NIGHT_END = 23000    // 夜の終わり
-const BM_CHECK_INTERVAL = 20  // 予約した夜が来たかを調べる間隔(tick)
 const BM_CLEAR_WEATHER = 12000 // 血の月を起こすときに晴れにする長さ(tick)。1 晩を超える長さ
 
 // 角笛 -> 呼ぶ出来事
@@ -52,7 +54,13 @@ const BM_DROPS = {
 
 // サーバーの永続データ(ワールドと一緒に保存される)のキー
 const BM_KEY_EVENT = 'claude4BloodMoonPendingEvent'
-const BM_KEY_DAY = 'claude4BloodMoonTargetDay'
+const BM_KEY_WAIT_DAY = 'claude4BloodMoonWaitForDay' // 夜に吹いたとき、昼を一度見るまで起こさない印
+// 【古い】予約した日(long)。今は使わない。残っていたら消し、次の夜に起こす
+const BM_KEY_DAY_OLD = 'claude4BloodMoonTargetDay'
+
+function bmIsNight(time) {
+  return time.tod >= BM_NIGHT_START && time.tod < BM_NIGHT_END
+}
 
 function bmTime(level) {
   var dayTime = level.getDayTime()
@@ -141,16 +149,18 @@ NativeEvents.onEvent($BmUseItemFinish, event => {
 
   var data = server.persistentData
   var time = bmTime(server.overworld())
-  var targetDay = time.tod < BM_NIGHT_START ? time.day : time.day + 1
+  var tonight = time.tod < BM_NIGHT_START // 夜より前(昼)に吹いたら今夜。夜や明け方に吹いたら次の夜
   data.putString(BM_KEY_EVENT, hornInfo.event)
-  data.putLong(BM_KEY_DAY, targetDay)
+  data.remove(BM_KEY_DAY_OLD)
+  if (bmIsNight(time)) data.putBoolean(BM_KEY_WAIT_DAY, true)
+  else data.remove(BM_KEY_WAIT_DAY)
   if (!player.isCreative()) event.getResultStack().shrink(1)
   player.addItemCooldown(event.getItem().getItem(), BM_HORN_COOLDOWN) // KubeJS の PlayerKJS.addItemCooldown
-  console.info('blood_moon: ' + hornInfo.event + ' scheduled for day ' + targetDay + ' (now day ' + time.day + ', time ' + time.tod + ')')
+  console.info('blood_moon: ' + hornInfo.event + ' scheduled for the ' + (tonight ? 'coming' : 'next') + ' night (now day ' + time.day + ', time ' + time.tod + ')')
 
   // お知らせは全プレイヤーに送る(バニラの broadcastSystemMessage)。
   // 【古い】最初は server.tell を使ったが、ゲーム内で何も表示されなかった(2026-10-04、原因は未特定)
-  var messageKey = hornInfo.messageKey + (targetDay === time.day ? '.tonight' : '.next_night')
+  var messageKey = hornInfo.messageKey + (tonight ? '.tonight' : '.next_night')
   try {
     server.getPlayerList().broadcastSystemMessage(Text.darkRed(Text.translatable(messageKey)), false)
   } catch (e) {
@@ -158,21 +168,56 @@ NativeEvents.onEvent($BmUseItemFinish, event => {
   }
 })
 
-// 予約した夜が来たら、雨を止めて血の月を起こす
+// 終わった血の月を Enhanced Celestials の予報から消す。
+// setLunarEvent は「今日(日数)の出来事」として予報の先頭に入れ、日数が次の日に進むまで消さない。
+// /time set は日数ごと時刻を上書きするので、同じ日の夜にまた来ると、角笛を吹いていないのに血の月がもう一度始まった
+// (2026-11-30 ユーザーの報告。EnhancedCelestialsLunarForecastWorldData の setLunarEvent・currentLunarEventHolder を javap で確認)。
+// 血の月・超血の月は自然には起きない(確率 0)ので、昼(EC が昼と見なす範囲の内側)に予報に残っていれば、角笛で起こした済みのもの
+const BM_CLEANUP_INTERVAL = 20 // 調べる間隔(tick)
+const BM_DAY_SAFE_END = 12000  // この時刻より前なら、EC も確実に昼と見なす(Level.isDay)
+
+var bmCleanupWarned = false
+function bmCleanupForecast(overworld) {
+  var time = bmTime(overworld)
+  if (time.tod >= BM_DAY_SAFE_END) return
+  var forecast = $BmEC.lunarForecastWorldData(overworld)
+  if (!forecast.isPresent()) return
+  var found = false
+  var it = forecast.get().getForecast().iterator()
+  while (it.hasNext()) {
+    if (bmIsBloodMoon(String(it.next().getLunarEventKey().location()))) found = true
+  }
+  if (!found) return
+  forecast.get().removeFromForecastIf(instance => bmIsBloodMoon(String(instance.getLunarEventKey().location())))
+  console.info('blood_moon: removed a finished blood moon from the forecast (day ' + time.day + ', time ' + time.tod + ')')
+}
+
+// 予約した夜が来たら、雨を止めて血の月を起こす。
+// 毎 tick 見る(/time set で昼と夜をすぐ切り替えたときも、昼を見落とさないように。予約が無ければ contains だけで終わる)
 ServerEvents.tick(event => {
-  if (event.server.getTickCount() % BM_CHECK_INTERVAL !== 0) return
+  if (event.server.getTickCount() % BM_CLEANUP_INTERVAL === 0) {
+    try {
+      bmCleanupForecast(event.server.overworld())
+    } catch (e) {
+      if (!bmCleanupWarned) console.warn('blood_moon: failed to clean up the forecast (shown once): ' + e)
+      bmCleanupWarned = true
+    }
+  }
   var data = event.server.persistentData
   if (!data.contains(BM_KEY_EVENT)) return
+  if (data.contains(BM_KEY_DAY_OLD)) data.remove(BM_KEY_DAY_OLD) // 古い形の予約は「次の夜」として扱う
 
   var overworld = event.server.overworld()
   var time = bmTime(overworld)
-  var inNight = time.tod >= BM_NIGHT_START && time.tod < BM_NIGHT_END
-  // 予約した日の夜か、それを過ぎていれば(コマンドで時間を進めたときなど)次の夜のうちに起こす
-  if (!inNight || time.day < data.getLong(BM_KEY_DAY)) return
+  if (!bmIsNight(time)) {
+    data.remove(BM_KEY_WAIT_DAY) // 昼を見たので、次の夜に起こす
+    return
+  }
+  if (data.contains(BM_KEY_WAIT_DAY)) return // 夜に吹いた、その夜のうち
 
   var eventId = data.getString(BM_KEY_EVENT)
   data.remove(BM_KEY_EVENT)
-  data.remove(BM_KEY_DAY)
+  data.remove(BM_KEY_WAIT_DAY)
   try {
     overworld.setWeatherParameters(BM_CLEAR_WEATHER, 0, false, false)
     var forecast = $BmEC.lunarForecastWorldData(overworld)

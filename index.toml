@@ -242,7 +242,7 @@ hash = "3bda84ac84fc657ed0b2e6059b2a4f3e3230fe3fe4409cce72af8f77c0b3d1f0"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/forestry/definitions.json"
-hash = "527a23ba24f69f3df6cb2266a9aebb30e78e65e972235d54158b26f48436f2c9"
+hash = "e7cfcec9d2f650f2108b404558259bb95e5f69aa077ee41ed6ac697229ef1360"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/forestry/experience.json"
@@ -262,7 +262,7 @@ hash = "6cf44f431d2aac412a219b765562538542cdbfac677c8e171eecbc6f5bf75ca2"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mage/definitions.json"
-hash = "1d549928eee5d03a940003bb2c8b37cd1c69de09da5230b9e10140b06a2ac9ae"
+hash = "7baae30d168d05e6ca73123323220f18d4a61b689c5899685523892d424f540a"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mage/experience.json"
@@ -345,8 +345,12 @@ file = "kubejs/data/minecraft/enchantment/unbreaking.json"
 hash = "7844efe6dc40df55047a7b60bc79382ed27bd46f5ee4be155772e651b9079190"
 
 [[files]]
+file = "kubejs/server_scripts/ascendant.js"
+hash = "3741840a2559d5df1ac28b7135a31ab517680c03fbd76b3947c369212522dfe6"
+
+[[files]]
 file = "kubejs/server_scripts/blood_moon.js"
-hash = "778758e4fcda437bf00c32400a3f8a14759fa5d0509c1d7be1acd5f6bbb797a3"
+hash = "6acdc18a007085180222600b61ee990232661c145a8061ff28646ed5576a2642"
 
 [[files]]
 file = "kubejs/server_scripts/born_in_chaos_no_flies.js"
@@ -358,7 +362,7 @@ hash = "8ef6ba196cdd52db2d8e011696b7f9d71e7b438ecf168e48b6cc4f1cf1ecf52b"
 
 [[files]]
 file = "kubejs/server_scripts/mob_level_command.js"
-hash = "52680806e26370c09f44076472e4fa90efd5d3573fe3cc8cb323d6fce7ffc324"
+hash = "b10d770debf6a945d3b6ca65fcfa4b16f34d5bb9736e4366b913d08c2bb2cbdf"
 
 [[files]]
 file = "kubejs/server_scripts/quest_book.js"
@@ -689,7 +693,7 @@ metafile = true
 
 [[files]]
 file = "mods/gauntabilities-1.0.0.jar"
-hash = "f54fb1e8c14ebea56f7464dcef3eac6ca4842dbb3e0f1fa6f69988c56e122a2b"
+hash = "4fae9e61f6300c62e05f9752d6ddaf086429616346d18fd72a0d3f267ff42fe5"
 
 [[files]]
 file = "mods/geckolib.pw.toml"
