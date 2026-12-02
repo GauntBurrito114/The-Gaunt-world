@@ -10,7 +10,7 @@ hash = "c392db74660cff3dd0ca1bd9edad6ca34ba03222f3f0806a36c84ea1c465ac46"
 
 [[files]]
 file = "config/apotheosis/apothic_attributes.cfg"
-hash = "5534a5e37d4db043386aa7f9167dcf3f1efe8c71f2022c65bfab20d9ac6a3c48"
+hash = "c018c3d23f9e7b91ba0c9c00e6776084f4d74f805f2832b50d7fa644ff42bb68"
 
 [[files]]
 file = "config/apotheosis/enchantments.cfg"
@@ -178,7 +178,7 @@ hash = "d989e5ae9cca1d94d6bd5da90729007a888cc5101466b5b0a202301a5dcb2098"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/archer/category.json"
-hash = "06a5862cd84795fa77e18c4e81789d9b5b07fa7138e7d25ea6d4df0980dbecb2"
+hash = "dee7a11f3f4270aae6943420fffd7afd474d86bf599a78dcf1ff848995f11eaa"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/archer/connections.json"
@@ -190,7 +190,7 @@ hash = "2c1b6ee8ddf5cd925ece3e8445ba5ebc90816951c269dcd7ad11e9844af5f8a1"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/archer/experience.json"
-hash = "786b58b01ee1a2569b19b21ea6181d8de0bcc9400a53f23f98aac8b9592ee5b8"
+hash = "29673ecdbbafa5508e342b242d083d8f1e4eac1ebfbda692623f6abd3ecefa49"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/archer/skills.json"
@@ -214,7 +214,7 @@ hash = "a7bd4e2cf4b83ad3da21ab622dc59f57ec2b484e0029236b7c85d6882cc01d76"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/exploration/category.json"
-hash = "0d79d9c217ea4414c09be104904a2bcb1f075ea6cf60e1dc8711f0acea3375b4"
+hash = "5520141c2ade7e95a05a07143972d3f947587b39a843b7596b667328250c12ed"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/exploration/connections.json"
@@ -254,7 +254,7 @@ hash = "21dbf209aaa3be6f7e7b0d0986dce789f4be31f035fd52a0d3ba9ae59f8339b0"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mage/category.json"
-hash = "33e22392288d6e7b373f67560d47db3973d2008f91599765f1423ede38a6174d"
+hash = "64406ee146d576ced7a0a21e34ee4e323eca22f69148fd7eea20641e7197500c"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mage/connections.json"
@@ -262,11 +262,11 @@ hash = "6cf44f431d2aac412a219b765562538542cdbfac677c8e171eecbc6f5bf75ca2"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mage/definitions.json"
-hash = "7baae30d168d05e6ca73123323220f18d4a61b689c5899685523892d424f540a"
+hash = "d32aebdc2bccbd942690fedea27388e9b5568d928edce23e94cdac985f713afd"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mage/experience.json"
-hash = "f827c5de10705827eef0e1898635ea5f51949ed5c3e04a9ba6bfedf7c5bca704"
+hash = "de34379c166bca081e2856cc7ef8dc98f81264cbebb588c5fbffb2202727c9a8"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mage/skills.json"
@@ -294,7 +294,7 @@ hash = "64fbfd4b4d45d389718a70db050fa43d7ef15e8abc8951bf927fabb255c00683"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/warrior/category.json"
-hash = "4310cdb4c056088d697116c0dd5f6c56d9c4fb472fb7c2493acd617da66649c6"
+hash = "4e238b1cb8e27420a6f6a1cccfd0b34c43c21d4300b2392090bb6bd642895a13"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/warrior/connections.json"
@@ -306,7 +306,7 @@ hash = "87ab668553d4bb3f632e15499c0c08ab101ce3de6e579de735ba703c88d173ef"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/warrior/experience.json"
-hash = "f02c690717757947e0d083035248b7e23eb3ad6495622d5559ac729c302d9cb2"
+hash = "78e5c7029de7ca2fbf7030e403b22d881a7ed53a0a3d7405a1f0c4bfece7ff9f"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/warrior/skills.json"
@@ -693,7 +693,7 @@ metafile = true
 
 [[files]]
 file = "mods/gauntabilities-1.0.0.jar"
-hash = "4fae9e61f6300c62e05f9752d6ddaf086429616346d18fd72a0d3f267ff42fe5"
+hash = "1d9b0dfbf97572aae5fb47536057e8eb99a4be3d576e5f2781f09983ef47c98a"
 
 [[files]]
 file = "mods/geckolib.pw.toml"
@@ -1029,7 +1029,7 @@ metafile = true
 
 [[files]]
 file = "mods/worldweaver-neoforge.pw.toml"
-hash = "6cdb87002f3a2ffefe86509373e8b2efc96fcd4c503a95323ad725b5d9f163ff"
+hash = "bc2d182c42d9ea9960899113e46bea551d18c889e5938fed1f0f972e6235a9d8"
 metafile = true
 
 [[files]]
@@ -1039,12 +1039,12 @@ metafile = true
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
-hash = "64670072fa3b4db4a721769dd3d66a2865daac01c9a2480b9561675b1e9e9737"
+hash = "e97cb865d7a8c8310905d9140899fa55ea23c3fff2e23a17255ce2c162322ad7"
 metafile = true
 
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
-hash = "f8cc300d53ae8bf71d77124e6c46a5e85fe31654b39c5d73a1652a4d9c404af4"
+hash = "3a8e91aecdb602039ba1f7445bbf6b64cc5a46344339a3ffaf3b2e3eb2f5bcbc"
 metafile = true
 
 [[files]]
