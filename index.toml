@@ -17,6 +17,14 @@ file = "config/apotheosis/enchantments.cfg"
 hash = "eaa8452060923ecd605b826db761c3882251b2ce84ba095805d7e1fba700bf32"
 
 [[files]]
+file = "config/better-advanced-tooltips-client.toml"
+hash = "8c6cbacea81be19c772381c752132ff45f9fbf44d180dcf6583b433464816765"
+
+[[files]]
+file = "config/cataclysm-common.toml"
+hash = "43c241e6a04181fd39c6a603ef6d76bf06bc31bf9d0828f57b039682882451bf"
+
+[[files]]
 file = "config/curios-common.toml"
 hash = "4ce0bd34b13e7ba2848e27791707daa9245a18b62c95b22533c271fad3afc747"
 
@@ -361,6 +369,10 @@ file = "kubejs/server_scripts/class_command.js"
 hash = "8ef6ba196cdd52db2d8e011696b7f9d71e7b438ecf168e48b6cc4f1cf1ecf52b"
 
 [[files]]
+file = "kubejs/server_scripts/dummy_level_command.js"
+hash = "1c1ea7f51692ef420b34ca10a2a76da8f8f2cbc9218bbf145d6a511573de8835"
+
+[[files]]
 file = "kubejs/server_scripts/mob_level_command.js"
 hash = "b10d770debf6a945d3b6ca65fcfa4b16f34d5bb9736e4366b913d08c2bb2cbdf"
 
@@ -371,6 +383,10 @@ hash = "45ec3b8c6bab78553b658bc7a98c32ac89334d6f02ab864d02e1c594bd27b61c"
 [[files]]
 file = "kubejs/server_scripts/zenith.js"
 hash = "8daae43d70786e8fbe6b875c03c5bd2683bdccdf3116739844fc0b9ae12ed7ed"
+
+[[files]]
+file = "kubejs/server_scripts/zenith_sound.js"
+hash = "85bcaad8744aebf7a331c77445b7721441383091c45f35f48b1f7f8af00830d5"
 
 [[files]]
 file = "kubejs/startup_scripts/armor_durability.js"
@@ -693,7 +709,7 @@ metafile = true
 
 [[files]]
 file = "mods/gauntabilities-1.0.0.jar"
-hash = "1d9b0dfbf97572aae5fb47536057e8eb99a4be3d576e5f2781f09983ef47c98a"
+hash = "9456f5a6d9ad5223c768e27bfad7b3f0977b06b8400e6604157c61b994407a73"
 
 [[files]]
 file = "mods/geckolib.pw.toml"
