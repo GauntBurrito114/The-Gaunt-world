@@ -918,7 +918,7 @@ metafile = true
 
 [[files]]
 file = "mods/restarttoupdate-1.0.0.jar"
-hash = "4ffd2cf9037a557757a13fe39ebace34de00d0c95150e5a948a92e492939336e"
+hash = "f2c0173b9991c7251c90221f9deb033d80bb17a1f1884c7c2433747c06849538"
 
 [[files]]
 file = "mods/rhino.pw.toml"
