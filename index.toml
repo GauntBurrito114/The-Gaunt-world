@@ -29,6 +29,10 @@ file = "config/curios-common.toml"
 hash = "4ce0bd34b13e7ba2848e27791707daa9245a18b62c95b22533c271fad3afc747"
 
 [[files]]
+file = "config/rpgmoblevelingsystem/global_settings.json"
+hash = "eeed3e3edbf05d34bc6c89180d49610e28cb8e042d243a7c74d31adb6807b0ae"
+
+[[files]]
 file = "config/sophisticatedinventoryinteractions-client.toml"
 hash = "7084b06f7bb6f98ad91852e6666b8b163cba2b1c683a282c2e936e2598729318"
 
@@ -345,6 +349,10 @@ file = "kubejs/data/irons_spellbooks/recipe/alchemist_cauldron/brew_legendary_in
 hash = "1a68f58fe2b364ed1676be6bcd2a72075fcf95d7a2d1ade2329ab1db6e8f4351"
 
 [[files]]
+file = "kubejs/data/kubejs/loot_table/ascendant/elite.json"
+hash = "deb813527b59b177359b3b962c2a5f818733467e811880fde64ca8afbd0b8355"
+
+[[files]]
 file = "kubejs/data/minecraft/enchantment/mending.json"
 hash = "33b7d21fe43ed73a1cdf71167c372f5944f226dae3c0246e76d43302442ca1fd"
 
@@ -354,7 +362,7 @@ hash = "7844efe6dc40df55047a7b60bc79382ed27bd46f5ee4be155772e651b9079190"
 
 [[files]]
 file = "kubejs/server_scripts/ascendant.js"
-hash = "3741840a2559d5df1ac28b7135a31ab517680c03fbd76b3947c369212522dfe6"
+hash = "ac7f885730aa183faab68befb82359873b4a7908a025165eb1c4168382a04103"
 
 [[files]]
 file = "kubejs/server_scripts/blood_moon.js"
@@ -709,7 +717,7 @@ metafile = true
 
 [[files]]
 file = "mods/gauntabilities-1.0.0.jar"
-hash = "9456f5a6d9ad5223c768e27bfad7b3f0977b06b8400e6604157c61b994407a73"
+hash = "fd80eb1d449b752b2373b125805c76cd4a4e4e73f7ad40325e1490edca07de7d"
 
 [[files]]
 file = "mods/geckolib.pw.toml"
@@ -1024,6 +1032,11 @@ hash = "8e603c5372c966150373241b04cdecc0ac82c334b4700285247777a7c1cd7827"
 metafile = true
 
 [[files]]
+file = "mods/toms-storage.pw.toml"
+hash = "a303683e4c74640f419c31db329e9afc3ee8f388abc5c6a536dc6169c274b5c6"
+metafile = true
+
+[[files]]
 file = "mods/towns-and-towers.pw.toml"
 hash = "a9afe82b3d1b4975dd9f8b3272898450aeb29365678b3779059977301f88c101"
 metafile = true
@@ -1119,6 +1132,10 @@ hash = "154862a6da0772194f9fafdc24f2b02535efffa8e5f3c15790b1862524c8159a"
 metafile = true
 
 [[files]]
+file = "mods/zenithpartfix-1.0.0.jar"
+hash = "3fcb87a2da528c686ec1f8ccd4e20dff641ab29d64e9e08d940d94431f1f2468"
+
+[[files]]
 file = "resourcepacks/artifacts-neoforge-13.2.1_Japanese_Language_Pack_mine-tech_20260422.zip"
 hash = "d91296d19fa60f85dab51e1ab41c686cfaba815f9dbd94f558a3695d347b34f9"
 
@@ -1207,6 +1224,10 @@ file = "resourcepacks/claude3-ja-supplement/assets/artifacts/lang/ja_jp.json"
 hash = "4fdfd02b96e7ccf390f92b7872965007612debb75f4bcdee1c8308ee5f778343"
 
 [[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/betternether/lang/ja_jp.json"
+hash = "60e6d3dd73179c423a277030b2a10a45117529c77e451bd1d1acda08fe2e5612"
+
+[[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/born_in_chaos_v1/lang/ja_jp.json"
 hash = "8bafc76afd260858f031556f4b50d36e93408574b3e0a2f635e3323264f80376"
 
@@ -1217,6 +1238,18 @@ hash = "9eb16e34b493b054f62442fecab601d34f2606702edf779e93249381660a9c9b"
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/cataclysm_spellbooks/lang/ja_jp.json"
 hash = "8e4e447056050b05520063d90c3c0296e39466dd21bed473530c16d0240087ed"
+
+[[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/deeperdarker/lang/ja_jp.json"
+hash = "8551c67b15cbe2e8e845bbe11634f9ebc932669863cd0fc6ecf15bfa402c9bf5"
+
+[[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/dnt/lang/ja_jp.json"
+hash = "33df794a8a5471dc4076776261fe391ddbfaca54f5be5fdd0509e2f688d64b59"
+
+[[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/dungeons_arise/lang/ja_jp.json"
+hash = "76b5b39b2c0f70a2ee901fbe034a993f0323bb361b911070c015aba726b4fd79"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/ftbultimine/lang/ja_jp.json"
@@ -1236,7 +1269,7 @@ hash = "575b59c21cc5dbbd964b7c40522b1a159297ecdfc3e27e93c74d28c9c3cf98fd"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/minecraft/lang/ja_jp.json"
-hash = "bd0505c48e129559c943ddfc141ecc4983d13ec0ecad114956a957600254652c"
+hash = "ce87ea4e3dea2cb02a9f42783e8a161f02147af61e3a4267d0336cfcd7b679e2"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/placebo/lang/ja_jp.json"
@@ -1269,6 +1302,10 @@ hash = "60c55c52ff530e8514ad81d4aca857e7e1478c09aa8cfd5010b385ddf3b2ec28"
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/xaeroworldmap/lang/ja_jp.json"
 hash = "32d03aed6bebb23afc0c577da6b879f4977a7a01901a0ae01b19e23c760429c7"
+
+[[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/yigd/lang/ja_jp.json"
+hash = "7bb8c0c42bcd06f1e900f8aec247f403a1ea5d59673f7adfbe0132899c3e08d6"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/pack.mcmeta"

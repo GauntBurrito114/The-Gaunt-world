@@ -1,0 +1,16 @@
+{
+  "ascendantLootTable": "kubejs:ascendant/elite",
+  "ascendantEffectsMinLevel": 50.0,
+  "ascendantEffectsChance": 0.5,
+  "randomEffects": true,
+  "useLegacyHud": true,
+  "hideHudFor": [
+    "touhou_little_maid:"
+  ],
+  "overlayXOffset": 0.0,
+  "overlayYOffset": 0.45,
+  "overlayZOffset": 0.0,
+  "nameFormat": "%mob_name% [Lv. %level%]",
+  "jadeEnabled": true,
+  "overlayDebug": false
+}

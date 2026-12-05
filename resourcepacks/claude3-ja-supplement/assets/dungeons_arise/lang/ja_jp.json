@@ -1,0 +1,13 @@
+{
+  "enchantment.dungeons_arise.discharge": "放電",
+  "enchantment.dungeons_arise.discharge.desc": "敵を攻撃すると速度が溜まっていく。溜まりすぎると激しく爆発し、相手と自分の両方がダメージを受ける",
+  "enchantment.dungeons_arise.ensnaring": "捕縛",
+  "enchantment.dungeons_arise.ensnaring.desc": "攻撃した相手に確率で強い移動速度低下を与え、周りのモンスターを襲う牙を呼び出す",
+  "enchantment.dungeons_arise.lolth_curse": "ロルスの呪い",
+  "enchantment.dungeons_arise.lolths_curse": "ロルスの呪い",
+  "enchantment.dungeons_arise.lolths_curse.desc": "攻撃すると確率で体力が回復するが、相手の体からクモが湧くことがある。虫系のMobを攻撃すると、ダメージが自分に跳ね返る",
+  "enchantment.dungeons_arise.purification": "浄化",
+  "enchantment.dungeons_arise.purification.desc": "確率で毒と衰弱を打ち消し、周りの敵にダメージを与える衝撃を放つ",
+  "enchantment.dungeons_arise.voltaic_shot": "電撃の矢",
+  "enchantment.dungeons_arise.voltaic_shot.desc": "矢に電気をまとわせ、まっすぐ飛んで当たると爆発するようにする"
+}

@@ -26,6 +26,9 @@
 //     通知を出さないコマンドで戦利品を出し、雷を落とす
 //   - mod が作ったボスバー(minecraft:am_<UUID>)は全部消す。その mob が今いれば、こちらの精鋭として引き継ぐ
 // 数値(確率・レベル・戦利品の表・対象の mob)は mod の設定をそのまま読む
+// ユーザーの決定 (2026-12-05、T32): 精鋭のボスバーと、倒したときの雷は要らない → AS_SHOW_BAR・AS_LIGHTNING を false にして止めた。
+//   抽選・効果・戦利品はそのまま。ボスバーの片付け(10 tick ごと)は残すので、ワールドに保存済みのこちらのバー・mod のバーは消える
+//   (止める前の 2026-12-05 に T32 で players() と雷の moveTo を直し、どちらも動くことをユーザーが確認済み。戻すときは true にするだけ)
 const $AsModConfig = Java.loadClass('tn.nightbeam.rpgmoblevelingsystem.config.ModConfig')
 const $AsStorage = Java.loadClass('tn.nightbeam.rpgmoblevelingsystem.gameplay.MobLevelStorage')
 const $AsClassification = Java.loadClass('tn.nightbeam.rpgmoblevelingsystem.gameplay.EntityClassification')
@@ -41,6 +44,52 @@ const $AsMobEffectInstance = Java.loadClass('net.minecraft.world.effect.MobEffec
 const $AsMobEffects = Java.loadClass('net.minecraft.world.effect.MobEffects')
 const $AsEntityType = Java.loadClass('net.minecraft.world.entity.EntityType')
 
+// 精鋭になる確率(mob の種類 → 確率)。表に無い種類は精鋭にしない (T35、2026-12-05)
+// 数字は claude1 が管理する(構成全体の釣り合いの話なので)。変えるときはここの数字だけを直す。
+// 確率の案はユーザー了承済み(2026-12-05)。トラップ・スポナーで稼げる mob は対象から外さず、確率を低くする(ユーザーの決定)。
+// レベルの条件は mod の ascendantEffectsMinLevel(50)をそのまま使う。オーバーワールドは Lv の上限が 40 なので、ここで精鋭は出ない
+// 【古い】2026-11-29〜12-05 は mod の canBeAscendant(ゾンビ・スケルトン)と ascendantEffectsChance(一律 0.5)で抽選していた。
+//   mod の設定の canBeAscendant は今は「mod の抽選を止める対象」にだけ使う(下の asOnJoinEarly)
+// 分裂する mob(マグマキューブ・スラッジ。どちらもバニラの Slime を継ぐ)の子は、バニラの分裂がタグを写さないので精鋭の印を引き継がず、
+// 子も 1 体ずつ抽選される(Deeper Darker 1.4.1 の Sludge を javap で確認。分裂は Slime のまま)
+const AS_CHANCES = {
+  // 今までの対象
+  'minecraft:zombie': 0.5,
+  'minecraft:skeleton': 0.5,
+  // ネザー
+  'minecraft:wither_skeleton': 0.2,
+  'minecraft:piglin': 0.2,
+  'minecraft:hoglin': 0.15,
+  'betternether:jungle_skeleton': 0.3,
+  'betternether:naga': 0.2,
+  'minecraft:zombified_piglin': 0.03, // トラップ・スポナーで稼げるので低く
+  'minecraft:blaze': 0.05,            // 同上
+  'minecraft:magma_cube': 0.05,       // 同上
+  // エンド(自然に湧く敵はこの 2 つだけ。どちらもトラップで稼げるので低く)
+  'minecraft:enderman': 0.1,
+  'minecraft:shulker': 0.05,
+  // エーテル
+  'aether:cockatrice': 0.3,
+  'aether:zephyr': 0.2,
+  'aether:blue_swet': 0.2,
+  'aether:golden_swet': 0.2,
+  // 黄昏の森
+  'twilightforest:skeleton_druid': 0.3,
+  'twilightforest:kobold': 0.3,
+  'twilightforest:mist_wolf': 0.2,
+  'twilightforest:winter_wolf': 0.2,
+  'twilightforest:yeti': 0.2,
+  'twilightforest:king_spider': 0.3,
+  'minecraft:spider': 0.3,
+  // Otherside(Deeper Darker)
+  'deeperdarker:sculk_snapper': 0.3,
+  'deeperdarker:shattered': 0.3,
+  'deeperdarker:sculk_centipede': 0.3,
+  'deeperdarker:stalker': 0.3,
+  'deeperdarker:sludge': 0.1,
+  // 入れない(0): ガスト・エーコーの花・蚊の群れ・ファントム(表に書かなければ 0)
+}
+
 const AS_TAG_MOD = 'am_ascendant'            // mod の精鋭の印(mod はこれがあると抽選しない)
 const AS_TAG = 'claude4_ascendant'          // こちらの精鋭の印
 const AS_TAG_ROLLED = 'claude4_asc_rolled'  // 抽選済み
@@ -52,6 +101,8 @@ const AS_MOD_BAR_PREFIX = 'am_'             // mod のボスバー minecraft:am_
 const AS_RANGE = 48                         // ボスバーを見せる距離(mod と同じ)
 const AS_EFFECT_TICKS = 6000                // 効果の長さ(mod と同じ)
 const AS_UPDATE_TICKS = 10
+const AS_SHOW_BAR = false                   // 精鋭のボスバーを出すか(2026-12-05 ユーザーの決定で出さない)
+const AS_LIGHTNING = false                  // 倒したときに雷を落とすか(2026-12-05 ユーザーの決定で落とさない)
 
 // この処理で例外が出るとサーバーごと落ちるので、try で受けて、場所ごとに 1 回だけ警告を出す
 // 【古い】前は全体で 1 回だけだったので、最初の警告の後ろにある別の失敗が見えなかった(2026-11-30)
@@ -84,6 +135,7 @@ function asBarTitle(entity) {
 
 // 精鋭のボスバーを作る(あれば何もしない)。見せる相手と体力は毎回の更新で合わせる
 function asEnsureBar(server, entity) {
+  if (!AS_SHOW_BAR) return
   asTracked[asUuid(entity)] = entity
   var bars = server.getCustomBossEvents()
   var id = asBarId(entity)
@@ -102,7 +154,10 @@ function asUpdateBar(bar, entity) {
   bar.setMax(Math.max(1, Math.ceil(entity.getMaxHealth())))
   bar.setValue(Math.max(0, Math.ceil(entity.getHealth())))
   var near = new $AsArrayList()
-  var it = entity.level.players().iterator()
+  // 【古い】entity.level.players() と書いた → 「Cannot call property players ... It is not a function, it is "object"」で、
+  //   バーに人が入らなかった(2026-12-05 claude1 がログで発見、T32)。KubeJS からは ServerLevel の同名のフィールド players が見えて、
+  //   メソッドを隠す。同じ一覧を返す getPlayers(条件) を使う(引数があるので Rhino のプロパティにならない)
+  var it = entity.level.getPlayers(p => true).iterator()
   while (it.hasNext()) {
     var player = it.next()
     if (player.isSpectator()) continue
@@ -114,8 +169,19 @@ function asUpdateBar(bar, entity) {
 
 const AS_UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/
 
-// 精鋭になれる種類か(mod の canBeAscendant)
+// 精鋭になる確率(表に無い種類は 0)
+function asChance(entity) {
+  var chance = AS_CHANCES[String($AsClassification.entityTypeId(entity))]
+  return chance == null ? 0 : Number(chance)
+}
+
+// 精鋭になれる種類か(AS_CHANCES で確率が 0 より大きい)
 function asCanBeAscendant(entity) {
+  return asChance(entity) > 0
+}
+
+// mod が自分で抽選する種類か(mod の canBeAscendant)。こちらの抽選に替えるため、mod の抽選を止める対象
+function asModCanBeAscendant(entity) {
   return $AsModConfig.mobs().canBeAscendant.contains($AsClassification.entityTypeId(entity))
 }
 
@@ -172,7 +238,7 @@ function asAdopt(server, entity) {
   asEnsureBar(server, entity)
 }
 
-// 抽選(1 体につき 1 回)。条件は mod と同じ
+// 抽選(1 体につき 1 回)。条件は mod と同じ(確率だけ AS_CHANCES)
 function asRoll(server, entity) {
   if (asHasTag(entity, AS_TAG_ROLLED)) return
   if (!asCanBeAscendant(entity)) return
@@ -182,7 +248,7 @@ function asRoll(server, entity) {
   entity.addTag(AS_TAG_ROLLED)
   var global = $AsModConfig.global()
   if (Number(level) < Number(global.ascendantEffectsMinLevel)) return
-  if (entity.getRandom().nextDouble() > Number(global.ascendantEffectsChance)) return
+  if (entity.getRandom().nextDouble() >= asChance(entity)) return
   asMakeAscendant(server, entity)
 }
 
@@ -193,7 +259,8 @@ function asOnJoinEarly(event) {
     if (!(entity instanceof $AsLivingEntity)) return
     if (asHasTag(entity, AS_TAG_MOD)) return
     // mod が抽選するのは canBeAscendant の種類だけなので、ほかの mob には触らない
-    if (!asCanBeAscendant(entity)) return
+    // (表で確率 0 にした種類でも、mod の対象なら止める。精鋭にするかはこちらの表だけで決める)
+    if (!asModCanBeAscendant(entity)) return
     entity.addTag(AS_TAG_MOD)
     entity.addTag(AS_TAG_BLOCK)
   } catch (e) {
@@ -255,9 +322,11 @@ function asOnDeathLate(event) {
       server.getCommands().performPrefixedCommand(source,
         'loot spawn ' + entity.getX() + ' ' + entity.getY() + ' ' + entity.getZ() + ' loot ' + table)
     }
-    var bolt = $AsEntityType.LIGHTNING_BOLT.create(level)
+    var bolt = AS_LIGHTNING ? $AsEntityType.LIGHTNING_BOLT.create(level) : null
     if (bolt != null) {
-      bolt.moveTo(entity.getX(), entity.getY(), entity.getZ())
+      // 【古い】bolt.moveTo(x, y, z) は同名のメソッドの候補があいまいで失敗することがあった(T32)。
+      // KubeJS の setPosition(x, y, z) は 3 引数の候補が 1 つだけで、中で 5 引数の moveTo を呼ぶ(KubeJS 2101.7.2 の EntityKJS を javap で確認)
+      bolt.setPosition(entity.getX(), entity.getY(), entity.getZ())
       level.addFreshEntity(bolt)
     }
     delete asTracked[asUuid(entity)]
@@ -293,7 +362,8 @@ function asTickBar(server, bars, bar, lookup) {
     if (ns === AS_BAR_NS && path.indexOf(AS_BAR_PREFIX) === 0) {
       var uuidText = path.substring(AS_BAR_PREFIX.length)
       var entity = AS_UUID_RE.test(uuidText) ? asFindEntity(server, uuidText, lookup) : null
-      if (entity == null || !entity.isAlive() || !asHasTag(entity, AS_TAG)) {
+      // ボスバーを止めているときは、保存済みのバーも全部消す
+      if (!AS_SHOW_BAR || entity == null || !entity.isAlive() || !asHasTag(entity, AS_TAG)) {
         delete asTracked[uuidText]
         asRemoveBar(bars, bar)
       } else {
