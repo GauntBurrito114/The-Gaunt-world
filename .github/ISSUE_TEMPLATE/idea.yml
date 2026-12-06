@@ -1,0 +1,38 @@
+name: アイデア・要望
+description: こうなったら面白い、こんな mod・要素がほしい、などを提案する
+title: "[アイデア] "
+labels: ["アイデア"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        このページは**誰でも読める公開ページ**です。パスワード・サーバーのアドレス(IP)・PC のユーザー名など、個人の情報は書かないでください。
+        採用するかは管理者が決めます。すぐ入らなくても、案は残ります。
+  - type: textarea
+    id: idea
+    attributes:
+      label: どんなアイデアですか
+      description: 思いつきで大丈夫です。「こうしたい」だけでも書いてください
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: なぜそうしたいですか(分かれば)
+      description: 今困っていること、やってみて面白かったこと、など
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 種類
+      options:
+        - 新しい mod・要素
+        - 今の mod・要素の調整
+        - 遊びやすさ(UI・便利機能)
+        - 見た目・景色
+        - ボスや装備のバランス
+        - その他
+  - type: textarea
+    id: extra
+    attributes:
+      label: 参考(あれば)
+      description: mod のページのアドレス、動画、画像など
