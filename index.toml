@@ -37,6 +37,10 @@ file = "config/sophisticatedinventoryinteractions-client.toml"
 hash = "7084b06f7bb6f98ad91852e6666b8b163cba2b1c683a282c2e936e2598729318"
 
 [[files]]
+file = "config/twilightforest-common.toml"
+hash = "668c994e8aed6a9eb2e660374301eea891f85c2fb55a999a091e88308cb950ec"
+
+[[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
 hash = "8bfb1825878def74a05c12ef9d086ba8668deeb0b821ddfd33653bada78eef21"
 
@@ -361,6 +365,38 @@ file = "kubejs/data/minecraft/enchantment/unbreaking.json"
 hash = "7844efe6dc40df55047a7b60bc79382ed27bd46f5ee4be155772e651b9079190"
 
 [[files]]
+file = "kubejs/data/twilightforest/loot_table/entities/alpha_yeti.json"
+hash = "e2dfc0a794a901b0c7ed7bda431e0c9771bd6de6b9a55378ffbac32e084217c1"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_table/entities/hydra.json"
+hash = "ad93d06bab00b8a24de42bfd05fc0819e2a57ee617326b77b09f6e9ed611cc11"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_table/entities/lich.json"
+hash = "a9272857030d6434902f4498277b12ab8debbab5611bc2cf66f628be9b5e594e"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_table/entities/minoshroom.json"
+hash = "29e57742f0958abde732ffe675ecae836bc58977ee66ba31e62a82bdfdcc03bf"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_table/entities/naga.json"
+hash = "a5974c9b9b0552695d39f6e3b39728cee3e8f0aef7154cdc2a2375899dd473fd"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_table/entities/snow_queen.json"
+hash = "b251d80bd2c96f149dc5b57fa75708e1b0e7ba70ca4f325992948dde9c3ffd95"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_table/entities/ur_ghast.json"
+hash = "6174efe55edc0874fc939bc11745c0f4c0c2b1663cd9ae755057c492f20ba77c"
+
+[[files]]
+file = "kubejs/data/twilightforest/tags/entity_type/multiplayer_inclusive_entities.json"
+hash = "7cee7009d502d711532416fd1b4bb6b9f7efd0b13e40686875d60b500a574604"
+
+[[files]]
 file = "kubejs/server_scripts/ascendant.js"
 hash = "ac7f885730aa183faab68befb82359873b4a7908a025165eb1c4168382a04103"
 
@@ -677,7 +713,7 @@ metafile = true
 
 [[files]]
 file = "mods/essential.pw.toml"
-hash = "f8838d0a7bb75692888f9725651dc83548789f10adf4e8099d38dfe11ff99ac9"
+hash = "afa3bd642c5e2c189221f93087191dc1b80fb84a7fe4ac207fffbb772a503249"
 metafile = true
 
 [[files]]
@@ -717,7 +753,7 @@ metafile = true
 
 [[files]]
 file = "mods/gauntabilities-1.0.0.jar"
-hash = "fd80eb1d449b752b2373b125805c76cd4a4e4e73f7ad40325e1490edca07de7d"
+hash = "a862f7573c809a3ece2670494d1ce65101fa08262d9e6ea219cc131c5cb692cc"
 
 [[files]]
 file = "mods/geckolib.pw.toml"
