@@ -1,0 +1,50 @@
+name: 問題・不具合の報告
+description: 変な挙動・クラッシュ・バランスの違和感などを報告する
+title: "[報告] "
+labels: ["報告"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        このページは**誰でも読める公開ページ**です。次の物は書き込まないでください(貼る前に消してください)。
+        - パスワード・サーバーのアドレス(IP)・メールアドレス
+        - ログやクラッシュレポートの中の、PC のユーザー名が入った行(`C:\Users\○○\...`)
+  - type: textarea
+    id: what
+    attributes:
+      label: 何が起きましたか
+      description: 見たままを書いてください。原因が分からなくて大丈夫です
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 本当はどうなってほしいですか(分かれば)
+  - type: textarea
+    id: where
+    attributes:
+      label: いつ・どこで
+      description: ディメンション・座標・直前にしたこと・相手の mob やアイテムの名前など
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 種類
+      options:
+        - クラッシュ・接続できない
+        - 動作がおかしい(mob・アイテム・魔法など)
+        - 重い・カクつく
+        - 強すぎる・弱すぎる・稼ぎすぎ(バランス)
+        - 表示・翻訳がおかしい
+        - その他
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 配布の版(分かれば)
+      description: 更新の確認画面などに出る版。例 0.1.2
+  - type: textarea
+    id: extra
+    attributes:
+      label: スクリーンショット・ログ
+      description: 画像はここに貼り付けられます。ログは長い場合、最初の 30 行ほどだけで構いません
