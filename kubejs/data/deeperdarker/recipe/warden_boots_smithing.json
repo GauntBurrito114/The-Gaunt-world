@@ -5,16 +5,16 @@
   },
   "base": [
     {
-      "item": "minecraft:netherite_boots"
+      "item": "cataclysm:ignitium_boots"
     },
     {
-      "item": "twilightforest:yeti_boots"
+      "item": "iceandfire:dragonsteel_fire_boots"
     },
     {
-      "item": "twilightforest:knightmetal_boots"
+      "item": "iceandfire:dragonsteel_ice_boots"
     },
     {
-      "item": "aether:valkyrie_boots"
+      "item": "iceandfire:dragonsteel_lightning_boots"
     }
   ],
   "result": {

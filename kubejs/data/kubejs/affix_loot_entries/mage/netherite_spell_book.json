@@ -1,0 +1,17 @@
+{
+  "type": "apotheosis:affix_loot_entry",
+  "stack": {
+    "count": 1,
+    "id": "irons_spellbooks:netherite_spell_book"
+  },
+  "weights": {
+    "summit": {
+      "quality": 2.0,
+      "weight": 3
+    },
+    "pinnacle": {
+      "quality": 2.0,
+      "weight": 5
+    }
+  }
+}

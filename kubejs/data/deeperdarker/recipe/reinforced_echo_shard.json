@@ -13,12 +13,15 @@
     },
     "R": {
       "item": "deeperdarker:resonarium"
+    },
+    "D": {
+      "item": "wardentools:pale_shard"
     }
   },
   "pattern": [
     "PCR",
     "CEC",
-    "PCP"
+    "DCD"
   ],
   "result": {
     "count": 1,

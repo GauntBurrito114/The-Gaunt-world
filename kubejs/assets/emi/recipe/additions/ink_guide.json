@@ -1,0 +1,21 @@
+{
+  "type": "emi:info",
+  "text": [
+    "kubejs.emi.ink_guide.0",
+    "kubejs.emi.ink_guide.1",
+    "kubejs.emi.ink_guide.2",
+    "kubejs.emi.ink_guide.3",
+    "kubejs.emi.ink_guide.4",
+    "kubejs.emi.ink_guide.5",
+    "kubejs.emi.ink_guide.6",
+    "kubejs.emi.ink_guide.7"
+  ],
+  "stacks": [
+    "item:irons_spellbooks:common_ink",
+    "item:irons_spellbooks:uncommon_ink",
+    "item:irons_spellbooks:rare_ink",
+    "item:irons_spellbooks:epic_ink",
+    "item:irons_spellbooks:legendary_ink",
+    "item:irons_spellbooks:alchemist_cauldron"
+  ]
+}

@@ -1190,12 +1190,12 @@
     "size": 0.6
   },
   "b2_tip": {
-    "title": "陣の砲台",
-    "description": "魔法陣が出ている間、陣から 12 ブロック以内で一番近い敵へ、1 秒ごとに追尾する魔力の弾を撃つ(ダメージ 4 × 魔法威力)",
+    "title": "魔力の加護",
+    "description": "倒れるほどのダメージを受けても、最大マナの 50% を使って踏みとどまる(体力 30% で復帰、再生 II 5 秒・耐性 II 3 秒)。マナが足りないと出ない。5 分に 1 回。不死のトーテムより先に使われる。残り時間はホットバーの右に出る",
     "icon": {
       "type": "item",
       "data": {
-        "item": "minecraft:beacon"
+        "item": "minecraft:totem_of_undying"
       }
     },
     "frame": {
@@ -1210,7 +1210,7 @@
       {
         "type": "puffish_skills:tag",
         "data": {
-          "tag": "gauntskills.circle_turret"
+          "tag": "gauntskills.mana_ward"
         }
       }
     ],

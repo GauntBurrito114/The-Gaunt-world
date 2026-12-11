@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "wardentools:entities/deeplurker"
+    }
+  ],
+  "table": "kubejs:inject/abyss_deeplurker"
+}

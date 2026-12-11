@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCP",
+    "cGg",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "c": {
+      "tag": "c:chests"
+    },
+    "C": {
+      "item": "minecraft:repeater"
+    },
+    "G": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "g": {
+      "tag": "c:glass_blocks/colorless"
+    }
+  },
+  "result": {
+    "id": "toms_storage:storage_terminal"
+  }
+}

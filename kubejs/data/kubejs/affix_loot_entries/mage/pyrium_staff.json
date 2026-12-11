@@ -1,0 +1,21 @@
+{
+  "type": "apotheosis:affix_loot_entry",
+  "stack": {
+    "count": 1,
+    "id": "irons_spellbooks:pyrium_staff"
+  },
+  "weights": {
+    "ascent": {
+      "quality": 1.0,
+      "weight": 2
+    },
+    "summit": {
+      "quality": 2.0,
+      "weight": 4
+    },
+    "pinnacle": {
+      "quality": 2.0,
+      "weight": 4
+    }
+  }
+}

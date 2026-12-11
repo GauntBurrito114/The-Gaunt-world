@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "deeperdarker:reinforced_echo_shard"
+  },
+  "base": [
+    {
+      "item": "cataclysm_spellbooks:ignis_spell_book"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "darkermagic:volume_of_the_deep"
+  },
+  "template": {
+    "item": "deeperdarker:warden_upgrade_smithing_template"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "wardentools:entities/pale_wanderer"
+    }
+  ],
+  "table": "kubejs:inject/abyss_pale_wanderer"
+}

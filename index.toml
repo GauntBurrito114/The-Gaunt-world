@@ -14,7 +14,7 @@ hash = "fddd798cee759e403254baf2d07a96398f9e541274ff7ddd6dcb11cb0a82bc00"
 
 [[files]]
 file = "config/apotheosis/enchantments.cfg"
-hash = "eaa8452060923ecd605b826db761c3882251b2ce84ba095805d7e1fba700bf32"
+hash = "8c92d7f0ceca73b7b04b2a6aa186ef52354654f01bf18cd6d031d3c665960f1f"
 
 [[files]]
 file = "config/better-advanced-tooltips-client.toml"
@@ -27,6 +27,10 @@ hash = "43c241e6a04181fd39c6a603ef6d76bf06bc31bf9d0828f57b039682882451bf"
 [[files]]
 file = "config/curios-common.toml"
 hash = "4ce0bd34b13e7ba2848e27791707daa9245a18b62c95b22533c271fad3afc747"
+
+[[files]]
+file = "config/gauntabilities/gear.json"
+hash = "a3c167218df0a878e5a35652968c012c1618ede4488f48d1b01e0708f955b65a"
 
 [[files]]
 file = "config/rpgmoblevelingsystem/global_settings.json"
@@ -43,6 +47,26 @@ hash = "7084b06f7bb6f98ad91852e6666b8b163cba2b1c683a282c2e936e2598729318"
 [[files]]
 file = "config/twilightforest-common.toml"
 hash = "668c994e8aed6a9eb2e660374301eea891f85c2fb55a999a091e88308cb950ec"
+
+[[files]]
+file = "kubejs/assets/emi/recipe/additions/ink_brew_epic_ink.json"
+hash = "50143026c2e23289b3fafd01f05f6ad33e51434a4772efdaa7f9d4ce3a473f70"
+
+[[files]]
+file = "kubejs/assets/emi/recipe/additions/ink_brew_legendary_ink.json"
+hash = "cd27d0335cd7358c92ab7d7b47c172bf5808f87ce5a3c2ec50d2d48283c2f732"
+
+[[files]]
+file = "kubejs/assets/emi/recipe/additions/ink_brew_rare_ink.json"
+hash = "f10c6c2e9d8c9e7a7886c5928ca2865762970dd370a07988dd70654f7fb49fd2"
+
+[[files]]
+file = "kubejs/assets/emi/recipe/additions/ink_brew_uncommon_ink.json"
+hash = "b0192c442a0425e471069c9825460b4634c1adb4a3afbb50e3ab46f7e93d0972"
+
+[[files]]
+file = "kubejs/assets/emi/recipe/additions/ink_guide.json"
+hash = "43c0f47b021cd102afe4b5ef506c7ab2796e5fe420d77fe629faee28ffceb949"
 
 [[files]]
 file = "kubejs/assets/emi/recipe/additions/jewelry_overview.json"
@@ -186,11 +210,11 @@ hash = "0491bb6b593c56f57323c1814e1ea0b0ad61c8f7ef6acc76b39c681c87154137"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "ba45857c6a89c88b6494ef7793599bb0c33891e838f6d39f75457bd880db14c6"
+hash = "8f02536a9454fce5795a369a8978ca3650fba7ab41434bab58cf1ef0eb2e2e2e"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/ja_jp.json"
-hash = "f985fbcd1e0d770c82b86c4816382517d5f0cb5ef4d01bc9f6ce727de543cb1a"
+hash = "04f676cc9beb4f29780e016c9097f6b4cac2ee1210cace9bdb1c94261a9f57e8"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/blood_moon_horn.json"
@@ -237,6 +261,10 @@ file = "kubejs/client_scripts/mob_level_display.js"
 hash = "b8f4b30d6cc197e4c479007afefc541623f6720f32d8fb0126a55b771e5fa585"
 
 [[files]]
+file = "kubejs/client_scripts/t55_hide_items.js"
+hash = "2e5715b09fedda041299e0680be67a145ec108585e2970f67e47c2ce5405dc51"
+
+[[files]]
 file = "kubejs/data/apotheosis/data_maps/item/loot_category_overrides.json"
 hash = "e896c2b975b67da88d9b6c469a87ff5181112d3c8f08f48bdd84332c81ab2298"
 
@@ -261,6 +289,10 @@ file = "kubejs/data/cataclysm/accessories/slot/talisman.json"
 hash = "4c0c702dbb987949dbd33a693bf99f1823a30e2316c9021d9bde3dc9fbf4ec15"
 
 [[files]]
+file = "kubejs/data/cataclysm/loot_table/entities/ignis.json"
+hash = "f56899720ea5d01859cd7d63eeab467905f5b8af1fab3f95025a0010522eec8a"
+
+[[files]]
 file = "kubejs/data/cataclysm/recipe/cursium_upgrade_smithing_template.json"
 hash = "06aeb25ac293e433cd4e4835706ce92231644b7e27b290fd2b46209b42599ce2"
 
@@ -270,35 +302,35 @@ hash = "28c26f2e0f421db364df0259ff987eb7b8ce2b9c2e4ad764f58fa795d6a3ab0a"
 
 [[files]]
 file = "kubejs/data/cataclysm/recipe/smithing/cursium_boots.json"
-hash = "ebbd780eea4f675a4477322dbdde10f04ac53f069eadfc6b7d3e43c99d0e996c"
+hash = "6437a03e27e057ae563fa2b0477c1e471c77ce0b582afbcf88bcba39dd291a97"
 
 [[files]]
 file = "kubejs/data/cataclysm/recipe/smithing/cursium_chestplate.json"
-hash = "55536ac7a34aa396a7200b2265fd671a5c658738d56d683ae3b74c33d32a3bfa"
+hash = "8bc9b3b1ef73570c6f498e89e3fedfa3368cd6a96cd039a9327c6fbb430d3758"
 
 [[files]]
 file = "kubejs/data/cataclysm/recipe/smithing/cursium_helmet.json"
-hash = "853232e856a8a004bd2c55dcd6fe76e7c13f495b4ad2cd862a8c2efba8c49009"
+hash = "c3367680de515205703fe0c9fd5a794111212d8724dfacd9589d1a8a352e199d"
 
 [[files]]
 file = "kubejs/data/cataclysm/recipe/smithing/cursium_leggings.json"
-hash = "72f04945cb665a72389e1329bf629b551e1ff28665b0820ccdf11d376b8623a1"
+hash = "de625052935a0806b075006cbc78b69761c76086d42086edd126dea66f871127"
 
 [[files]]
 file = "kubejs/data/cataclysm/recipe/smithing/ignitium_boots.json"
-hash = "970a53000f53e7c8a63daeee5bf450779ebb683d9d0ace41301a120890637fb3"
+hash = "c5e80097f3d9f8f0b840712bcdf10ef4ed79dd749a68f208a40997416932e70d"
 
 [[files]]
 file = "kubejs/data/cataclysm/recipe/smithing/ignitium_chestplate.json"
-hash = "243c417fd3446f24cd40baa053041ced0c0b3544f1dfbfdf3fb9ac0ee0e27862"
+hash = "05ba808d96cde8f6103cd2a4948e6fc1643e2879fc98487353a50a9d64e8238a"
 
 [[files]]
 file = "kubejs/data/cataclysm/recipe/smithing/ignitium_helmet.json"
-hash = "54a3656f6a02de8eb3bf90a151740fc0837608b945b19bcf5c8ae5ff294210bf"
+hash = "f3dd9fcd79d8e97ea51d2709125294b4007aae7e3ee5c98750f5047b160fbf85"
 
 [[files]]
 file = "kubejs/data/cataclysm/recipe/smithing/ignitium_leggings.json"
-hash = "a3321688441ed35d8ba5ffb2fac57371de232913db8f134d2f990782b5bef76f"
+hash = "0e2ab137260cad387894bf5e5b99d81db80016cbb29c45f84a74979de301ea72"
 
 [[files]]
 file = "kubejs/data/curios/tags/item/belt.json"
@@ -309,24 +341,64 @@ file = "kubejs/data/curios/tags/item/ring.json"
 hash = "83eebf98ea616ecb40da771fa2d7840caafe187dad00d9688caa26abf708f3ca"
 
 [[files]]
+file = "kubejs/data/darkermagic/recipe/warden_mage_boots.json"
+hash = "0227e4e094af6b5e4f98d66d3dd8bab3ce06e56cbc64373fb952bfaf059a2cca"
+
+[[files]]
+file = "kubejs/data/darkermagic/recipe/warden_mage_chestplate.json"
+hash = "8790f2bc42594d948f209837c71dc59c2849d45b48a1a4705af8697da3528876"
+
+[[files]]
+file = "kubejs/data/darkermagic/recipe/warden_mage_helmet.json"
+hash = "6d15f2af1fca91b33f2ba5bb3c5aa0e9c84268e4f9c7420815ea4e4e6a77ae85"
+
+[[files]]
+file = "kubejs/data/darkermagic/recipe/warden_mage_leggings.json"
+hash = "4774f9ed3ad77c08811b1af4e8bd3ba24ee10ae40481da9de4388eb57665327d"
+
+[[files]]
+file = "kubejs/data/darkermagic/recipe/warden_spell_book.json"
+hash = "db9e3377e902df1b480fd8a7e7aaad870ced345ca0047bee6d119e2f9cddceff"
+
+[[files]]
 file = "kubejs/data/deeperdarker/recipe/reinforced_echo_shard.json"
-hash = "22005cd3c1b1e81368fcce99f41ec6ab5ed23b9487340055a2db81cee5da29e4"
+hash = "4758be69aeade46d6316ae964bcf1046e9fce67a9d6bc8ee5701ab2f2fd4bc66"
+
+[[files]]
+file = "kubejs/data/deeperdarker/recipe/warden_axe_smithing.json"
+hash = "72dbbb43b00046e246a6482686775359faa98aa4349ba126c4b96d72a5806624"
 
 [[files]]
 file = "kubejs/data/deeperdarker/recipe/warden_boots_smithing.json"
-hash = "9fc2313342f59caa584970b50edaa921841401135005bf00e9fae0d1bc60e262"
+hash = "f0571bdb6ac1fbc2462b96e1843395351f997d39d41d9b53274d3e35f605f23e"
 
 [[files]]
 file = "kubejs/data/deeperdarker/recipe/warden_chestplate_smithing.json"
-hash = "6c5554af1c9f048021e54ef6b1d87062e290f485ceb13dc580a5578df4a62955"
+hash = "05ba1d555ebfe7747f9c88dff94dd3fc0d4bfe74d6870c48b58690e3c32fa072"
 
 [[files]]
 file = "kubejs/data/deeperdarker/recipe/warden_helmet_smithing.json"
-hash = "b527f482d133ab452f61f00867918e3c4161bc8e129a757c5acbc986e4ad1050"
+hash = "b0a33e1b3801777cac1b7a376b8e63b5538dda64189fd50ca00f66fb8c52b6a0"
+
+[[files]]
+file = "kubejs/data/deeperdarker/recipe/warden_hoe_smithing.json"
+hash = "f173a50d06f5e793c6fc83764b1283a19fa501ba823508f6e78f7a8222700a1b"
 
 [[files]]
 file = "kubejs/data/deeperdarker/recipe/warden_leggings_smithing.json"
-hash = "85e8d9cd62453c91f4dd161716071f31013148bbf3fdbb145773e81e5b8b0cd0"
+hash = "32a6e709c064ed206d236bd82fb2f6f7df35a7fb58662c73d31561e33e7d769e"
+
+[[files]]
+file = "kubejs/data/deeperdarker/recipe/warden_pickaxe_smithing.json"
+hash = "e7a29238b5a4224cc4b5ece16dd6cea8b81c00b661ae67e579ead1177e317b27"
+
+[[files]]
+file = "kubejs/data/deeperdarker/recipe/warden_shovel_smithing.json"
+hash = "26aa7e5d084363f1dfec4346e4586291793e06d6d6d065a9da594bd41fc53ce7"
+
+[[files]]
+file = "kubejs/data/deeperdarker/recipe/warden_sword_smithing.json"
+hash = "aeb6c434d4dc4a25f711b612b74e0b356e9184936625dd675cb374111ac008f3"
 
 [[files]]
 file = "kubejs/data/enhancedcelestials/enhancedcelestials/lunar/event/blood_moon.json"
@@ -422,7 +494,7 @@ hash = "6cf44f431d2aac412a219b765562538542cdbfac677c8e171eecbc6f5bf75ca2"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mage/definitions.json"
-hash = "6586eb55622ae7ad68280c3e82041daaf2a2d6ce86303000642fa10d1f8a8ec5"
+hash = "229472b6d72f1d042541bac287c919389e923ba87630f1005154a751a7bc86d2"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mage/experience.json"
@@ -509,12 +581,160 @@ file = "kubejs/data/irons_apothic/gems/external/sirens_aquamarine.json"
 hash = "f84ffe73c9e5b3c63ae716f0d32906e9e40d613dd8e4cc756d914e4db9fc5666"
 
 [[files]]
+file = "kubejs/data/irons_spellbooks/recipe/alchemist_cauldron/brew_epic_ink.json"
+hash = "09cf607d7455628eacacc7d1976f4ef9315d15a6c3dee378f14b0b20182ba6c8"
+
+[[files]]
 file = "kubejs/data/irons_spellbooks/recipe/alchemist_cauldron/brew_legendary_ink.json"
-hash = "1a68f58fe2b364ed1676be6bcd2a72075fcf95d7a2d1ade2329ab1db6e8f4351"
+hash = "afdaee002288a192eae03ee89b376b7f1e2c5d33e0d728bf63061a4a04204963"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/recipe/alchemist_cauldron/brew_rare_ink.json"
+hash = "ed7e9d53a1fa2361200242e705227508add4898ae7c1de1864ca827c46e92cb8"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/recipe/alchemist_cauldron/brew_uncommon_ink.json"
+hash = "ab7b1e18bef971c6306ad60482e963120576c7de472d225889c75fa75aeb2a91"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/recipe/scroll_forge.json"
+hash = "d0aca73b85fda2e98ab90391a325107f88f97ad41a36d3bcc12bc3135bf1dfd8"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/tags/item/fire_focus.json"
+hash = "ac329827477c4e9e9f048db6203b3b00ad544900e9c5c3456e41c26a05543cb5"
+
+[[files]]
+file = "kubejs/data/kubejs/affix_loot_entries/mage/artificer_cane.json"
+hash = "e79ba3aa5a84746a640d88d3890818bd645af45edd37b3ddafb7cdeea95f4ff5"
+
+[[files]]
+file = "kubejs/data/kubejs/affix_loot_entries/mage/copper_spell_book.json"
+hash = "9cd4fdf105f9bac87f83dc48a793ef6758e695f9251a3df7560a2e579cef614f"
+
+[[files]]
+file = "kubejs/data/kubejs/affix_loot_entries/mage/diamond_spell_book.json"
+hash = "af1ce630ddbc8731337ff1458397052166ac99bfcc1148e48b4d21a6f1f9f288"
+
+[[files]]
+file = "kubejs/data/kubejs/affix_loot_entries/mage/gold_spell_book.json"
+hash = "279db46b460a1c28ee8dac44f0d7eed4a4e71bb53f9be7ecdaeb44fd776cd9e0"
+
+[[files]]
+file = "kubejs/data/kubejs/affix_loot_entries/mage/graybeard_staff.json"
+hash = "a2ad921b242c8a022ac4011129398e2caa2fb25e0c6d4f21ef5b908bc6d2ec4b"
+
+[[files]]
+file = "kubejs/data/kubejs/affix_loot_entries/mage/ice_staff.json"
+hash = "dbfbfd83a86401e08fdb7456df47b89173bd8c1a0322d13268f2d4555ee3c96b"
+
+[[files]]
+file = "kubejs/data/kubejs/affix_loot_entries/mage/iron_spell_book.json"
+hash = "b7e486e861b87fd0f5822fef85de21c50ef973ec361912f78af340f0708dc8f2"
+
+[[files]]
+file = "kubejs/data/kubejs/affix_loot_entries/mage/lightning_rod.json"
+hash = "0042e9bd9cc92311ac6e4600fcce5fd2b23142a12b06a6edc5111f7551993fb1"
+
+[[files]]
+file = "kubejs/data/kubejs/affix_loot_entries/mage/netherite_spell_book.json"
+hash = "7e7382eaa48306ade32986c7354be96e21d7a433a857d071c6b711870aa628d6"
+
+[[files]]
+file = "kubejs/data/kubejs/affix_loot_entries/mage/pyrium_staff.json"
+hash = "86e902cc47599c9033a6221d0c024861b8de9e1b38ed7abddf55b68c1eaae8b6"
+
+[[files]]
+file = "kubejs/data/kubejs/enchantment/familiar_pact.json"
+hash = "b00c23b28c748d41678107b6b0db8e71b9cac9c2b1dc42417d9a17dbe7a4e446"
+
+[[files]]
+file = "kubejs/data/kubejs/enchantment/quick_casting.json"
+hash = "ab40e08fa3dbbd2eb8ac084bac69c2f77ba66122a6a549768f6ca3719a355b7c"
+
+[[files]]
+file = "kubejs/data/kubejs/enchantment/spell_amplification.json"
+hash = "657c780f4acda5bcd3297d56b9bf5837a8205edc8a77562e63b84ffe3639a6e2"
+
+[[files]]
+file = "kubejs/data/kubejs/enchantment/steady_breath.json"
+hash = "600a9159581b8e26b280c44911d8151228b437a8b4e2e0b0b6da9b50b360a0fa"
+
+[[files]]
+file = "kubejs/data/kubejs/enchantment/warding_sigil.json"
+hash = "57c909f31953c900251cf20010cf9ca1263c5fd9946408b189ade6528e7a0148"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_modifiers/abyss_chest.json"
+hash = "0cf62968aff750c14d193f2d38611783e5fa18a627c632ada016878b32cc1b0a"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_modifiers/abyss_citadel.json"
+hash = "e7356e4b8850247ac4b804435fff6cff7e54b5e75d53e35a4dfe272770968f89"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_modifiers/abyss_deeplurker.json"
+hash = "4d9423c74f2bb7800f4bb8474826d88f365b579f1b21b6dc50b7d939d1952562"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_modifiers/abyss_pale_wanderer.json"
+hash = "68804376537be84e9d18c678b1ec1279f88f2cb2e933bc4d5b297b007d39a406"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_modifiers/abyss_shadow.json"
+hash = "09a90d874a420ffe916731d73f24c70c7cd3097eaa0797888ff4f712c3ea3033"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_modifiers/abyss_temper.json"
+hash = "6c228a0b7efb1755cfd943088bdcb61f492c51a0b0c0f5f09f9438d6e0897f04"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_modifiers/nether_wart.json"
+hash = "23d1f2b181120a302b37630971026917381a4b72ebd621b9610b1c856cd2c57b"
 
 [[files]]
 file = "kubejs/data/kubejs/loot_table/ascendant/elite.json"
 hash = "da962ce8a7b0df756d3ee19762e663fc788d039053b1da5d987b52bdf203d08b"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/inject/abyss_chest.json"
+hash = "bd45f3582e1fd3ee7324e273cb0d0d8be66529586ced550c8b732432c19040c8"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/inject/abyss_citadel.json"
+hash = "7299a9744e812fe042891f0f675ac86f3cc92a9b14bd5327d39e63df8ccf24cf"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/inject/abyss_deeplurker.json"
+hash = "bc7fcd7649fd03ca42278042b18ff8bb2e26decb28b2755d18a047dba0bac322"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/inject/abyss_pale_wanderer.json"
+hash = "6cf0e2808ba23b3d3a73eb2227b6a8f13b4b593d1a665d5752cca44c9522b3bf"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/inject/abyss_shadow.json"
+hash = "a58d3f4911480ca7ac1811cabb01b89e90db746d2a1014d39cea7b955efb6868"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/inject/abyss_temper.json"
+hash = "45d84ae355981695a9c8c6ea801c181df140b6a71c41b5b4d926e24b729ebc4e"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/inject/nether_wart.json"
+hash = "84fa8ccbd5f586012e99efe948856bf95be6a9e63706b49bb941510e3054755f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/blank_rune.json"
+hash = "80d337b7f3e7a127d54feb26b5dff5f2985a1d8562fce7192734f2b81f3f6ccb"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/cinder_essence.json"
+hash = "07a9b477088964ab95c8d80c84c5d619212d4162840053b336bea297bda0baa8"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/common_ink.json"
+hash = "e13208a02c933f94a3323dfb5b09ad6c7d98b16757b1f668e333f4325f1b861a"
 
 [[files]]
 file = "kubejs/data/kubejs/recipe/salvaging/aether/aether_aechor_petal_0_1.json"
@@ -1437,6 +1657,46 @@ file = "kubejs/data/minecraft/enchantment/unbreaking.json"
 hash = "7844efe6dc40df55047a7b60bc79382ed27bd46f5ee4be155772e651b9079190"
 
 [[files]]
+file = "kubejs/data/minecraft/tags/enchantment/in_enchanting_table.json"
+hash = "acf7daca5ea2180df3707ea90abb7d5a95a924d2fdb053033bcd3579d7a1a567"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/enchantment/non_treasure.json"
+hash = "acf7daca5ea2180df3707ea90abb7d5a95a924d2fdb053033bcd3579d7a1a567"
+
+[[files]]
+file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
+hash = "98d319850f26a4cdac0da3ceef09d6e8d7bab3e8d04881cacb7d30a88aee9530"
+
+[[files]]
+file = "kubejs/data/toms_storage/recipe/inventory_cable_connector.json"
+hash = "cafcc2bc3748138274fd5decba62d4e9beada4fe4eee960be3959a6e22880606"
+
+[[files]]
+file = "kubejs/data/toms_storage/recipe/inventory_connector.json"
+hash = "4c8c52c50386c36f96075af160da62661e66a9adb53e79515800560d98b2b711"
+
+[[files]]
+file = "kubejs/data/toms_storage/recipe/level_emitter.json"
+hash = "97a7998850a7e7d0e4b463892c7b99269b54ab0fd628dc4e39c202006efdb05f"
+
+[[files]]
+file = "kubejs/data/toms_storage/recipe/poly_item_filter.json"
+hash = "4aaa9aa8378c7981a9c00ce98a3a3025cb18b23c32c517f9c4524d116ca5757f"
+
+[[files]]
+file = "kubejs/data/toms_storage/recipe/storage_terminal.json"
+hash = "332c2d0db212547b8663b2b4bd07cff167fde0fca0e862ab1f8cdf88370cd167"
+
+[[files]]
+file = "kubejs/data/toms_storage/recipe/tag_item_filter.json"
+hash = "2e8a866bb5e952e5432fcaf76569df6cb0ac1897c99b0d8b84b2dcce42a498a9"
+
+[[files]]
+file = "kubejs/data/toms_storage/recipe/wireless_terminal.json"
+hash = "fbe43db2abdea005d1ecc75a641c078f0d673dcde63788b288effd20ea2facfb"
+
+[[files]]
 file = "kubejs/data/twilightforest/loot_table/entities/alpha_yeti.json"
 hash = "e2dfc0a794a901b0c7ed7bda431e0c9771bd6de6b9a55378ffbac32e084217c1"
 
@@ -1463,6 +1723,14 @@ hash = "b251d80bd2c96f149dc5b57fa75708e1b0e7ba70ca4f325992948dde9c3ffd95"
 [[files]]
 file = "kubejs/data/twilightforest/loot_table/entities/ur_ghast.json"
 hash = "6174efe55edc0874fc939bc11745c0f4c0c2b1663cd9ae755057c492f20ba77c"
+
+[[files]]
+file = "kubejs/data/twilightforest/recipe/equipment/fiery_pickaxe.json"
+hash = "96ca06935511009b7eb4faed34ab9adcb45e294ea73bd6bedcc4011b4584deb1"
+
+[[files]]
+file = "kubejs/data/twilightforest/recipe/equipment/fiery_sword.json"
+hash = "b79562f5ac0fa0c7078ecaf98b3cd006909a910eed7620711631f6a10d6439c3"
 
 [[files]]
 file = "kubejs/data/twilightforest/tags/entity_type/multiplayer_inclusive_entities.json"
@@ -1509,8 +1777,16 @@ file = "kubejs/server_scripts/quest_gear.js"
 hash = "4b348569dc40c3202d5d43ef65bc729df8d6b33eaa5d071b828f0d46421330f5"
 
 [[files]]
+file = "kubejs/server_scripts/t55_recipes.js"
+hash = "e19840c6181a652dd86345d00fc8123153c1b1b463bd22e3b5d3e5128fe79801"
+
+[[files]]
+file = "kubejs/server_scripts/test_loot_command.js"
+hash = "2f067017d415f425b55033a180cfc8cade11432e5e5809016b4587907db2b1ba"
+
+[[files]]
 file = "kubejs/server_scripts/zenith.js"
-hash = "8daae43d70786e8fbe6b875c03c5bd2683bdccdf3116739844fc0b9ae12ed7ed"
+hash = "2f254dfc0d12923af5db5cf5757c7d23dcb207e74574f3f4fa61a6d83da17c5f"
 
 [[files]]
 file = "kubejs/server_scripts/zenith_sound.js"
@@ -1637,7 +1913,7 @@ metafile = true
 
 [[files]]
 file = "mods/bclib-neoforge.pw.toml"
-hash = "ccc2375ddc4d71220ac2a93fb50651f598b6aaf866de45847578682a7c77ab21"
+hash = "09856464856e09a9ebd9968864dbe9293907b3411c5f7b23c1b4880569167eb4"
 metafile = true
 
 [[files]]
@@ -1652,12 +1928,12 @@ metafile = true
 
 [[files]]
 file = "mods/betterend-neoforge.pw.toml"
-hash = "e11810355fe766d8b5855b608d9f635add7f420a7aad4d8b9ee310328f3b4702"
+hash = "c061b3589194809d72c978d5bd47d7c3edb9a935a3f135e475cd1193ab4847c5"
 metafile = true
 
 [[files]]
 file = "mods/betternether-neoforge.pw.toml"
-hash = "10a5bebb4ca2e486071fedf763d708cdd40222f4008de30b4541a89cc76d3fb8"
+hash = "4c15676418ffa5f1794a17b44cc6997d1b98e502a94d9a1030447915a505ad12"
 metafile = true
 
 [[files]]
@@ -1852,7 +2128,7 @@ metafile = true
 
 [[files]]
 file = "mods/gauntabilities-1.0.0.jar"
-hash = "2c3854758568bb4f169ae9a4ffad1c81b6a481cb5754a0752880e312e6b39271"
+hash = "cffc12fadc1f8b309678d73bd61ed666cb4fdb44c421fc58ebc280826b8508a6"
 
 [[files]]
 file = "mods/geckolib.pw.toml"
@@ -2177,6 +2453,11 @@ hash = "a9afe82b3d1b4975dd9f8b3272898450aeb29365678b3779059977301f88c101"
 metafile = true
 
 [[files]]
+file = "mods/trashslot.pw.toml"
+hash = "c1e0c805d5ccd49535a6820aa8a2461a516437f90312fcadd393f928e3ce7bf2"
+metafile = true
+
+[[files]]
 file = "mods/twilight-endgame.pw.toml"
 hash = "3f4c1ef847e6b1bd6535b9a228ded3bb2828dd3819648664bff179c287a6961c"
 metafile = true
@@ -2198,12 +2479,12 @@ metafile = true
 
 [[files]]
 file = "mods/worldweaver-neoforge.pw.toml"
-hash = "bc2d182c42d9ea9960899113e46bea551d18c889e5938fed1f0f972e6235a9d8"
+hash = "b19e4cefd7247ef70faaa60727297a49ded5ab02b7164b5344342e7a258db896"
 metafile = true
 
 [[files]]
 file = "mods/wunderlib-neoforge.pw.toml"
-hash = "8fad79f7dff7b935837d20dfd57d11ed0701c5f80d466f130044594c4c64307e"
+hash = "59f0ddb50597f1bec9a062ff4a2b11215541494ac74a61214358a4b5994164a8"
 metafile = true
 
 [[files]]

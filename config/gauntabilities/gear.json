@@ -1,0 +1,444 @@
+{
+  "_comment": "T53 装備とワールドティア(gauntabilities)。値は攻略チャート第 5 版の強さの目安。/worldtier reload で読み直す",
+  "armor_cap": 60,
+  "toughness_cap": 40,
+  "spell_rarity_cap": true,
+  "tiers": {
+    "_comment": "段 → その段から使えるアイテム。末尾の * は前方一致。載っていないアイテムはいつでも使える。複数に当たれば大きい段",
+    "2": [
+      "aether:valkyrie_helmet",
+      "aether:valkyrie_chestplate",
+      "aether:valkyrie_leggings",
+      "aether:valkyrie_boots",
+      "aether:valkyrie_gloves",
+      "aether:phoenix_helmet",
+      "aether:phoenix_chestplate",
+      "aether:phoenix_leggings",
+      "aether:phoenix_boots",
+      "aether:phoenix_gloves",
+      "mowziesmobs:wrought_axe",
+      "mowziesmobs:wrought_helmet",
+      "twilightforest:fiery_helmet",
+      "twilightforest:fiery_chestplate",
+      "twilightforest:fiery_leggings",
+      "twilightforest:fiery_boots",
+      "twilightforest:fiery_sword",
+      "twilightforest:fiery_pickaxe",
+      "twilightforest:knightmetal_*",
+      "twilightforest:yeti_helmet",
+      "twilightforest:yeti_chestplate",
+      "twilightforest:yeti_leggings",
+      "twilightforest:yeti_boots",
+      "twilightforest:steeleaf_*",
+      "irons_spellbooks:archevoker_helmet",
+      "irons_spellbooks:archevoker_chestplate",
+      "irons_spellbooks:archevoker_leggings",
+      "irons_spellbooks:archevoker_boots",
+      "irons_spellbooks:cryomancer_helmet",
+      "irons_spellbooks:cryomancer_chestplate",
+      "irons_spellbooks:cryomancer_leggings",
+      "irons_spellbooks:cryomancer_boots",
+      "irons_spellbooks:cultist_helmet",
+      "irons_spellbooks:cultist_chestplate",
+      "irons_spellbooks:cultist_leggings",
+      "irons_spellbooks:cultist_boots",
+      "irons_spellbooks:electromancer_helmet",
+      "irons_spellbooks:electromancer_chestplate",
+      "irons_spellbooks:electromancer_leggings",
+      "irons_spellbooks:electromancer_boots",
+      "irons_spellbooks:plagued_helmet",
+      "irons_spellbooks:plagued_chestplate",
+      "irons_spellbooks:plagued_leggings",
+      "irons_spellbooks:plagued_boots",
+      "irons_spellbooks:priest_helmet",
+      "irons_spellbooks:priest_chestplate",
+      "irons_spellbooks:priest_leggings",
+      "irons_spellbooks:priest_boots",
+      "irons_spellbooks:shadowwalker_helmet",
+      "irons_spellbooks:shadowwalker_chestplate",
+      "irons_spellbooks:shadowwalker_leggings",
+      "irons_spellbooks:shadowwalker_boots",
+      "irons_spellbooks:lightning_rod",
+      "irons_spellbooks:pyromancer_helmet",
+      "irons_spellbooks:pyromancer_chestplate",
+      "irons_spellbooks:pyromancer_leggings",
+      "irons_spellbooks:pyromancer_boots"
+    ],
+    "3": [
+      "twilight_endgame:ruler_of_the_land_sword",
+      "irons_spellbooks:necronomicon_spell_book",
+      "irons_spellbooks:blood_staff",
+      "irons_spellbooks:improved_blood_staff",
+      "cataclysm:cursium_*",
+      "cataclysm:soul_render",
+      "born_in_chaos_v1:dark_metal_armor_*",
+      "born_in_chaos_v1:sharpened_dark_metal_sword",
+      "minecraft:netherite_sword",
+      "minecraft:netherite_axe",
+      "minecraft:netherite_pickaxe",
+      "minecraft:netherite_shovel",
+      "minecraft:netherite_hoe",
+      "minecraft:netherite_helmet",
+      "minecraft:netherite_chestplate",
+      "minecraft:netherite_leggings",
+      "minecraft:netherite_boots",
+      "betterend:netherite_hammer",
+      "irons_spellbooks:boreal_blade",
+      "irons_spellbooks:netherite_spell_book",
+      "irons_spellbooks:netherite_mage_*",
+      "cataclysm_spellbooks:cursium_mage_*",
+      "ars_nouveau:apprentice_spell_book",
+      "irons_spellbooks:pyrium_staff",
+      "cataclysm_spellbooks:soul_brazier",
+      "cataclysm_spellbooks:spirit_sunderer"
+    ],
+    "4": [
+      "cataclysm:ignitium_*",
+      "cataclysm:the_incinerator",
+      "iceandfire:dragonsteel_fire_helmet",
+      "iceandfire:dragonsteel_fire_chestplate",
+      "iceandfire:dragonsteel_fire_leggings",
+      "iceandfire:dragonsteel_fire_boots",
+      "iceandfire:dragonsteel_ice_helmet",
+      "iceandfire:dragonsteel_ice_chestplate",
+      "iceandfire:dragonsteel_ice_leggings",
+      "iceandfire:dragonsteel_ice_boots",
+      "iceandfire:dragonsteel_lightning_helmet",
+      "iceandfire:dragonsteel_lightning_chestplate",
+      "iceandfire:dragonsteel_lightning_leggings",
+      "iceandfire:dragonsteel_lightning_boots",
+      "iceandfire:dragonsteel_fire_sword",
+      "iceandfire:dragonsteel_fire_axe",
+      "iceandfire:dragonsteel_fire_pickaxe",
+      "iceandfire:dragonsteel_fire_shovel",
+      "iceandfire:dragonsteel_fire_hoe",
+      "iceandfire:dragonsteel_ice_sword",
+      "iceandfire:dragonsteel_ice_axe",
+      "iceandfire:dragonsteel_ice_pickaxe",
+      "iceandfire:dragonsteel_ice_shovel",
+      "iceandfire:dragonsteel_ice_hoe",
+      "iceandfire:dragonsteel_lightning_sword",
+      "iceandfire:dragonsteel_lightning_axe",
+      "iceandfire:dragonsteel_lightning_pickaxe",
+      "iceandfire:dragonsteel_lightning_shovel",
+      "iceandfire:dragonsteel_lightning_hoe",
+      "cataclysm_spellbooks:ignis_*",
+      "deeperdarker:warden_helmet",
+      "deeperdarker:warden_chestplate",
+      "deeperdarker:warden_leggings",
+      "deeperdarker:warden_boots",
+      "deeperdarker:warden_sword",
+      "deeperdarker:warden_axe",
+      "deeperdarker:warden_pickaxe",
+      "deeperdarker:warden_shovel",
+      "deeperdarker:warden_hoe",
+      "cataclysm:ceraunus",
+      "darkermagic:volume_of_the_deep",
+      "darkermagic:warden_mage_*",
+      "darkermagic:whisper_staff",
+      "cataclysm_spellbooks:excelsius_*",
+      "ars_nouveau:archmage_spell_book",
+      "wardentools:deepcristal_*"
+    ],
+    "5": [
+      "wardentools:radiance_cristal_*",
+      "cataclysm:tidal_claws",
+      "cataclysm:void_forge",
+      "cataclysm_spellbooks:abyssal_warlock_*",
+      "betterend:terminite_*",
+      "betterend:aeternium_*",
+      "betterend:crystalite_*",
+      "zenith:zenith",
+      "gauntabilities:astral_staff",
+      "cataclysm_spellbooks:void_staff"
+    ]
+  },
+  "armor": [
+    {
+      "_name": "ワルキューレ 20 → 21",
+      "items": [
+        "aether:valkyrie_helmet",
+        "aether:valkyrie_chestplate",
+        "aether:valkyrie_leggings",
+        "aether:valkyrie_boots"
+      ],
+      "total": 21
+    },
+    {
+      "_name": "不死鳥 20 → 21",
+      "items": [
+        "aether:phoenix_helmet",
+        "aether:phoenix_chestplate",
+        "aether:phoenix_leggings",
+        "aether:phoenix_boots"
+      ],
+      "total": 21
+    },
+    {
+      "_name": "灼熱 24 → 26",
+      "items": [
+        "twilightforest:fiery_helmet",
+        "twilightforest:fiery_chestplate",
+        "twilightforest:fiery_leggings",
+        "twilightforest:fiery_boots"
+      ],
+      "total": 26
+    },
+    {
+      "_name": "カーシウム 28 → 33",
+      "items": [
+        "cataclysm:cursium_helmet",
+        "cataclysm:cursium_chestplate",
+        "cataclysm:cursium_leggings",
+        "cataclysm:cursium_boots"
+      ],
+      "total": 33
+    },
+    {
+      "_name": "暗黒金属 24 → 30",
+      "items": [
+        "born_in_chaos_v1:dark_metal_armor_helmet",
+        "born_in_chaos_v1:dark_metal_armor_chestplate",
+        "born_in_chaos_v1:dark_metal_armor_leggings",
+        "born_in_chaos_v1:dark_metal_armor_boots"
+      ],
+      "total": 30
+    },
+    {
+      "_name": "イグニチウム 32 → 34",
+      "items": [
+        "cataclysm:ignitium_helmet",
+        "cataclysm:ignitium_chestplate",
+        "cataclysm:ignitium_leggings",
+        "cataclysm:ignitium_boots"
+      ],
+      "total": 34
+    },
+    {
+      "_name": "火竜鋼 34 → 36",
+      "items": [
+        "iceandfire:dragonsteel_fire_helmet",
+        "iceandfire:dragonsteel_fire_chestplate",
+        "iceandfire:dragonsteel_fire_leggings",
+        "iceandfire:dragonsteel_fire_boots"
+      ],
+      "total": 36
+    },
+    {
+      "_name": "氷竜鋼 34 → 36",
+      "items": [
+        "iceandfire:dragonsteel_ice_helmet",
+        "iceandfire:dragonsteel_ice_chestplate",
+        "iceandfire:dragonsteel_ice_leggings",
+        "iceandfire:dragonsteel_ice_boots"
+      ],
+      "total": 36
+    },
+    {
+      "_name": "雷竜鋼 34 → 36",
+      "items": [
+        "iceandfire:dragonsteel_lightning_helmet",
+        "iceandfire:dragonsteel_lightning_chestplate",
+        "iceandfire:dragonsteel_lightning_leggings",
+        "iceandfire:dragonsteel_lightning_boots"
+      ],
+      "total": 36
+    },
+    {
+      "_name": "ウォーデン → 42",
+      "items": [
+        "deeperdarker:warden_helmet",
+        "deeperdarker:warden_chestplate",
+        "deeperdarker:warden_leggings",
+        "deeperdarker:warden_boots"
+      ],
+      "total": 42
+    },
+    {
+      "_name": "テルミナイト → 46(T5 の入り口と到達点の間、仮)",
+      "items": [
+        "betterend:terminite_helmet",
+        "betterend:terminite_chestplate",
+        "betterend:terminite_leggings",
+        "betterend:terminite_boots"
+      ],
+      "total": 46
+    },
+    {
+      "_name": "クリスタライト → 48(仮)",
+      "items": [
+        "betterend:crystalite_helmet",
+        "betterend:crystalite_chestplate",
+        "betterend:crystalite_leggings",
+        "betterend:crystalite_boots"
+      ],
+      "total": 48
+    },
+    {
+      "_name": "エテルニウム → 52(T5 の到達点)",
+      "items": [
+        "betterend:aeternium_helmet",
+        "betterend:aeternium_chestplate",
+        "betterend:aeternium_leggings",
+        "betterend:aeternium_boots"
+      ],
+      "total": 52
+    },
+    {
+      "_name": "系統のローブ cryomancer 20 → 22(魔導士の T2、T30 第 4 版)",
+      "items": [
+        "irons_spellbooks:cryomancer_helmet",
+        "irons_spellbooks:cryomancer_chestplate",
+        "irons_spellbooks:cryomancer_leggings",
+        "irons_spellbooks:cryomancer_boots"
+      ],
+      "total": 22
+    },
+    {
+      "_name": "系統のローブ electromancer 20 → 22(魔導士の T2、T30 第 4 版)",
+      "items": [
+        "irons_spellbooks:electromancer_helmet",
+        "irons_spellbooks:electromancer_chestplate",
+        "irons_spellbooks:electromancer_leggings",
+        "irons_spellbooks:electromancer_boots"
+      ],
+      "total": 22
+    },
+    {
+      "_name": "系統のローブ archevoker 20 → 22(魔導士の T2、T30 第 4 版)",
+      "items": [
+        "irons_spellbooks:archevoker_helmet",
+        "irons_spellbooks:archevoker_chestplate",
+        "irons_spellbooks:archevoker_leggings",
+        "irons_spellbooks:archevoker_boots"
+      ],
+      "total": 22
+    },
+    {
+      "_name": "系統のローブ cultist 20 → 22(魔導士の T2、T30 第 4 版)",
+      "items": [
+        "irons_spellbooks:cultist_helmet",
+        "irons_spellbooks:cultist_chestplate",
+        "irons_spellbooks:cultist_leggings",
+        "irons_spellbooks:cultist_boots"
+      ],
+      "total": 22
+    },
+    {
+      "_name": "系統のローブ priest 20 → 22(魔導士の T2、T30 第 4 版)",
+      "items": [
+        "irons_spellbooks:priest_helmet",
+        "irons_spellbooks:priest_chestplate",
+        "irons_spellbooks:priest_leggings",
+        "irons_spellbooks:priest_boots"
+      ],
+      "total": 22
+    },
+    {
+      "_name": "系統のローブ plagued 20 → 22(魔導士の T2、T30 第 4 版)",
+      "items": [
+        "irons_spellbooks:plagued_helmet",
+        "irons_spellbooks:plagued_chestplate",
+        "irons_spellbooks:plagued_leggings",
+        "irons_spellbooks:plagued_boots"
+      ],
+      "total": 22
+    },
+    {
+      "_name": "系統のローブ shadowwalker 20 → 22(魔導士の T2、T30 第 4 版)",
+      "items": [
+        "irons_spellbooks:shadowwalker_helmet",
+        "irons_spellbooks:shadowwalker_chestplate",
+        "irons_spellbooks:shadowwalker_leggings",
+        "irons_spellbooks:shadowwalker_boots"
+      ],
+      "total": 22
+    },
+    {
+      "_name": "紅蓮術師のローブ 20 → 22(段 2、ほかの系統のローブと同じ。T30 質問 3)",
+      "items": [
+        "irons_spellbooks:pyromancer_helmet",
+        "irons_spellbooks:pyromancer_chestplate",
+        "irons_spellbooks:pyromancer_leggings",
+        "irons_spellbooks:pyromancer_boots"
+      ],
+      "total": 22
+    },
+    {
+      "_name": "ネザライトの魔導士 20 → 28(段 3)",
+      "items": [
+        "irons_spellbooks:netherite_mage_helmet",
+        "irons_spellbooks:netherite_mage_chestplate",
+        "irons_spellbooks:netherite_mage_leggings",
+        "irons_spellbooks:netherite_mage_boots"
+      ],
+      "total": 28
+    },
+    {
+      "_name": "ウォーデンの魔導士 24 → 36(段 4)",
+      "items": [
+        "darkermagic:warden_mage_helmet",
+        "darkermagic:warden_mage_chestplate",
+        "darkermagic:warden_mage_leggings",
+        "darkermagic:warden_mage_boots"
+      ],
+      "total": 36
+    },
+    {
+      "_name": "エクセルシウス 24 → 36(段 4)",
+      "items": [
+        "cataclysm_spellbooks:excelsius_power_visors",
+        "cataclysm_spellbooks:excelsius_power_chestplate",
+        "cataclysm_spellbooks:excelsius_leggings",
+        "cataclysm_spellbooks:excelsius_greaves"
+      ],
+      "also": [
+        "cataclysm_spellbooks:excelsius_speed_visors",
+        "cataclysm_spellbooks:excelsius_resist_visors",
+        "cataclysm_spellbooks:excelsius_speed_chestplate",
+        "cataclysm_spellbooks:excelsius_resist_chestplate"
+      ],
+      "total": 36
+    },
+    {
+      "_name": "深淵の術士 20 → 44(段 5、魔導士の T5)",
+      "items": [
+        "cataclysm_spellbooks:abyssal_warlock_helmet",
+        "cataclysm_spellbooks:abyssal_warlock_chestplate",
+        "cataclysm_spellbooks:abyssal_warlock_leggings",
+        "cataclysm_spellbooks:abyssal_warlock_boots"
+      ],
+      "also": [
+        "cataclysm_spellbooks:abyssal_warlock_mask"
+      ],
+      "total": 44
+    },
+    {
+      "_name": "光輝の防具 → 44(T5 の入り口。ウォーデン 42 の鍛冶の上位、T55 / 2026-12-12)",
+      "items": [
+        "wardentools:radiance_cristal_helmet",
+        "wardentools:radiance_cristal_chestplate",
+        "wardentools:radiance_cristal_leggings",
+        "wardentools:radiance_cristal_boots"
+      ],
+      "total": 44
+    }
+  ],
+  "attack": {
+    "_comment": "表示の攻撃力(素手の 1 を含む)",
+    "aether:gravitite_sword": 8,
+    "twilightforest:fiery_sword": 13,
+    "twilight_endgame:ruler_of_the_land_sword": 14,
+    "cataclysm:soul_render": 18,
+    "irons_spellbooks:boreal_blade": 18,
+    "iceandfire:dragonsteel_fire_sword": 19,
+    "iceandfire:dragonsteel_ice_sword": 19,
+    "iceandfire:dragonsteel_lightning_sword": 19,
+    "cataclysm:the_incinerator": 19,
+    "deeperdarker:warden_sword": 25,
+    "cataclysm:ceraunus": 25,
+    "cataclysm:tidal_claws": 26,
+    "betterend:terminite_sword": 29,
+    "betterend:aeternium_sword": 33
+  }
+}

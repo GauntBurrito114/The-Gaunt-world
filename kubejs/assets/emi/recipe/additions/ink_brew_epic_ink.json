@@ -1,0 +1,23 @@
+{
+  "type": "emi:world_interaction",
+  "left": [
+    {
+      "type": "item",
+      "id": "irons_spellbooks:alchemist_cauldron"
+    },
+    {
+      "type": "item",
+      "id": "irons_spellbooks:rare_ink",
+      "amount": 4
+    }
+  ],
+  "right": {
+    "type": "item",
+    "id": "minecraft:gold_ingot"
+  },
+  "output": {
+    "type": "item",
+    "id": "irons_spellbooks:epic_ink",
+    "amount": 2
+  }
+}

@@ -45,17 +45,21 @@ ServerEvents.recipes(event => {
   }).id('kubejs:zenith')
 
   // 紅蝕の真珠: 神々の真珠を紅蝕の結晶 4 つで囲む
+  // 角にエンドの素材(T55、攻略チャート第 5 版): 竜の息 ×2(エンダードラゴン)・虚空のコア ×2(エンドの砦のエンダーゴーレム)。
+  // 真珠は Zenith と天球儀の杖(t55_recipes.js)の両方に使うので、ここに入れれば両方にエンドの素材が要る
   event.custom({
     type: 'minecraft:crafting_shaped',
     category: 'misc',
     pattern: [
-      ' C ',
+      'DCD',
       'CPC',
-      ' C ',
+      'VCV',
     ],
     key: {
       C: { item: 'kubejs:crimson_eclipse_crystal' },
       P: { item: 'apotheosis:godforged_pearl' },
+      D: { item: 'minecraft:dragon_breath' },
+      V: { item: 'cataclysm:void_core' },
     },
     result: {
       id: 'kubejs:crimson_eclipse_pearl',

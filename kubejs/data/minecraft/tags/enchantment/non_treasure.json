@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "kubejs:spell_amplification",
+    "kubejs:steady_breath",
+    "kubejs:quick_casting",
+    "kubejs:warding_sigil",
+    "kubejs:familiar_pact"
+  ]
+}

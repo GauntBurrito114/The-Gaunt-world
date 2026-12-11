@@ -1,0 +1,21 @@
+{
+  "type": "apotheosis:affix_loot_entry",
+  "stack": {
+    "count": 1,
+    "id": "irons_spellbooks:gold_spell_book"
+  },
+  "weights": {
+    "frontier": {
+      "quality": 1.0,
+      "weight": 5
+    },
+    "ascent": {
+      "quality": 1.0,
+      "weight": 6
+    },
+    "summit": {
+      "quality": 2.0,
+      "weight": 3
+    }
+  }
+}

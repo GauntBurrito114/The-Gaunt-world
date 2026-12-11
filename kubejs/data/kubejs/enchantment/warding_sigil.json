@@ -1,0 +1,35 @@
+{
+  "anvil_cost": 4,
+  "description": {
+    "translate": "enchantment.kubejs.warding_sigil"
+  },
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "amount": {
+          "type": "minecraft:linear",
+          "base": 0.03,
+          "per_level_above_first": 0.03
+        },
+        "attribute": "irons_spellbooks:spell_resist",
+        "id": "kubejs:enchantment.warding_sigil",
+        "operation": "add_multiplied_base"
+      }
+    ]
+  },
+  "max_cost": {
+    "base": 21,
+    "per_level_above_first": 11
+  },
+  "max_level": 5,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 11
+  },
+  "primary_items": "#curios:spellbook",
+  "slots": [
+    "body"
+  ],
+  "supported_items": "#curios:spellbook",
+  "weight": 5
+}

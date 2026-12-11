@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "entries": [
+    "kubejs:abyss_citadel",
+    "kubejs:abyss_chest",
+    "kubejs:abyss_deeplurker",
+    "kubejs:abyss_pale_wanderer",
+    "kubejs:abyss_temper",
+    "kubejs:abyss_shadow",
+    "kubejs:nether_wart"
+  ]
+}

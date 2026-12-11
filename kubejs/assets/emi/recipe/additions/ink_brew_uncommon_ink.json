@@ -1,0 +1,23 @@
+{
+  "type": "emi:world_interaction",
+  "left": [
+    {
+      "type": "item",
+      "id": "irons_spellbooks:alchemist_cauldron"
+    },
+    {
+      "type": "item",
+      "id": "irons_spellbooks:common_ink",
+      "amount": 4
+    }
+  ],
+  "right": {
+    "type": "item",
+    "id": "minecraft:copper_ingot"
+  },
+  "output": {
+    "type": "item",
+    "id": "irons_spellbooks:uncommon_ink",
+    "amount": 2
+  }
+}

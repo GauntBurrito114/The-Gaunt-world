@@ -5,16 +5,16 @@
   },
   "base": [
     {
-      "item": "minecraft:netherite_leggings"
+      "item": "cataclysm:ignitium_leggings"
     },
     {
-      "item": "twilightforest:yeti_leggings"
+      "item": "iceandfire:dragonsteel_fire_leggings"
     },
     {
-      "item": "twilightforest:knightmetal_leggings"
+      "item": "iceandfire:dragonsteel_ice_leggings"
     },
     {
-      "item": "aether:valkyrie_leggings"
+      "item": "iceandfire:dragonsteel_lightning_leggings"
     }
   ],
   "result": {

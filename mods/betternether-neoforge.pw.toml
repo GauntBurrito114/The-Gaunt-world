@@ -1,29 +1,13 @@
-filename = 'BetterNether-21.0.26.jar'
-name = 'BetterNether: New Dawn'
-side = 'both'
-x-prismlauncher-loaders = [ 'neoforge' ]
-x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '21.0.26'
+name = "BetterNether: New Dawn"
+filename = "BetterNether-21.0.33.jar"
+side = "both"
 
 [download]
-hash = 'e86ce10f94169d975583881af0e6155f3b1a6ab5bbf5b36ad8d18209f3a9238adab35d9c22bcbdfb5f6c9635ec3f31c351ffd6d54255b965281d46b8a52ecd4a'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/fxX3RlL5/versions/TTPM28HH/BetterNether-21.0.26.jar'
+url = "https://cdn.modrinth.com/data/fxX3RlL5/versions/zUQDlLlu/BetterNether-21.0.33.jar"
+hash-format = "sha512"
+hash = "335f0a0acb70ad44f77f91612ee2268b95c6ffcb608e6c97ff236fa8ec9aaf295a299e3c574123e3272935bc395e8620d9b92101575ad15ecae6de3a6f33965b"
 
+[update]
 [update.modrinth]
-mod-id = 'fxX3RlL5'
-version = 'TTPM28HH'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'HZmhgdJk'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'R8uGDQpB'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = '7bdKEtKC'
-type = 'REQUIRED'
+mod-id = "fxX3RlL5"
+version = "zUQDlLlu"

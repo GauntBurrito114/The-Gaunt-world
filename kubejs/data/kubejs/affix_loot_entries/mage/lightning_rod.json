@@ -1,0 +1,21 @@
+{
+  "type": "apotheosis:affix_loot_entry",
+  "stack": {
+    "count": 1,
+    "id": "irons_spellbooks:lightning_rod"
+  },
+  "weights": {
+    "frontier": {
+      "quality": 1.0,
+      "weight": 4
+    },
+    "ascent": {
+      "quality": 1.0,
+      "weight": 4
+    },
+    "summit": {
+      "quality": 2.0,
+      "weight": 2
+    }
+  }
+}
