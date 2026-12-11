@@ -1,0 +1,36 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "cataclysm:gauntlet_of_bulwark"
+    },
+    {
+      "item": "cataclysm:ignitium_boots"
+    },
+    {
+      "item": "cataclysm:ignitium_chestplate"
+    },
+    {
+      "item": "cataclysm:ignitium_elytra_chestplate"
+    },
+    {
+      "item": "cataclysm:ignitium_helmet"
+    },
+    {
+      "item": "cataclysm:ignitium_leggings"
+    },
+    {
+      "item": "cataclysm:the_immolator"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "cataclysm:ignitium_ingot"
+      }
+    }
+  ]
+}

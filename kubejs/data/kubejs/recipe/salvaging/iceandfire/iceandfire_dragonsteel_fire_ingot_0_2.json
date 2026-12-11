@@ -1,0 +1,39 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "iceandfire:dragonsteel_fire_axe"
+    },
+    {
+      "item": "iceandfire:dragonsteel_fire_boots"
+    },
+    {
+      "item": "iceandfire:dragonsteel_fire_chestplate"
+    },
+    {
+      "item": "iceandfire:dragonsteel_fire_helmet"
+    },
+    {
+      "item": "iceandfire:dragonsteel_fire_hoe"
+    },
+    {
+      "item": "iceandfire:dragonsteel_fire_leggings"
+    },
+    {
+      "item": "iceandfire:dragonsteel_fire_pickaxe"
+    },
+    {
+      "item": "iceandfire:dragonsteel_fire_sword"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 2,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "iceandfire:dragonsteel_fire_ingot"
+      }
+    }
+  ]
+}

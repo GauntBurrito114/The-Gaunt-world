@@ -1,0 +1,21 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "twilightforest:phantom_chestplate"
+    },
+    {
+      "item": "twilightforest:phantom_helmet"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "twilightforest:knightmetal_ingot"
+      }
+    }
+  ]
+}

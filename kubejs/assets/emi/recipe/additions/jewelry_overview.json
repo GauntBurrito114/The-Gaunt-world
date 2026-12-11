@@ -1,0 +1,29 @@
+{
+  "type": "emi:info",
+  "text": [
+    "jewelryguide.overview.0",
+    "jewelryguide.overview.1",
+    "jewelryguide.overview.2",
+    "jewelryguide.overview.3",
+    "jewelryguide.overview.4",
+    "jewelryguide.overview.5",
+    "jewelryguide.overview.6",
+    "jewelryguide.overview.7",
+    "jewelryguide.overview.8",
+    "jewelryguide.overview.9",
+    "jewelryguide.overview.10",
+    "jewelryguide.overview.11",
+    "jewelryguide.overview.12",
+    "jewelryguide.overview.13",
+    "jewelryguide.overview.14",
+    "jewelryguide.overview.15",
+    "jewelryguide.overview.16"
+  ],
+  "stacks": [
+    "item:irons_jewelry:jewelcrafting_station",
+    "item:irons_jewelry:recipe",
+    "item:irons_jewelry:ring",
+    "item:irons_jewelry:necklace",
+    "item:irons_jewelry:jewelcrafting_guide"
+  ]
+}

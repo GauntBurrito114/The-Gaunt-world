@@ -1,0 +1,8 @@
+{
+  "death.attack.armorPiercing.item": "%1$sは%2$sに%3$sで斬り殺された",
+  "death.attack.entity.player": "%1$sは%2$sに斬り殺された",
+  "death.attack.entity.item": "%1$sは%2$sに%3$sで斬り殺された",
+  "death.attack.armorPiercing.player": "%1$sは%2$sに斬り殺された",
+  "death.attack.entityAdditional.player": "%1$sは%2$sに斬り殺された",
+  "death.attack.entityAdditional.item": "%1$sは%2$sに%3$sで斬り殺された"
+}

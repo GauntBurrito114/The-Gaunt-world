@@ -9,9 +9,11 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
       }
     },
     "rewards": [
@@ -24,7 +26,8 @@
         }
       }
     ],
-    "cost": 2
+    "cost": 2,
+    "size": 1.2
   },
   "b0_ability": {
     "title": "溜め撃ち",
@@ -36,9 +39,11 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
       }
     },
     "rewards": [
@@ -49,21 +54,24 @@
         }
       }
     ],
-    "cost": 2
+    "cost": 2,
+    "size": 1.2
   },
   "b0_l0_0": {
     "title": "飛び道具ダメージ +2.5%",
     "description": "射撃の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:arrow"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
       }
     },
     "rewards": [
@@ -76,21 +84,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_l0_1": {
     "title": "飛び道具ダメージ +2.5%",
     "description": "射撃の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:arrow"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
       }
     },
     "rewards": [
@@ -103,21 +114,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_l0_2": {
     "title": "飛び道具ダメージ +2.5%",
     "description": "射撃の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:arrow"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
       }
     },
     "rewards": [
@@ -130,21 +144,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_l0_3": {
     "title": "飛び道具ダメージ +2.5%",
     "description": "射撃の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:arrow"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
       }
     },
     "rewards": [
@@ -157,21 +174,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_l0_4": {
     "title": "飛び道具ダメージ +2.5%",
     "description": "射撃の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:arrow"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
       }
     },
     "rewards": [
@@ -184,21 +204,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_l0_5": {
     "title": "飛び道具ダメージ +2.5%",
     "description": "射撃の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:arrow"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
       }
     },
     "rewards": [
@@ -211,21 +234,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_l1_0": {
     "title": "引き絞りの速さ +3%",
     "description": "射撃の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:string"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
       }
     },
     "rewards": [
@@ -238,21 +264,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_l1_1": {
     "title": "引き絞りの速さ +3%",
     "description": "射撃の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:string"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
       }
     },
     "rewards": [
@@ -265,21 +294,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_l1_2": {
     "title": "引き絞りの速さ +3%",
     "description": "射撃の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:string"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
       }
     },
     "rewards": [
@@ -292,21 +324,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_l1_3": {
     "title": "引き絞りの速さ +3%",
     "description": "射撃の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:string"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
       }
     },
     "rewards": [
@@ -319,21 +354,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_l1_4": {
     "title": "引き絞りの速さ +3%",
     "description": "射撃の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:string"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
       }
     },
     "rewards": [
@@ -346,7 +384,8 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_tip": {
     "title": "ホーミング",
@@ -358,9 +397,11 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "goal"
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
       }
     },
     "rewards": [
@@ -371,7 +412,8 @@
         }
       }
     ],
-    "cost": 3
+    "cost": 3,
+    "size": 1.2
   },
   "b1_ability": {
     "title": "跳弾",
@@ -383,9 +425,11 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
       }
     },
     "rewards": [
@@ -396,21 +440,24 @@
         }
       }
     ],
-    "cost": 2
+    "cost": 2,
+    "size": 1.2
   },
   "b1_l0_0": {
     "title": "クリティカル率 +2%",
     "description": "急所の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:flint"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -423,21 +470,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_l0_1": {
     "title": "クリティカル率 +2%",
     "description": "急所の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:flint"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -450,21 +500,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_l0_2": {
     "title": "クリティカル率 +2%",
     "description": "急所の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:flint"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -477,21 +530,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_l0_3": {
     "title": "クリティカル率 +2%",
     "description": "急所の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:flint"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -504,21 +560,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_l0_4": {
     "title": "クリティカル率 +2%",
     "description": "急所の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:flint"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -531,21 +590,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_l0_5": {
     "title": "クリティカル率 +2%",
     "description": "急所の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:flint"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -558,21 +620,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_l1_0": {
     "title": "飛び道具ダメージ +2%",
     "description": "急所の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:arrow"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -585,21 +650,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_l1_1": {
     "title": "飛び道具ダメージ +2%",
     "description": "急所の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:arrow"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -612,21 +680,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_l1_2": {
     "title": "飛び道具ダメージ +2%",
     "description": "急所の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:arrow"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -639,21 +710,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_l1_3": {
     "title": "飛び道具ダメージ +2%",
     "description": "急所の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:arrow"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -666,21 +740,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_l1_4": {
     "title": "飛び道具ダメージ +2%",
     "description": "急所の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:arrow"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -693,7 +770,8 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_tip": {
     "title": "集敵の矢",
@@ -705,9 +783,11 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "goal"
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
       }
     },
     "rewards": [
@@ -718,7 +798,8 @@
         }
       }
     ],
-    "cost": 3
+    "cost": 3,
+    "size": 1.2
   },
   "b2_ability": {
     "title": "気配察知",
@@ -730,9 +811,11 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
       }
     },
     "rewards": [
@@ -743,21 +826,24 @@
         }
       }
     ],
-    "cost": 2
+    "cost": 2,
+    "size": 1.2
   },
   "b2_l0_0": {
     "title": "移動速度 +1%",
     "description": "身軽さの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:feather"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
       }
     },
     "rewards": [
@@ -770,21 +856,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_l0_1": {
     "title": "移動速度 +1%",
     "description": "身軽さの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:feather"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
       }
     },
     "rewards": [
@@ -797,21 +886,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_l0_2": {
     "title": "移動速度 +1%",
     "description": "身軽さの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:feather"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
       }
     },
     "rewards": [
@@ -824,21 +916,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_l0_3": {
     "title": "移動速度 +1%",
     "description": "身軽さの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:feather"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
       }
     },
     "rewards": [
@@ -851,21 +946,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_l0_4": {
     "title": "移動速度 +1%",
     "description": "身軽さの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:feather"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
       }
     },
     "rewards": [
@@ -878,21 +976,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_l0_5": {
     "title": "移動速度 +1%",
     "description": "身軽さの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:feather"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
       }
     },
     "rewards": [
@@ -905,21 +1006,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_l1_0": {
     "title": "回避率 +1%",
     "description": "身軽さの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:phantom_membrane"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
       }
     },
     "rewards": [
@@ -932,21 +1036,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_l1_1": {
     "title": "回避率 +1%",
     "description": "身軽さの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:phantom_membrane"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
       }
     },
     "rewards": [
@@ -959,21 +1066,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_l1_2": {
     "title": "回避率 +1%",
     "description": "身軽さの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:phantom_membrane"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
       }
     },
     "rewards": [
@@ -986,21 +1096,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_l1_3": {
     "title": "回避率 +1%",
     "description": "身軽さの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:phantom_membrane"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
       }
     },
     "rewards": [
@@ -1013,21 +1126,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_l1_4": {
     "title": "回避率 +1%",
     "description": "身軽さの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:phantom_membrane"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
       }
     },
     "rewards": [
@@ -1040,7 +1156,8 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_tip": {
     "title": "風の足",
@@ -1052,9 +1169,11 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "goal"
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
       }
     },
     "rewards": [
@@ -1075,6 +1194,91 @@
         }
       }
     ],
-    "cost": 3
+    "cost": 3,
+    "size": 1.2
+  },
+  "anchor0": {
+    "title": " ",
+    "description": " ",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/blank.png",
+        "available": "gauntskills:textures/gui/skilltree/blank.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "rewards": [],
+    "cost": 1,
+    "size": 0.1
+  },
+  "anchor1": {
+    "title": " ",
+    "description": " ",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/blank.png",
+        "available": "gauntskills:textures/gui/skilltree/blank.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "rewards": [],
+    "cost": 1,
+    "size": 0.1
+  },
+  "anchor2": {
+    "title": " ",
+    "description": " ",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/blank.png",
+        "available": "gauntskills:textures/gui/skilltree/blank.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "rewards": [],
+    "cost": 1,
+    "size": 0.1
+  },
+  "anchor3": {
+    "title": " ",
+    "description": " ",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/blank.png",
+        "available": "gauntskills:textures/gui/skilltree/blank.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "rewards": [],
+    "cost": 1,
+    "size": 0.1
   }
 }

@@ -9,9 +9,11 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
       }
     },
     "rewards": [
@@ -38,7 +40,8 @@
         }
       }
     ],
-    "cost": 2
+    "cost": 2,
+    "size": 1.2
   },
   "b0_ability": {
     "title": "連鎖詠唱",
@@ -50,9 +53,11 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
       }
     },
     "rewards": [
@@ -63,21 +68,24 @@
         }
       }
     ],
-    "cost": 2
+    "cost": 2,
+    "size": 1.2
   },
   "b0_l0_0": {
     "title": "魔法威力 +3%",
     "description": "魔力の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:amethyst_shard"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_purple_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_purple_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_purple_unlocked.png"
       }
     },
     "rewards": [
@@ -90,21 +98,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_l0_1": {
     "title": "魔法威力 +3%",
     "description": "魔力の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:amethyst_shard"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_purple_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_purple_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_purple_unlocked.png"
       }
     },
     "rewards": [
@@ -117,21 +128,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_l0_2": {
     "title": "魔法威力 +3%",
     "description": "魔力の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:amethyst_shard"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_purple_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_purple_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_purple_unlocked.png"
       }
     },
     "rewards": [
@@ -144,21 +158,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_l0_3": {
     "title": "魔法威力 +3%",
     "description": "魔力の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:amethyst_shard"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_purple_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_purple_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_purple_unlocked.png"
       }
     },
     "rewards": [
@@ -171,21 +188,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_l0_4": {
     "title": "魔法威力 +3%",
     "description": "魔力の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:amethyst_shard"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_purple_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_purple_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_purple_unlocked.png"
       }
     },
     "rewards": [
@@ -198,21 +218,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_l0_5": {
     "title": "魔法威力 +3%",
     "description": "魔力の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:amethyst_shard"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_purple_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_purple_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_purple_unlocked.png"
       }
     },
     "rewards": [
@@ -225,21 +248,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_l1_0": {
     "title": "詠唱時間の短縮 +3%",
     "description": "魔力の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:feather"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_purple_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_purple_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_purple_unlocked.png"
       }
     },
     "rewards": [
@@ -252,21 +278,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_l1_1": {
     "title": "詠唱時間の短縮 +3%",
     "description": "魔力の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:feather"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_purple_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_purple_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_purple_unlocked.png"
       }
     },
     "rewards": [
@@ -279,21 +308,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_l1_2": {
     "title": "詠唱時間の短縮 +3%",
     "description": "魔力の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:feather"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_purple_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_purple_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_purple_unlocked.png"
       }
     },
     "rewards": [
@@ -306,21 +338,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_l1_3": {
     "title": "詠唱時間の短縮 +3%",
     "description": "魔力の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:feather"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_purple_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_purple_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_purple_unlocked.png"
       }
     },
     "rewards": [
@@ -333,21 +368,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_l1_4": {
     "title": "魔法威力 +3%",
     "description": "魔力の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:amethyst_shard"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_purple_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_purple_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_purple_unlocked.png"
       }
     },
     "rewards": [
@@ -360,7 +398,8 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b0_tip": {
     "title": "重ね詠唱",
@@ -372,9 +411,11 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "goal"
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
       }
     },
     "rewards": [
@@ -385,7 +426,8 @@
         }
       }
     ],
-    "cost": 3
+    "cost": 3,
+    "size": 1.2
   },
   "b1_ability": {
     "title": "魂の還流",
@@ -397,9 +439,11 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
       }
     },
     "rewards": [
@@ -410,21 +454,24 @@
         }
       }
     ],
-    "cost": 2
+    "cost": 2,
+    "size": 1.2
   },
   "b1_l0_0": {
     "title": "マナの最大値 +15",
     "description": "魔力の泉の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:lapis_lazuli"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
       }
     },
     "rewards": [
@@ -437,21 +484,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_l0_1": {
     "title": "マナの最大値 +15",
     "description": "魔力の泉の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:lapis_lazuli"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
       }
     },
     "rewards": [
@@ -464,21 +514,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_l0_2": {
     "title": "マナの最大値 +15",
     "description": "魔力の泉の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:lapis_lazuli"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
       }
     },
     "rewards": [
@@ -491,21 +544,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_l0_3": {
     "title": "マナの最大値 +15",
     "description": "魔力の泉の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:lapis_lazuli"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
       }
     },
     "rewards": [
@@ -518,21 +574,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_l0_4": {
     "title": "マナの最大値 +15",
     "description": "魔力の泉の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:lapis_lazuli"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
       }
     },
     "rewards": [
@@ -545,21 +604,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_l0_5": {
     "title": "マナの最大値 +15",
     "description": "魔力の泉の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:lapis_lazuli"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
       }
     },
     "rewards": [
@@ -572,21 +634,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_l1_0": {
     "title": "マナ再生 +10%",
     "description": "魔力の泉の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:glow_berries"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
       }
     },
     "rewards": [
@@ -599,21 +664,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_l1_1": {
     "title": "マナ再生 +10%",
     "description": "魔力の泉の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:glow_berries"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
       }
     },
     "rewards": [
@@ -626,21 +694,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_l1_2": {
     "title": "マナ再生 +10%",
     "description": "魔力の泉の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:glow_berries"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
       }
     },
     "rewards": [
@@ -653,21 +724,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_l1_3": {
     "title": "マナ再生 +10%",
     "description": "魔力の泉の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:glow_berries"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
       }
     },
     "rewards": [
@@ -680,21 +754,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_l1_4": {
     "title": "マナの最大値 +15",
     "description": "魔力の泉の枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:lapis_lazuli"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
       }
     },
     "rewards": [
@@ -707,7 +784,8 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b1_tip": {
     "title": "魔力の帳簿",
@@ -719,9 +797,11 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "goal"
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
       }
     },
     "rewards": [
@@ -732,7 +812,8 @@
         }
       }
     ],
-    "cost": 3
+    "cost": 3,
+    "size": 1.2
   },
   "b2_ability": {
     "title": "陣の守り",
@@ -744,9 +825,11 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
       }
     },
     "rewards": [
@@ -773,21 +856,24 @@
         }
       }
     ],
-    "cost": 2
+    "cost": 2,
+    "size": 1.2
   },
   "b2_l0_0": {
     "title": "クールダウンの短縮 +3%",
     "description": "護りの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:clock"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -800,21 +886,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_l0_1": {
     "title": "クールダウンの短縮 +3%",
     "description": "護りの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:clock"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -827,21 +916,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_l0_2": {
     "title": "クールダウンの短縮 +3%",
     "description": "護りの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:clock"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -854,21 +946,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_l0_3": {
     "title": "クールダウンの短縮 +3%",
     "description": "護りの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:clock"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -881,21 +976,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_l0_4": {
     "title": "クールダウンの短縮 +3%",
     "description": "護りの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:clock"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -908,21 +1006,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_l0_5": {
     "title": "クールダウンの短縮 +3%",
     "description": "護りの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:clock"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -935,21 +1036,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_l1_0": {
     "title": "呪文耐性 +3%",
     "description": "護りの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:glass_bottle"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -962,21 +1066,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_l1_1": {
     "title": "呪文耐性 +3%",
     "description": "護りの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:glass_bottle"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -989,21 +1096,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_l1_2": {
     "title": "呪文耐性 +3%",
     "description": "護りの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:glass_bottle"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -1016,21 +1126,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_l1_3": {
     "title": "呪文耐性 +3%",
     "description": "護りの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:glass_bottle"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -1043,21 +1156,24 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_l1_4": {
     "title": "呪文耐性 +3%",
     "description": "護りの枝",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:glass_bottle"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -1070,7 +1186,8 @@
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
   "b2_tip": {
     "title": "陣の砲台",
@@ -1082,9 +1199,11 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "goal"
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
       }
     },
     "rewards": [
@@ -1095,6 +1214,91 @@
         }
       }
     ],
-    "cost": 3
+    "cost": 3,
+    "size": 1.2
+  },
+  "anchor0": {
+    "title": " ",
+    "description": " ",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/blank.png",
+        "available": "gauntskills:textures/gui/skilltree/blank.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "rewards": [],
+    "cost": 1,
+    "size": 0.1
+  },
+  "anchor1": {
+    "title": " ",
+    "description": " ",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/blank.png",
+        "available": "gauntskills:textures/gui/skilltree/blank.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "rewards": [],
+    "cost": 1,
+    "size": 0.1
+  },
+  "anchor2": {
+    "title": " ",
+    "description": " ",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/blank.png",
+        "available": "gauntskills:textures/gui/skilltree/blank.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "rewards": [],
+    "cost": 1,
+    "size": 0.1
+  },
+  "anchor3": {
+    "title": " ",
+    "description": " ",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/blank.png",
+        "available": "gauntskills:textures/gui/skilltree/blank.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "rewards": [],
+    "cost": 1,
+    "size": 0.1
   }
 }

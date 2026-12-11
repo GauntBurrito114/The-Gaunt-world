@@ -1,0 +1,27 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "twilightforest:arctic_boots"
+    },
+    {
+      "item": "twilightforest:arctic_chestplate"
+    },
+    {
+      "item": "twilightforest:arctic_helmet"
+    },
+    {
+      "item": "twilightforest:arctic_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 3,
+      "min_count": 1,
+      "stack": {
+        "count": 1,
+        "id": "twilightforest:arctic_fur"
+      }
+    }
+  ]
+}

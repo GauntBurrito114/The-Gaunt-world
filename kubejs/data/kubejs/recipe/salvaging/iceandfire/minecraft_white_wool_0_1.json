@@ -1,0 +1,27 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "iceandfire:sheep_boots"
+    },
+    {
+      "item": "iceandfire:sheep_chestplate"
+    },
+    {
+      "item": "iceandfire:sheep_helmet"
+    },
+    {
+      "item": "iceandfire:sheep_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "minecraft:white_wool"
+      }
+    }
+  ]
+}

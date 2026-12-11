@@ -1,0 +1,33 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "iceandfire:dragonbone_axe"
+    },
+    {
+      "item": "iceandfire:dragonbone_bow"
+    },
+    {
+      "item": "iceandfire:dragonbone_hoe"
+    },
+    {
+      "item": "iceandfire:dragonbone_pickaxe"
+    },
+    {
+      "item": "iceandfire:dragonbone_shovel"
+    },
+    {
+      "item": "iceandfire:dragonbone_sword"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "iceandfire:dragonbone"
+      }
+    }
+  ]
+}

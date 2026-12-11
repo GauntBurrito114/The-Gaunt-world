@@ -1,0 +1,21 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "cataclysm:soul_render"
+    },
+    {
+      "item": "cataclysm:the_annihilator"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 2,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "cataclysm:cursium_ingot"
+      }
+    }
+  ]
+}

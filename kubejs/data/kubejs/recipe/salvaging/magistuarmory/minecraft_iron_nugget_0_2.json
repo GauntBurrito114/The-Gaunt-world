@@ -1,0 +1,21 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "magistuarmory:rusted_bastardsword"
+    },
+    {
+      "item": "magistuarmory:rusted_heavymace"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 2,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "minecraft:iron_nugget"
+      }
+    }
+  ]
+}

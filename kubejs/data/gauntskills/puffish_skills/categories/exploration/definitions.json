@@ -1,7 +1,7 @@
 {
   "root": {
     "title": "旅の基本",
-    "description": "移動速度 +1.5%",
+    "description": "移動速度 +0.5%",
     "icon": {
       "type": "item",
       "data": {
@@ -9,9 +9,11 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
       }
     },
     "rewards": [
@@ -19,26 +21,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "minecraft:generic.movement_speed",
-          "value": 0.015,
+          "value": 0.005,
           "operation": "multiply_base"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 1.2
   },
-  "m0_0": {
-    "title": "移動速度 +1.5%",
+  "move1": {
+    "title": "移動速度 +0.4%",
     "description": "探索",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:sugar"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -46,26 +51,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "minecraft:generic.movement_speed",
-          "value": 0.015,
+          "value": 0.004,
           "operation": "multiply_base"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "m0_1": {
-    "title": "移動速度 +1.5%",
+  "move2": {
+    "title": "移動速度 +0.4%",
     "description": "探索",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:sugar"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -73,26 +81,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "minecraft:generic.movement_speed",
-          "value": 0.015,
+          "value": 0.004,
           "operation": "multiply_base"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "m0_2": {
-    "title": "移動速度 +1.5%",
+  "move3": {
+    "title": "移動速度 +0.4%",
     "description": "探索",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:sugar"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -100,26 +111,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "minecraft:generic.movement_speed",
-          "value": 0.015,
+          "value": 0.004,
           "operation": "multiply_base"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "m1_0": {
-    "title": "移動速度 +1.5%",
+  "move4": {
+    "title": "移動速度 +0.4%",
     "description": "探索",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:sugar"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -127,26 +141,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "minecraft:generic.movement_speed",
-          "value": 0.015,
+          "value": 0.004,
           "operation": "multiply_base"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "m1_1": {
-    "title": "移動速度 +1.5%",
+  "move5": {
+    "title": "移動速度 +0.4%",
     "description": "探索",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:sugar"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -154,26 +171,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "minecraft:generic.movement_speed",
-          "value": 0.015,
+          "value": 0.004,
           "operation": "multiply_base"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "m1_2": {
-    "title": "移動速度 +1.5%",
+  "move6": {
+    "title": "移動速度 +0.4%",
     "description": "探索",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:sugar"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -181,12 +201,1513 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "minecraft:generic.movement_speed",
-          "value": 0.015,
+          "value": 0.004,
           "operation": "multiply_base"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
+  },
+  "move7": {
+    "title": "移動速度 +0.4%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.004,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "move8": {
+    "title": "移動速度 +0.4%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.004,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "move9": {
+    "title": "移動速度 +0.4%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.004,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "move10": {
+    "title": "移動速度 +0.4%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.004,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "move11": {
+    "title": "移動速度 +0.4%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.004,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "move12": {
+    "title": "移動速度 +0.4%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.004,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "move13": {
+    "title": "移動速度 +0.4%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.004,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "fall1": {
+    "title": "安全に落ちられる高さ +0.3",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_red_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_red_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_red_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.safe_fall_distance",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "fall2": {
+    "title": "安全に落ちられる高さ +0.3",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_red_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_red_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_red_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.safe_fall_distance",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "fall3": {
+    "title": "安全に落ちられる高さ +0.3",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_red_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_red_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_red_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.safe_fall_distance",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "fall4": {
+    "title": "安全に落ちられる高さ +0.3",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_red_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_red_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_red_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.safe_fall_distance",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "fall5": {
+    "title": "安全に落ちられる高さ +0.3",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_red_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_red_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_red_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.safe_fall_distance",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "fall6": {
+    "title": "安全に落ちられる高さ +0.3",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_red_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_red_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_red_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.safe_fall_distance",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "fall7": {
+    "title": "安全に落ちられる高さ +0.3",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_red_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_red_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_red_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.safe_fall_distance",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "fall8": {
+    "title": "安全に落ちられる高さ +0.3",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_red_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_red_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_red_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.safe_fall_distance",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "fall9": {
+    "title": "安全に落ちられる高さ +0.3",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_red_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_red_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_red_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.safe_fall_distance",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "fall10": {
+    "title": "安全に落ちられる高さ +0.3",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_red_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_red_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_red_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.safe_fall_distance",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "step1": {
+    "title": "段差を上がれる高さ +0.25",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_purple_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_purple_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_purple_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.step_height",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "step2": {
+    "title": "段差を上がれる高さ +0.25",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_purple_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_purple_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_purple_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.step_height",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "swim1": {
+    "title": "泳ぐ速さ +2%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neoforge:swim_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "swim2": {
+    "title": "泳ぐ速さ +2%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neoforge:swim_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "swim3": {
+    "title": "泳ぐ速さ +2%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neoforge:swim_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "swim4": {
+    "title": "泳ぐ速さ +2%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neoforge:swim_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "swim5": {
+    "title": "泳ぐ速さ +2%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neoforge:swim_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "swim6": {
+    "title": "泳ぐ速さ +2%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neoforge:swim_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "swim7": {
+    "title": "泳ぐ速さ +2%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neoforge:swim_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "swim8": {
+    "title": "泳ぐ速さ +2%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neoforge:swim_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "swim9": {
+    "title": "泳ぐ速さ +2%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neoforge:swim_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "swim10": {
+    "title": "泳ぐ速さ +2%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neoforge:swim_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "swim11": {
+    "title": "泳ぐ速さ +2%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neoforge:swim_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "swim12": {
+    "title": "泳ぐ速さ +2%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neoforge:swim_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "swim13": {
+    "title": "泳ぐ速さ +2%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neoforge:swim_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "swim14": {
+    "title": "泳ぐ速さ +2%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neoforge:swim_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "swim15": {
+    "title": "泳ぐ速さ +2%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "neoforge:swim_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "luck1": {
+    "title": "運 +0.5",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "luck2": {
+    "title": "運 +0.5",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "luck3": {
+    "title": "運 +0.5",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "luck4": {
+    "title": "運 +0.5",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "move14": {
+    "title": "移動速度 +0.4%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.004,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "move15": {
+    "title": "移動速度 +0.4%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.004,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "move16": {
+    "title": "移動速度 +0.4%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.004,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "move17": {
+    "title": "移動速度 +0.4%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.004,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "move18": {
+    "title": "移動速度 +0.4%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.004,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "move19": {
+    "title": "移動速度 +0.4%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.004,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "move20": {
+    "title": "移動速度 +0.4%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.004,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "move21": {
+    "title": "移動速度 +0.4%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.004,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "move22": {
+    "title": "移動速度 +0.4%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.004,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "move23": {
+    "title": "移動速度 +0.4%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.004,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "move24": {
+    "title": "移動速度 +0.4%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.004,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "move25": {
+    "title": "移動速度 +0.4%",
+    "description": "探索",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.004,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
   },
   "tip": {
     "title": "土地勘",
@@ -198,9 +1719,11 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "goal"
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
       }
     },
     "rewards": [
@@ -211,276 +1734,91 @@
         }
       }
     ],
-    "cost": 3
+    "cost": 3,
+    "size": 1.2
   },
-  "s0_0": {
-    "title": "安全に落ちられる高さ +1",
-    "description": "探索",
+  "anchor0": {
+    "title": " ",
+    "description": " ",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:hay_block"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/blank.png",
+        "available": "gauntskills:textures/gui/skilltree/blank.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:generic.safe_fall_distance",
-          "value": 1,
-          "operation": "addition"
-        }
-      }
-    ],
-    "cost": 1
+    "rewards": [],
+    "cost": 1,
+    "size": 0.1
   },
-  "s0_1": {
-    "title": "安全に落ちられる高さ +1",
-    "description": "探索",
+  "anchor1": {
+    "title": " ",
+    "description": " ",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:hay_block"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/blank.png",
+        "available": "gauntskills:textures/gui/skilltree/blank.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:generic.safe_fall_distance",
-          "value": 1,
-          "operation": "addition"
-        }
-      }
-    ],
-    "cost": 1
+    "rewards": [],
+    "cost": 1,
+    "size": 0.1
   },
-  "s0_2": {
-    "title": "安全に落ちられる高さ +1",
-    "description": "探索",
+  "anchor2": {
+    "title": " ",
+    "description": " ",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:hay_block"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/blank.png",
+        "available": "gauntskills:textures/gui/skilltree/blank.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:generic.safe_fall_distance",
-          "value": 1,
-          "operation": "addition"
-        }
-      }
-    ],
-    "cost": 1
+    "rewards": [],
+    "cost": 1,
+    "size": 0.1
   },
-  "s1_0": {
-    "title": "泳ぐ速さ +10%",
-    "description": "探索",
+  "anchor3": {
+    "title": " ",
+    "description": " ",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:heart_of_the_sea"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/blank.png",
+        "available": "gauntskills:textures/gui/skilltree/blank.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "neoforge:swim_speed",
-          "value": 0.1,
-          "operation": "multiply_base"
-        }
-      }
-    ],
-    "cost": 1
-  },
-  "s1_1": {
-    "title": "泳ぐ速さ +10%",
-    "description": "探索",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:heart_of_the_sea"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "neoforge:swim_speed",
-          "value": 0.1,
-          "operation": "multiply_base"
-        }
-      }
-    ],
-    "cost": 1
-  },
-  "s1_2": {
-    "title": "泳ぐ速さ +10%",
-    "description": "探索",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:heart_of_the_sea"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "neoforge:swim_speed",
-          "value": 0.1,
-          "operation": "multiply_base"
-        }
-      }
-    ],
-    "cost": 1
-  },
-  "s2_0": {
-    "title": "段差を上がれる高さ +0.25",
-    "description": "探索",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:oak_stairs"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:generic.step_height",
-          "value": 0.25,
-          "operation": "addition"
-        }
-      }
-    ],
-    "cost": 1
-  },
-  "s2_1": {
-    "title": "段差を上がれる高さ +0.25",
-    "description": "探索",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:oak_stairs"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:generic.step_height",
-          "value": 0.25,
-          "operation": "addition"
-        }
-      }
-    ],
-    "cost": 1
-  },
-  "s3_0": {
-    "title": "運 +1",
-    "description": "探索",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:rabbit_foot"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:generic.luck",
-          "value": 1,
-          "operation": "addition"
-        }
-      }
-    ],
-    "cost": 1
-  },
-  "s3_1": {
-    "title": "運 +1",
-    "description": "探索",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:rabbit_foot"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:generic.luck",
-          "value": 1,
-          "operation": "addition"
-        }
-      }
-    ],
-    "cost": 1
+    "rewards": [],
+    "cost": 1,
+    "size": 0.1
   }
 }

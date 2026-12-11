@@ -1,0 +1,27 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "cataclysm:cursium_boots"
+    },
+    {
+      "item": "cataclysm:cursium_chestplate"
+    },
+    {
+      "item": "cataclysm:cursium_helmet"
+    },
+    {
+      "item": "cataclysm:cursium_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "cataclysm:cursium_ingot"
+      }
+    }
+  ]
+}

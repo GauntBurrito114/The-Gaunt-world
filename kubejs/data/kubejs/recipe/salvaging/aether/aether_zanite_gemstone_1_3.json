@@ -1,0 +1,27 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "aether:zanite_boots"
+    },
+    {
+      "item": "aether:zanite_chestplate"
+    },
+    {
+      "item": "aether:zanite_helmet"
+    },
+    {
+      "item": "aether:zanite_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 3,
+      "min_count": 1,
+      "stack": {
+        "count": 1,
+        "id": "aether:zanite_gemstone"
+      }
+    }
+  ]
+}

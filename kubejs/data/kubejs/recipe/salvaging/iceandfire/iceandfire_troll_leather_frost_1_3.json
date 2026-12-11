@@ -1,0 +1,27 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "iceandfire:frost_troll_leather_boots"
+    },
+    {
+      "item": "iceandfire:frost_troll_leather_chestplate"
+    },
+    {
+      "item": "iceandfire:frost_troll_leather_helmet"
+    },
+    {
+      "item": "iceandfire:frost_troll_leather_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 3,
+      "min_count": 1,
+      "stack": {
+        "count": 1,
+        "id": "iceandfire:troll_leather_frost"
+      }
+    }
+  ]
+}

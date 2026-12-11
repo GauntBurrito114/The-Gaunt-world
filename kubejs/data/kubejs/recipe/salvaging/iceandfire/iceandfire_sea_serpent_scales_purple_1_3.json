@@ -1,0 +1,27 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "iceandfire:tide_purple_boots"
+    },
+    {
+      "item": "iceandfire:tide_purple_chestplate"
+    },
+    {
+      "item": "iceandfire:tide_purple_helmet"
+    },
+    {
+      "item": "iceandfire:tide_purple_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 3,
+      "min_count": 1,
+      "stack": {
+        "count": 1,
+        "id": "iceandfire:sea_serpent_scales_purple"
+      }
+    }
+  ]
+}

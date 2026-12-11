@@ -5,5 +5,15 @@
   "artifacts.config.items.scarf_of_invisibility.hidesEffectParticles.description": "透明化のスカーフが、すべてのステータス効果のパーティクルを出さないようにするかどうか",
   "artifacts.config.items.scarf_of_invisibility.hidesEffectParticles.title": "効果のパーティクルを隠す",
   "artifacts.tooltip.ability.damage_immunity.burn_from_stepping": "熱い床によるダメージから身を守ります",
-  "player.entity_experience": "エンティティ経験値(→ 経験値取得倍率)"
+  "player.entity_experience": "エンティティ経験値(→ 経験値取得倍率)",
+  "generic.attack_burning_duration.desc": "近接攻撃した相手を燃やす秒数",
+  "generic.drinking_speed.desc": "ポーションなどを飲む速さ",
+  "generic.eating_speed.desc": "食べ物を食べる速さ",
+  "generic.invincibility_ticks.desc": "ダメージを受けた後の無敵時間を延ばす(20で1秒)",
+  "generic.mount_speed.desc": "乗っている動物の速さ",
+  "generic.movement_speed_on_snow.desc": "雪の上を歩く速さ",
+  "generic.slip_resistance.desc": "氷の上で滑りにくくなる",
+  "generic.sprinting_speed.desc": "ダッシュの速さ",
+  "generic.sprinting_step_height.desc": "ダッシュ中に登れる段差の高さ",
+  "player.villager_reputation.desc": "村人の評判が上がり、取引が安くなる"
 }

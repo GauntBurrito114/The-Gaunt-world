@@ -1,0 +1,26 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "irons_spellbooks:mana_ring"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "minecraft:diamond"
+      }
+    },
+    {
+      "max_count": 2,
+      "min_count": 2,
+      "stack": {
+        "count": 1,
+        "id": "irons_spellbooks:arcane_ingot"
+      }
+    }
+  ]
+}

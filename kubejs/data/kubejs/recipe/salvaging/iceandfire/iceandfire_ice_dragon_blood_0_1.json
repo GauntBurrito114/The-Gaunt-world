@@ -1,0 +1,18 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "iceandfire:dragonbone_sword_ice"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "iceandfire:ice_dragon_blood"
+      }
+    }
+  ]
+}

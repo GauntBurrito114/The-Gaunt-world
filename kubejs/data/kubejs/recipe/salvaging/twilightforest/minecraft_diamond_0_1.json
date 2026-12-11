@@ -1,0 +1,21 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "twilightforest:diamond_minotaur_axe"
+    },
+    {
+      "item": "twilightforest:mazebreaker_pickaxe"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "minecraft:diamond"
+      }
+    }
+  ]
+}

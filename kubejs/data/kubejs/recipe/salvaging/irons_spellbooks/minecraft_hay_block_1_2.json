@@ -1,0 +1,18 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "irons_spellbooks:pumpkin_boots"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 2,
+      "min_count": 1,
+      "stack": {
+        "count": 1,
+        "id": "minecraft:hay_block"
+      }
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "root": {
     "title": "森と畑の基本",
-    "description": "斧の速さ +5%",
+    "description": "斧の速さ +1%",
     "icon": {
       "type": "item",
       "data": {
@@ -9,9 +9,11 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
       }
     },
     "rewards": [
@@ -19,26 +21,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "puffish_attributes:axe_speed",
-          "value": 0.05,
+          "value": 0.01,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 1.2
   },
-  "m0_0": {
-    "title": "斧の速さ +5%",
+  "axe1": {
+    "title": "斧の速さ +1%",
     "description": "伐採・農業",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:golden_axe"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
       }
     },
     "rewards": [
@@ -46,26 +51,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "puffish_attributes:axe_speed",
-          "value": 0.05,
+          "value": 0.01,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "m0_1": {
-    "title": "斧の速さ +5%",
+  "axe2": {
+    "title": "斧の速さ +1%",
     "description": "伐採・農業",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:golden_axe"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
       }
     },
     "rewards": [
@@ -73,26 +81,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "puffish_attributes:axe_speed",
-          "value": 0.05,
+          "value": 0.01,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "m0_2": {
-    "title": "斧の速さ +5%",
+  "axe3": {
+    "title": "斧の速さ +1%",
     "description": "伐採・農業",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:golden_axe"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
       }
     },
     "rewards": [
@@ -100,26 +111,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "puffish_attributes:axe_speed",
-          "value": 0.05,
+          "value": 0.01,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "m0_3": {
-    "title": "斧の速さ +5%",
+  "axe4": {
+    "title": "斧の速さ +1%",
     "description": "伐採・農業",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:golden_axe"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
       }
     },
     "rewards": [
@@ -127,26 +141,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "puffish_attributes:axe_speed",
-          "value": 0.05,
+          "value": 0.01,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "m1_0": {
-    "title": "斧の速さ +5%",
+  "axe5": {
+    "title": "斧の速さ +1%",
     "description": "伐採・農業",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:golden_axe"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
       }
     },
     "rewards": [
@@ -154,26 +171,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "puffish_attributes:axe_speed",
-          "value": 0.05,
+          "value": 0.01,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "m1_1": {
-    "title": "斧の速さ +5%",
+  "axe6": {
+    "title": "斧の速さ +1%",
     "description": "伐採・農業",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:golden_axe"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
       }
     },
     "rewards": [
@@ -181,26 +201,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "puffish_attributes:axe_speed",
-          "value": 0.05,
+          "value": 0.01,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "m1_2": {
-    "title": "斧の速さ +5%",
+  "axe7": {
+    "title": "斧の速さ +1%",
     "description": "伐採・農業",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:golden_axe"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
       }
     },
     "rewards": [
@@ -208,12 +231,1579 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "puffish_attributes:axe_speed",
-          "value": 0.05,
+          "value": 0.01,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe8": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe9": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe10": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe11": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe12": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe13": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe14": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe15": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe16": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe17": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe18": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe19": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe20": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "eat1": {
+    "title": "食べる・飲む速さ +2.5%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.eating_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.drinking_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "eat2": {
+    "title": "食べる・飲む速さ +2.5%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.eating_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.drinking_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "eat3": {
+    "title": "食べる・飲む速さ +2.5%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.eating_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.drinking_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "eat4": {
+    "title": "食べる・飲む速さ +2.5%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.eating_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.drinking_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "eat5": {
+    "title": "食べる・飲む速さ +2.5%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.eating_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.drinking_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "eat6": {
+    "title": "食べる・飲む速さ +2.5%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.eating_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.drinking_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "eat7": {
+    "title": "食べる・飲む速さ +2.5%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.eating_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.drinking_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "eat8": {
+    "title": "食べる・飲む速さ +2.5%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.eating_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.drinking_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "eat9": {
+    "title": "食べる・飲む速さ +2.5%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.eating_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.drinking_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "eat10": {
+    "title": "食べる・飲む速さ +2.5%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.eating_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.drinking_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "eat11": {
+    "title": "食べる・飲む速さ +2.5%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.eating_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.drinking_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "eat12": {
+    "title": "食べる・飲む速さ +2.5%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.eating_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "artifacts:generic.drinking_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "stam1": {
+    "title": "スタミナ +3%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_red_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_red_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_red_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.03,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "stam2": {
+    "title": "スタミナ +3%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_red_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_red_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_red_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.03,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "stam3": {
+    "title": "スタミナ +3%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_red_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_red_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_red_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.03,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "stam4": {
+    "title": "スタミナ +3%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_red_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_red_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_red_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.03,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "stam5": {
+    "title": "スタミナ +3%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_red_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_red_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_red_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.03,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe21": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe22": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe23": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe24": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe25": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe26": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe27": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe28": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe29": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe30": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe31": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe32": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe33": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe34": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe35": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe36": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe37": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe38": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "axe39": {
+    "title": "斧の速さ +1%",
+    "description": "伐採・農業",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_green_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_green_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_green_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
   },
   "tip": {
     "title": "豊作",
@@ -225,9 +1815,11 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "goal"
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
       }
     },
     "rewards": [
@@ -238,297 +1830,91 @@
         }
       }
     ],
-    "cost": 3
+    "cost": 3,
+    "size": 1.2
   },
-  "s0_0": {
-    "title": "食べる・飲む速さ +5%",
-    "description": "伐採・農業",
+  "anchor0": {
+    "title": " ",
+    "description": " ",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:bread"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/blank.png",
+        "available": "gauntskills:textures/gui/skilltree/blank.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "artifacts:generic.eating_speed",
-          "value": 0.05,
-          "operation": "addition"
-        }
-      },
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "artifacts:generic.drinking_speed",
-          "value": 0.05,
-          "operation": "addition"
-        }
-      }
-    ],
-    "cost": 1
+    "rewards": [],
+    "cost": 1,
+    "size": 0.1
   },
-  "s0_1": {
-    "title": "食べる・飲む速さ +5%",
-    "description": "伐採・農業",
+  "anchor1": {
+    "title": " ",
+    "description": " ",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:bread"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/blank.png",
+        "available": "gauntskills:textures/gui/skilltree/blank.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "artifacts:generic.eating_speed",
-          "value": 0.05,
-          "operation": "addition"
-        }
-      },
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "artifacts:generic.drinking_speed",
-          "value": 0.05,
-          "operation": "addition"
-        }
-      }
-    ],
-    "cost": 1
+    "rewards": [],
+    "cost": 1,
+    "size": 0.1
   },
-  "s0_2": {
-    "title": "食べる・飲む速さ +5%",
-    "description": "伐採・農業",
+  "anchor2": {
+    "title": " ",
+    "description": " ",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:bread"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/blank.png",
+        "available": "gauntskills:textures/gui/skilltree/blank.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "artifacts:generic.eating_speed",
-          "value": 0.05,
-          "operation": "addition"
-        }
-      },
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "artifacts:generic.drinking_speed",
-          "value": 0.05,
-          "operation": "addition"
-        }
-      }
-    ],
-    "cost": 1
+    "rewards": [],
+    "cost": 1,
+    "size": 0.1
   },
-  "s0_3": {
-    "title": "食べる・飲む速さ +5%",
-    "description": "伐採・農業",
+  "anchor3": {
+    "title": " ",
+    "description": " ",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:bread"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/blank.png",
+        "available": "gauntskills:textures/gui/skilltree/blank.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "artifacts:generic.eating_speed",
-          "value": 0.05,
-          "operation": "addition"
-        }
-      },
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "artifacts:generic.drinking_speed",
-          "value": 0.05,
-          "operation": "addition"
-        }
-      }
-    ],
-    "cost": 1
-  },
-  "s0_4": {
-    "title": "食べる・飲む速さ +5%",
-    "description": "伐採・農業",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:bread"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "artifacts:generic.eating_speed",
-          "value": 0.05,
-          "operation": "addition"
-        }
-      },
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "artifacts:generic.drinking_speed",
-          "value": 0.05,
-          "operation": "addition"
-        }
-      }
-    ],
-    "cost": 1
-  },
-  "s0_5": {
-    "title": "食べる・飲む速さ +5%",
-    "description": "伐採・農業",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:bread"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "artifacts:generic.eating_speed",
-          "value": 0.05,
-          "operation": "addition"
-        }
-      },
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "artifacts:generic.drinking_speed",
-          "value": 0.05,
-          "operation": "addition"
-        }
-      }
-    ],
-    "cost": 1
-  },
-  "s1_0": {
-    "title": "スタミナ +5%",
-    "description": "伐採・農業",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:cooked_beef"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "puffish_attributes:stamina",
-          "value": 0.05,
-          "operation": "addition"
-        }
-      }
-    ],
-    "cost": 1
-  },
-  "s1_1": {
-    "title": "スタミナ +5%",
-    "description": "伐採・農業",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:cooked_beef"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "puffish_attributes:stamina",
-          "value": 0.05,
-          "operation": "addition"
-        }
-      }
-    ],
-    "cost": 1
-  },
-  "s1_2": {
-    "title": "スタミナ +5%",
-    "description": "伐採・農業",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:cooked_beef"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "puffish_attributes:stamina",
-          "value": 0.05,
-          "operation": "addition"
-        }
-      }
-    ],
-    "cost": 1
+    "rewards": [],
+    "cost": 1,
+    "size": 0.1
   }
 }

@@ -1,0 +1,27 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "twilightforest:travellers_belt"
+    },
+    {
+      "item": "twilightforest:travellers_boots"
+    },
+    {
+      "item": "twilightforest:travellers_goggles"
+    },
+    {
+      "item": "twilightforest:travellers_vest"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 3,
+      "min_count": 1,
+      "stack": {
+        "count": 1,
+        "id": "twilightforest:tanned_leather"
+      }
+    }
+  ]
+}

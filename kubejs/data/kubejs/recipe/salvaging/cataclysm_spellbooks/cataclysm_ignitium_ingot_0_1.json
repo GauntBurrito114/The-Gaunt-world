@@ -1,0 +1,33 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "cataclysm_spellbooks:hellfire_forge"
+    },
+    {
+      "item": "cataclysm_spellbooks:ignis_boots"
+    },
+    {
+      "item": "cataclysm_spellbooks:ignis_chestplate"
+    },
+    {
+      "item": "cataclysm_spellbooks:ignis_chestplate_elytra"
+    },
+    {
+      "item": "cataclysm_spellbooks:ignis_helmet"
+    },
+    {
+      "item": "cataclysm_spellbooks:ignis_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "cataclysm:ignitium_ingot"
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "born_in_chaos_v1:nightmare_scythe"
+    },
+    {
+      "item": "born_in_chaos_v1:soul_cutlass"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "born_in_chaos_v1:nightmare_claw"
+      }
+    }
+  ]
+}

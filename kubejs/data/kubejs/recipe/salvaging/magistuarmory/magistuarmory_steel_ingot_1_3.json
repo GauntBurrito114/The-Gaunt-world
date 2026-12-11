@@ -1,0 +1,39 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "magistuarmory:barbute"
+    },
+    {
+      "item": "magistuarmory:crusader_leggings"
+    },
+    {
+      "item": "magistuarmory:cuirassier_chestplate"
+    },
+    {
+      "item": "magistuarmory:greathelm"
+    },
+    {
+      "item": "magistuarmory:halfarmor_chestplate"
+    },
+    {
+      "item": "magistuarmory:kettlehat"
+    },
+    {
+      "item": "magistuarmory:norman_helmet"
+    },
+    {
+      "item": "magistuarmory:shishak"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 3,
+      "min_count": 1,
+      "stack": {
+        "count": 1,
+        "id": "magistuarmory:steel_ingot"
+      }
+    }
+  ]
+}

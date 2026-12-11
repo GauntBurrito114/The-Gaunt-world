@@ -1,0 +1,105 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "simplyswords:diamond_chakram"
+    },
+    {
+      "item": "simplyswords:diamond_claymore"
+    },
+    {
+      "item": "simplyswords:diamond_cutlass"
+    },
+    {
+      "item": "simplyswords:diamond_glaive"
+    },
+    {
+      "item": "simplyswords:diamond_greataxe"
+    },
+    {
+      "item": "simplyswords:diamond_greathammer"
+    },
+    {
+      "item": "simplyswords:diamond_halberd"
+    },
+    {
+      "item": "simplyswords:diamond_katana"
+    },
+    {
+      "item": "simplyswords:diamond_longsword"
+    },
+    {
+      "item": "simplyswords:diamond_rapier"
+    },
+    {
+      "item": "simplyswords:diamond_sai"
+    },
+    {
+      "item": "simplyswords:diamond_scythe"
+    },
+    {
+      "item": "simplyswords:diamond_spear"
+    },
+    {
+      "item": "simplyswords:diamond_twinblade"
+    },
+    {
+      "item": "simplyswords:diamond_warglaive"
+    },
+    {
+      "item": "simplyswords:runic_chakram"
+    },
+    {
+      "item": "simplyswords:runic_claymore"
+    },
+    {
+      "item": "simplyswords:runic_cutlass"
+    },
+    {
+      "item": "simplyswords:runic_glaive"
+    },
+    {
+      "item": "simplyswords:runic_greataxe"
+    },
+    {
+      "item": "simplyswords:runic_greathammer"
+    },
+    {
+      "item": "simplyswords:runic_halberd"
+    },
+    {
+      "item": "simplyswords:runic_katana"
+    },
+    {
+      "item": "simplyswords:runic_longsword"
+    },
+    {
+      "item": "simplyswords:runic_rapier"
+    },
+    {
+      "item": "simplyswords:runic_sai"
+    },
+    {
+      "item": "simplyswords:runic_scythe"
+    },
+    {
+      "item": "simplyswords:runic_spear"
+    },
+    {
+      "item": "simplyswords:runic_twinblade"
+    },
+    {
+      "item": "simplyswords:runic_warglaive"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "minecraft:diamond"
+      }
+    }
+  ]
+}

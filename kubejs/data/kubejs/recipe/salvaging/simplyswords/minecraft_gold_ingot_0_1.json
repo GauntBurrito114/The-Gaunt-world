@@ -1,0 +1,60 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "simplyswords:gold_chakram"
+    },
+    {
+      "item": "simplyswords:gold_claymore"
+    },
+    {
+      "item": "simplyswords:gold_cutlass"
+    },
+    {
+      "item": "simplyswords:gold_glaive"
+    },
+    {
+      "item": "simplyswords:gold_greataxe"
+    },
+    {
+      "item": "simplyswords:gold_greathammer"
+    },
+    {
+      "item": "simplyswords:gold_halberd"
+    },
+    {
+      "item": "simplyswords:gold_katana"
+    },
+    {
+      "item": "simplyswords:gold_longsword"
+    },
+    {
+      "item": "simplyswords:gold_rapier"
+    },
+    {
+      "item": "simplyswords:gold_sai"
+    },
+    {
+      "item": "simplyswords:gold_scythe"
+    },
+    {
+      "item": "simplyswords:gold_spear"
+    },
+    {
+      "item": "simplyswords:gold_twinblade"
+    },
+    {
+      "item": "simplyswords:gold_warglaive"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "minecraft:gold_ingot"
+      }
+    }
+  ]
+}

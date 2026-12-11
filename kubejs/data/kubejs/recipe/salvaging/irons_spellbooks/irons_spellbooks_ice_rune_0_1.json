@@ -1,0 +1,27 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "irons_spellbooks:cryomancer_boots"
+    },
+    {
+      "item": "irons_spellbooks:cryomancer_chestplate"
+    },
+    {
+      "item": "irons_spellbooks:cryomancer_helmet"
+    },
+    {
+      "item": "irons_spellbooks:cryomancer_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "irons_spellbooks:ice_rune"
+      }
+    }
+  ]
+}

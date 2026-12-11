@@ -1,0 +1,60 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "simplyswords:netherite_chakram"
+    },
+    {
+      "item": "simplyswords:netherite_claymore"
+    },
+    {
+      "item": "simplyswords:netherite_cutlass"
+    },
+    {
+      "item": "simplyswords:netherite_glaive"
+    },
+    {
+      "item": "simplyswords:netherite_greataxe"
+    },
+    {
+      "item": "simplyswords:netherite_greathammer"
+    },
+    {
+      "item": "simplyswords:netherite_halberd"
+    },
+    {
+      "item": "simplyswords:netherite_katana"
+    },
+    {
+      "item": "simplyswords:netherite_longsword"
+    },
+    {
+      "item": "simplyswords:netherite_rapier"
+    },
+    {
+      "item": "simplyswords:netherite_sai"
+    },
+    {
+      "item": "simplyswords:netherite_scythe"
+    },
+    {
+      "item": "simplyswords:netherite_spear"
+    },
+    {
+      "item": "simplyswords:netherite_twinblade"
+    },
+    {
+      "item": "simplyswords:netherite_warglaive"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 2,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "minecraft:netherite_scrap"
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "mowziesmobs:sol_visage"
+    },
+    {
+      "item": "mowziesmobs:umvuthana_mask_bliss"
+    },
+    {
+      "item": "mowziesmobs:umvuthana_mask_faith"
+    },
+    {
+      "item": "mowziesmobs:umvuthana_mask_fear"
+    },
+    {
+      "item": "mowziesmobs:umvuthana_mask_fury"
+    },
+    {
+      "item": "mowziesmobs:umvuthana_mask_misery"
+    },
+    {
+      "item": "mowziesmobs:umvuthana_mask_rage"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "minecraft:gold_ingot"
+      }
+    }
+  ]
+}

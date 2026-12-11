@@ -1,0 +1,54 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "simplyswords:iron_cutlass"
+    },
+    {
+      "item": "simplyswords:iron_glaive"
+    },
+    {
+      "item": "simplyswords:iron_greataxe"
+    },
+    {
+      "item": "simplyswords:iron_greathammer"
+    },
+    {
+      "item": "simplyswords:iron_halberd"
+    },
+    {
+      "item": "simplyswords:iron_katana"
+    },
+    {
+      "item": "simplyswords:iron_longsword"
+    },
+    {
+      "item": "simplyswords:iron_rapier"
+    },
+    {
+      "item": "simplyswords:iron_sai"
+    },
+    {
+      "item": "simplyswords:iron_scythe"
+    },
+    {
+      "item": "simplyswords:iron_spear"
+    },
+    {
+      "item": "simplyswords:iron_twinblade"
+    },
+    {
+      "item": "simplyswords:iron_warglaive"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "minecraft:iron_ingot"
+      }
+    }
+  ]
+}

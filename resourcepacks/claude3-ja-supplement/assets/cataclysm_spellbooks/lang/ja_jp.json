@@ -4,5 +4,8 @@
   "attribute.cataclysm_spellbooks.specified_sand_spell_power": "砂魔法の威力",
   "school.cataclysm_spellbooks.abyssal": "深淵",
   "school.cataclysm_spellbooks.sand": "砂",
-  "school.cataclysm_spellbooks.technomancy": "機械魔術"
+  "school.cataclysm_spellbooks.technomancy": "機械魔術",
+  "attribute.cataclysm_spellbooks.abyssal_spell_power.desc": "深淵系統の呪文の威力を上げる",
+  "attribute.cataclysm_spellbooks.abyssal_magic_resist.desc": "深淵系統の呪文から受けるダメージを減らす",
+  "attribute.cataclysm_spellbooks.specified_sand_spell_power.desc": "砂や砂漠にまつわる一部の呪文の威力を上げる"
 }

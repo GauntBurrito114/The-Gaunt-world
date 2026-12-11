@@ -1,0 +1,18 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "twilightforest:travellers_gloves"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 2,
+      "min_count": 1,
+      "stack": {
+        "count": 1,
+        "id": "twilightforest:tanned_leather"
+      }
+    }
+  ]
+}

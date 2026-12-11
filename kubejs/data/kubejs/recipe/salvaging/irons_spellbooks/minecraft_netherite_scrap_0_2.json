@@ -1,0 +1,27 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "irons_spellbooks:netherite_mage_boots"
+    },
+    {
+      "item": "irons_spellbooks:netherite_mage_chestplate"
+    },
+    {
+      "item": "irons_spellbooks:netherite_mage_helmet"
+    },
+    {
+      "item": "irons_spellbooks:netherite_mage_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 2,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "minecraft:netherite_scrap"
+      }
+    }
+  ]
+}

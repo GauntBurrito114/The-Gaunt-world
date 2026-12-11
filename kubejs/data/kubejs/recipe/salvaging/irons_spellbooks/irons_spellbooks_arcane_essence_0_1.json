@@ -1,0 +1,54 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "irons_spellbooks:blood_staff"
+    },
+    {
+      "item": "irons_spellbooks:claymore"
+    },
+    {
+      "item": "irons_spellbooks:decrepit_scythe"
+    },
+    {
+      "item": "irons_spellbooks:graybeard_staff"
+    },
+    {
+      "item": "irons_spellbooks:keeper_flamberge"
+    },
+    {
+      "item": "irons_spellbooks:lightning_rod"
+    },
+    {
+      "item": "irons_spellbooks:magehunter"
+    },
+    {
+      "item": "irons_spellbooks:misery"
+    },
+    {
+      "item": "irons_spellbooks:tarnished_helmet"
+    },
+    {
+      "item": "irons_spellbooks:wandering_magician_boots"
+    },
+    {
+      "item": "irons_spellbooks:wandering_magician_chestplate"
+    },
+    {
+      "item": "irons_spellbooks:wandering_magician_helmet"
+    },
+    {
+      "item": "irons_spellbooks:wandering_magician_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "irons_spellbooks:arcane_essence"
+      }
+    }
+  ]
+}

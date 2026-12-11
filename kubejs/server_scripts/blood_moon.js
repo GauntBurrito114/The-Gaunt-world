@@ -7,6 +7,11 @@
 //   - 血の月が始まる瞬間に雨や雷を止める
 //   - 血の月の間にプレイヤーが倒した敵が限定素材を落とす。血の月は中盤、超血の月は終盤の試練で、1 回乗り切れば足りる量
 // アイテムの登録は startup_scripts/blood_moon_items.js
+// T55 (2026-12-10 ユーザーの決定、ワールドティア T53 に合わせて):
+//   - 血月の角笛は T3 から、紅蝕の角笛は T4 から吹ける(段は gauntabilities の TierData。読めなければ制限しない)
+//   - T4 から血の月が一晩 BM_NATURAL_BLOOD の確率で、T5 から超血の月が BM_NATURAL_SUPER の確率で自然にも起きる
+//     (Enhanced Celestials の自然発生は確率 0 のまま。ここで夜の始めに抽選し、角笛と同じ予約の仕組みで起こす)
+//   - 血の月の間の「敵を倒してバーを減らす → 領主」は blood_moon_event.js
 //
 // Enhanced Celestials の setLunarEvent は、昼に呼ぶと時刻をその日の夜まで進めてしまう。
 // そこで角笛では「予約」をサーバーの永続データに残し、予約した夜が来た瞬間(夜のうち)に setLunarEvent を呼ぶ。
@@ -34,9 +39,23 @@ const BM_BLOOD_MOON = 'enhancedcelestials:blood_moon'
 const BM_SUPER_BLOOD_MOON = 'enhancedcelestials:super_blood_moon'
 // messageKey の後ろに .tonight / .next_night を付けたものがお知らせ(文面はユーザーの決定、2026-10-04)
 const BM_HORNS = [
-  { horn: 'kubejs:blood_moon_horn', event: BM_BLOOD_MOON, messageKey: 'kubejs.blood_moon.scheduled.blood_moon' },
-  { horn: 'kubejs:crimson_eclipse_horn', event: BM_SUPER_BLOOD_MOON, messageKey: 'kubejs.blood_moon.scheduled.super_blood_moon' },
+  { horn: 'kubejs:blood_moon_horn', event: BM_BLOOD_MOON, messageKey: 'kubejs.blood_moon.scheduled.blood_moon', minTier: 3 },
+  { horn: 'kubejs:crimson_eclipse_horn', event: BM_SUPER_BLOOD_MOON, messageKey: 'kubejs.blood_moon.scheduled.super_blood_moon', minTier: 4 },
 ]
+const BM_NATURAL_BLOOD = 0.10 // T4 から、一晩あたり(ユーザーの決定 2026-12-10)
+const BM_NATURAL_SUPER = 0.05 // T5 から、一晩あたり。先に抽選する
+const BM_KEY_ROLLED_DAY = 'claude4BloodMoonRolledDay' // 自然発生を抽選した日(同じ夜に 2 回抽選しない)
+
+// 今のワールドティア(gauntabilities)。読めなければ 99(制限しない)
+var bmTierClass = null
+function bmTier(server) {
+  try {
+    if (bmTierClass == null) bmTierClass = Java.loadClass('gauntabilities.tier.TierData')
+    return Number(bmTierClass.get(server).tier())
+  } catch (e) {
+    return 99
+  }
+}
 const BM_HORN_COOLDOWN = 20 // 吹き切った後、その角笛を次に吹けるまでの待ち時間(tick)。ユーザーの希望で約 1 秒
 
 // 出来事 -> 限定素材と落ちる確率(1 体ごとにそれぞれ判定する)
@@ -89,6 +108,7 @@ const BM_HORN_SOUND = 'minecraft:item.goat_horn.sound.6'
 // 吹けないときの理由(翻訳キー)。吹けるときは null
 // 紅蝕の角笛は、血の月の予約を超血の月に上書きでき、血の月の最中にも吹ける(次の夜に超血の月。ユーザーの決定、2026-10-04)
 function bmRefusal(server, hornInfo) {
+  if (bmTier(server) < hornInfo.minTier) return 'kubejs.blood_moon.too_early.tier' + hornInfo.minTier
   var data = server.persistentData
   if (data.contains(BM_KEY_EVENT)) {
     var pending = String(data.getString(BM_KEY_EVENT))
@@ -192,6 +212,25 @@ function bmCleanupForecast(overworld) {
   console.info('blood_moon: removed a finished blood moon from the forecast (day ' + time.day + ', time ' + time.tod + ')')
 }
 
+// 自然発生: 夜になったら 1 晩に 1 回だけ抽選し、当たれば今夜の予約にする(下の予約の処理がこの夜のうちに起こす)
+function bmNaturalRoll(server) {
+  var overworld = server.overworld()
+  var time = bmTime(overworld)
+  if (!bmIsNight(time)) return
+  var data = server.persistentData
+  if (data.contains(BM_KEY_ROLLED_DAY) && Number(data.getLong(BM_KEY_ROLLED_DAY)) === time.day) return
+  data.putLong(BM_KEY_ROLLED_DAY, time.day)
+  if (data.contains(BM_KEY_EVENT) || bmIsBloodMoon(bmCurrentEvent(overworld))) return
+  var tier = bmTier(server)
+  var eventId = null
+  if (tier >= 5 && tier < 99 && Math.random() < BM_NATURAL_SUPER) eventId = BM_SUPER_BLOOD_MOON
+  else if (tier >= 4 && tier < 99 && Math.random() < BM_NATURAL_BLOOD) eventId = BM_BLOOD_MOON
+  if (eventId == null) return
+  data.putString(BM_KEY_EVENT, eventId)
+  data.remove(BM_KEY_WAIT_DAY)
+  console.info('blood_moon: natural ' + eventId + ' tonight (day ' + time.day + ', tier ' + tier + ')')
+}
+
 // 予約した夜が来たら、雨を止めて血の月を起こす。
 // 毎 tick 見る(/time set で昼と夜をすぐ切り替えたときも、昼を見落とさないように。予約が無ければ contains だけで終わる)
 ServerEvents.tick(event => {
@@ -204,6 +243,7 @@ ServerEvents.tick(event => {
     }
   }
   var data = event.server.persistentData
+  bmNaturalRoll(event.server)
   if (!data.contains(BM_KEY_EVENT)) return
   if (data.contains(BM_KEY_DAY_OLD)) data.remove(BM_KEY_DAY_OLD) // 古い形の予約は「次の夜」として扱う
 

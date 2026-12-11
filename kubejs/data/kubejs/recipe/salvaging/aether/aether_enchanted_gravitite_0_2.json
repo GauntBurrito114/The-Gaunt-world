@@ -1,0 +1,39 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "aether:gravitite_axe"
+    },
+    {
+      "item": "aether:gravitite_boots"
+    },
+    {
+      "item": "aether:gravitite_chestplate"
+    },
+    {
+      "item": "aether:gravitite_helmet"
+    },
+    {
+      "item": "aether:gravitite_hoe"
+    },
+    {
+      "item": "aether:gravitite_leggings"
+    },
+    {
+      "item": "aether:gravitite_pickaxe"
+    },
+    {
+      "item": "aether:gravitite_sword"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 2,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "aether:enchanted_gravitite"
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "cataclysm_spellbooks:excelsius_resist_chestplate"
+    },
+    {
+      "item": "cataclysm_spellbooks:excelsius_resist_visors"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "irons_spellbooks:protection_upgrade_orb"
+      }
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "warrior_0": {
     "definition": "warrior",
-    "x": -60,
+    "x": -120,
     "y": 0,
     "root": true
   },
@@ -13,8 +13,28 @@
   },
   "mage_2": {
     "definition": "mage",
-    "x": 60,
+    "x": 120,
     "y": 0,
     "root": true
+  },
+  "anchor0_3": {
+    "definition": "anchor0",
+    "x": -660,
+    "y": 0
+  },
+  "anchor1_4": {
+    "definition": "anchor1",
+    "x": 660,
+    "y": 0
+  },
+  "anchor2_5": {
+    "definition": "anchor2",
+    "x": 0,
+    "y": -296
+  },
+  "anchor3_6": {
+    "definition": "anchor3",
+    "x": 0,
+    "y": 296
   }
 }

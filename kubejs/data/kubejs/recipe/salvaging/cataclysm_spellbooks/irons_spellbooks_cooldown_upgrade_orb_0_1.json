@@ -1,0 +1,21 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "cataclysm_spellbooks:excelsius_speed_chestplate"
+    },
+    {
+      "item": "cataclysm_spellbooks:excelsius_speed_visors"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "irons_spellbooks:cooldown_upgrade_orb"
+      }
+    }
+  ]
+}

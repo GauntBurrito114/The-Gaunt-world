@@ -1,0 +1,27 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "irons_spellbooks:shadowwalker_boots"
+    },
+    {
+      "item": "irons_spellbooks:shadowwalker_chestplate"
+    },
+    {
+      "item": "irons_spellbooks:shadowwalker_helmet"
+    },
+    {
+      "item": "irons_spellbooks:shadowwalker_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "irons_spellbooks:ender_rune"
+      }
+    }
+  ]
+}

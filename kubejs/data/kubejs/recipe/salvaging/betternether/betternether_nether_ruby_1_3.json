@@ -1,0 +1,27 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "betternether:nether_ruby_boots"
+    },
+    {
+      "item": "betternether:nether_ruby_chestplate"
+    },
+    {
+      "item": "betternether:nether_ruby_helmet"
+    },
+    {
+      "item": "betternether:nether_ruby_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 3,
+      "min_count": 1,
+      "stack": {
+        "count": 1,
+        "id": "betternether:nether_ruby"
+      }
+    }
+  ]
+}

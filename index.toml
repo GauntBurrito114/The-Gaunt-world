@@ -10,7 +10,7 @@ hash = "c392db74660cff3dd0ca1bd9edad6ca34ba03222f3f0806a36c84ea1c465ac46"
 
 [[files]]
 file = "config/apotheosis/apothic_attributes.cfg"
-hash = "c018c3d23f9e7b91ba0c9c00e6776084f4d74f805f2832b50d7fa644ff42bb68"
+hash = "fddd798cee759e403254baf2d07a96398f9e541274ff7ddd6dcb11cb0a82bc00"
 
 [[files]]
 file = "config/apotheosis/enchantments.cfg"
@@ -33,6 +33,10 @@ file = "config/rpgmoblevelingsystem/global_settings.json"
 hash = "eeed3e3edbf05d34bc6c89180d49610e28cb8e042d243a7c74d31adb6807b0ae"
 
 [[files]]
+file = "config/sophisticatedbackpacks-server.toml"
+hash = "e809caa8d34f1ca1f5224594dec7cd778ca7e9c60a98c57eb0aedd2fc6b691b9"
+
+[[files]]
 file = "config/sophisticatedinventoryinteractions-client.toml"
 hash = "7084b06f7bb6f98ad91852e6666b8b163cba2b1c683a282c2e936e2598729318"
 
@@ -41,12 +45,152 @@ file = "config/twilightforest-common.toml"
 hash = "668c994e8aed6a9eb2e660374301eea891f85c2fb55a999a091e88308cb950ec"
 
 [[files]]
+file = "kubejs/assets/emi/recipe/additions/jewelry_overview.json"
+hash = "d72fec1717aef816ba635844fff3882417a0f9bb90f3083f861b1366a721bb62"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/bg_archer.png"
+hash = "b85fc7181ecd45f79f6614096505b6f3fd383e714330d20f0347dc76fd38d714"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/bg_class_select.png"
+hash = "d6629732d7c5ed89002d974f4b71bf57eabd09d7b04bbc987cf54275a523d94e"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/bg_exploration.png"
+hash = "13c80b84269ccb0cccf5411e94620346b7d4741703786c040abac619d3fa287a"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/bg_forestry.png"
+hash = "583328e417ba6683eba457440c4983eb136115fe7b0ceaf37add64dd4b0c8cbd"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/bg_mage.png"
+hash = "aab00b6e4d5dd9137605e3d3900950b31d0c00f1f9ff222edf6b60e86a14cc30"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/bg_mining.png"
+hash = "347b26e990cbd3d5d158170f216598ff085e65a48dcca8fbfc2790a4b83acff5"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/bg_warrior.png"
+hash = "99045ce09d848cd264515c4c08774a33ffa87af3c5619832af18e66fa30874ac"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/blank.png"
+hash = "c2153f77e11087fcb078ae38527fa83bef29791e3700e30cc87fec4405a66d0f"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/ring_available.png"
+hash = "74230b02087da52dd9c3f087a8d0cccbcf1c26e7ff6a4834e210c9c28f1f1b47"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/ring_locked.png"
+hash = "027b734eb7ca353829ee259885cb88542a255a668465ef5cfe2d8b848983c7c7"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/ring_unlocked.png"
+hash = "839be2c87d6c5e2a9b8976dcfca04c70fadec67b9ba44f7a10677175c554dc84"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_blue_available.png"
+hash = "6e704383c6a5d1a8dc6ee727269cde18e5cbbed775a6fb25c4e7560d60ae76df"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_blue_locked.png"
+hash = "0666fb360fd6998f3fc72c5fc4082d8e7e482ed12c8398be64e612cb7b590723"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_blue_unlocked.png"
+hash = "b3d9a55d94f10a2e57fb44fcd1b27d54ee43b26fca3a705047a9070d093ab4df"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_cyan_available.png"
+hash = "6e704383c6a5d1a8dc6ee727269cde18e5cbbed775a6fb25c4e7560d60ae76df"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_cyan_locked.png"
+hash = "a3469d2f21ea820112704a5a59daddd2333719d23061017c46fc364fe38bebef"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_cyan_unlocked.png"
+hash = "a44272c3e5ba5920a4416662a28162f575774ab4eec69b77f72b7e3ebc02ed36"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_gold_available.png"
+hash = "6e704383c6a5d1a8dc6ee727269cde18e5cbbed775a6fb25c4e7560d60ae76df"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_gold_locked.png"
+hash = "95ac1ecf5d8a086e557b86ba653249cc51f2dbee12f78c107f28c1ecb06ca8b3"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_gold_unlocked.png"
+hash = "7964b389a7bc2bc3dbf689eced1dc04ebd6e5ce73472625c349701472a452358"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_green_available.png"
+hash = "6e704383c6a5d1a8dc6ee727269cde18e5cbbed775a6fb25c4e7560d60ae76df"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_green_locked.png"
+hash = "1e8ba3f5178439e3db9b85ffcbc1061e37081c7d673c15c5fa932172dbf9fcec"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_green_unlocked.png"
+hash = "ff3e4eb61216e1b7d218226efb2c9674c276e0171c46fb92ceb99144dd0b33f7"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_purple_available.png"
+hash = "6e704383c6a5d1a8dc6ee727269cde18e5cbbed775a6fb25c4e7560d60ae76df"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_purple_locked.png"
+hash = "7aa5ed4b275d8a7f39e3fa9e1db90269a6413b6876f58c7cc04569d53f9ba4eb"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_purple_unlocked.png"
+hash = "cd7c803233ac64e15dd5310fbfb70ed16c386f03bb8e04274c5970360ecece39"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_red_available.png"
+hash = "6e704383c6a5d1a8dc6ee727269cde18e5cbbed775a6fb25c4e7560d60ae76df"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_red_locked.png"
+hash = "605472250ce256134934e32b7f2a52f23d57a215070bc82bd127c16c852891fd"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_red_unlocked.png"
+hash = "000dd65ab1f238ad9de5e8109fb7f4566e48d99103bd8700ac637e796011b79e"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_white_available.png"
+hash = "6e704383c6a5d1a8dc6ee727269cde18e5cbbed775a6fb25c4e7560d60ae76df"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_white_locked.png"
+hash = "9aee9f2d9b0ff1b3060bd5ef39eadf7a22d23c65d4d969adcc20313d626fb9e7"
+
+[[files]]
+file = "kubejs/assets/gauntskills/textures/gui/skilltree/star_white_unlocked.png"
+hash = "c131a465111cfb6b4fc6e18d910214e76ac7325d15080108a28008c500798775"
+
+[[files]]
+file = "kubejs/assets/jewelryguide/lang/en_us.json"
+hash = "0491bb6b593c56f57323c1814e1ea0b0ad61c8f7ef6acc76b39c681c87154137"
+
+[[files]]
+file = "kubejs/assets/jewelryguide/lang/ja_jp.json"
+hash = "0491bb6b593c56f57323c1814e1ea0b0ad61c8f7ef6acc76b39c681c87154137"
+
+[[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "8bfb1825878def74a05c12ef9d086ba8668deeb0b821ddfd33653bada78eef21"
+hash = "ba45857c6a89c88b6494ef7793599bb0c33891e838f6d39f75457bd880db14c6"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/ja_jp.json"
-hash = "fbbbae1834c89c8dad78308c73aed4499c64a0d8fee7cfc74b998fb957140a56"
+hash = "f985fbcd1e0d770c82b86c4816382517d5f0cb5ef4d01bc9f6ce727de543cb1a"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/blood_moon_horn.json"
@@ -194,7 +338,7 @@ hash = "d989e5ae9cca1d94d6bd5da90729007a888cc5101466b5b0a202301a5dcb2098"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/archer/category.json"
-hash = "dee7a11f3f4270aae6943420fffd7afd474d86bf599a78dcf1ff848995f11eaa"
+hash = "0737f71ba1116648962af30ffcb30bbd0b17d625a20d92c7fb072798d307e9b2"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/archer/connections.json"
@@ -202,7 +346,7 @@ hash = "6cf44f431d2aac412a219b765562538542cdbfac677c8e171eecbc6f5bf75ca2"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/archer/definitions.json"
-hash = "2c1b6ee8ddf5cd925ece3e8445ba5ebc90816951c269dcd7ad11e9844af5f8a1"
+hash = "76675eec84d0ed05695dbf9ea2a4fbd14905e4957c578b17e6de4bb31211ac2b"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/archer/experience.json"
@@ -210,11 +354,11 @@ hash = "29673ecdbbafa5508e342b242d083d8f1e4eac1ebfbda692623f6abd3ecefa49"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/archer/skills.json"
-hash = "aefcac0967db87ec18ab4cb7d5d6f466410ebf90f6d93b6d32cb72c3c7c1db9f"
+hash = "cab8429d210c33d0774fb90a11aad6cb0ccbfff258161cf6e72fe4bb727da01b"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/class_select/category.json"
-hash = "d97c30726da869ce2edae86fd06cfe9e6908f8fde4021cad81fbc43a03a5b58c"
+hash = "06ff8d99fd187ab4090a2d6b4fa7e126f6c45e0588bb489eecfe683c08c494f6"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/class_select/connections.json"
@@ -222,55 +366,55 @@ hash = "37f16fddf288583b00abc513a8a74b0d9a5cf9503b2a1bb885cb35ceb971d44d"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/class_select/definitions.json"
-hash = "6c9ef5bd0a55a42c88db1cd3848b4129e6289a2843a15eaf686a6cac109b28fd"
+hash = "4c8cd0bde0bcecf2231ffd5b8f499b0591a087b5a82ddfbea13c7aaab8437d2b"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/class_select/skills.json"
-hash = "a7bd4e2cf4b83ad3da21ab622dc59f57ec2b484e0029236b7c85d6882cc01d76"
+hash = "0726180f187a2b624da51954a5e20d25ca1d1e35e0a8efad5e4375e762567a82"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/exploration/category.json"
-hash = "5520141c2ade7e95a05a07143972d3f947587b39a843b7596b667328250c12ed"
+hash = "19fc95256d82e83dfdb4053bc0d527c3105c654a2f641d36995d113402d343df"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/exploration/connections.json"
-hash = "cb1c59684ae8f56e92cc0f76a9bb8ad8917de0163bfaacef6e71e7e9fc9bc659"
+hash = "cdf0f1ec9a6c773512c91ae1c90fef3bd3e92c74bbb05e37f8e42d657d41740c"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/exploration/definitions.json"
-hash = "3a97e938d2647a1d5a193b4cd520b4d200df8a6c409823cdee7fe3caab5216da"
+hash = "84a36220bd51bdd300b98f9ab0182ddf3de050b5c4682fb07902b5861f42a81a"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/exploration/experience.json"
-hash = "f7e80b873bb2cf53854fdc2d98471ea4ecdd8f82b65c529535c1b8c44fcc4434"
+hash = "bf3a6380516b15fe448b0bc2b1159c64319046fb32f971eceb3b55d11ea2fe23"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/exploration/skills.json"
-hash = "991c35635333b8c7f8401630c694e7d3a6965f346597d2c7728f96d4e2c47413"
+hash = "bc847900cf5cf70bebef699faba645390c924906a1d0477a1b5b64fcea5ee65c"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/forestry/category.json"
-hash = "ce49d33e5b4b7a26b12e14ae598db58d6c17857a952619d59066295b9ecb69ee"
+hash = "da56fd588a7e6972d7cef1001a465dd98ae0861d2b30ea169b6e8e5f900c6c38"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/forestry/connections.json"
-hash = "3bda84ac84fc657ed0b2e6059b2a4f3e3230fe3fe4409cce72af8f77c0b3d1f0"
+hash = "fb01a3f37ef6f863010249b416776ccc456e9ee51b56b5848d83730b12b0e4e0"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/forestry/definitions.json"
-hash = "e7cfcec9d2f650f2108b404558259bb95e5f69aa077ee41ed6ac697229ef1360"
+hash = "4e9e0cc2db5bb45852462a42e7a6d1ff27d368bb95c8b060ce0890ae82c1e734"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/forestry/experience.json"
-hash = "ee35fef1aadd4dcde597efd9c5656e8b690850fcf8d87029822577d4740d590c"
+hash = "850baed963936a8c3a6548b252c0001ddf98db1ff9d692016a849bd0deb1bc0f"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/forestry/skills.json"
-hash = "21dbf209aaa3be6f7e7b0d0986dce789f4be31f035fd52a0d3ba9ae59f8339b0"
+hash = "aa641a72b8af17efefa709af21f307c59ba6825d22f8931f0ac0808445d49c0e"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mage/category.json"
-hash = "64406ee146d576ced7a0a21e34ee4e323eca22f69148fd7eea20641e7197500c"
+hash = "66359e1326a2e34e93dd4095f48f368099c15b4fc89d34d836bc11e1d7f9a1f7"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mage/connections.json"
@@ -278,7 +422,7 @@ hash = "6cf44f431d2aac412a219b765562538542cdbfac677c8e171eecbc6f5bf75ca2"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mage/definitions.json"
-hash = "d32aebdc2bccbd942690fedea27388e9b5568d928edce23e94cdac985f713afd"
+hash = "6586eb55622ae7ad68280c3e82041daaf2a2d6ce86303000642fa10d1f8a8ec5"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mage/experience.json"
@@ -286,31 +430,31 @@ hash = "de34379c166bca081e2856cc7ef8dc98f81264cbebb588c5fbffb2202727c9a8"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mage/skills.json"
-hash = "aefcac0967db87ec18ab4cb7d5d6f466410ebf90f6d93b6d32cb72c3c7c1db9f"
+hash = "d8ba8950af74cdb28ce0f2b8ccd448a310a137d57a045fa1b9839836f034fc79"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mining/category.json"
-hash = "9b306a76e9d4b6f89a5f72870bcbc8ab63dcf015632c056a657456b8dd1e2b17"
+hash = "c4a4299233ed347f164fa8f4b736c811fb41945a64c211c91bb36752aec75708"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mining/connections.json"
-hash = "dbf1fa8cc057e74121f98fbb52bb45573822ba89400d3b892dfb510c9b32f760"
+hash = "25f076180bd90dd1de677988784a84b4606b751ce49abad5a4bb025de75e11ae"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mining/definitions.json"
-hash = "126c05f549b92832546f8efa00c9afa1077896d2f6ebd66f911ed6f5e99cd0d9"
+hash = "ff02fb3ec0602cf5f535675b9a9783e82025c846810bbf9e3390fcc1d864af07"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mining/experience.json"
-hash = "2cf4be741c253e946f9a9f0d2d3019753e5c54c6edf65db47e935b595afa9199"
+hash = "4cf09a418037fb51a4deadefb630e51cb3a2d090ad059cb84aff288685ab5435"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/mining/skills.json"
-hash = "64fbfd4b4d45d389718a70db050fa43d7ef15e8abc8951bf927fabb255c00683"
+hash = "deb52a94a638daf92ef31edf5d9c81e61fa2277b1c363c1e4c0144e4256dc3c7"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/warrior/category.json"
-hash = "4e238b1cb8e27420a6f6a1cccfd0b34c43c21d4300b2392090bb6bd642895a13"
+hash = "28221592402629950ec2b6923af9ddf8a0177a94988a7b500484277d6551eaf6"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/warrior/connections.json"
@@ -318,7 +462,7 @@ hash = "6cf44f431d2aac412a219b765562538542cdbfac677c8e171eecbc6f5bf75ca2"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/warrior/definitions.json"
-hash = "87ab668553d4bb3f632e15499c0c08ab101ce3de6e579de735ba703c88d173ef"
+hash = "a1564165c02fb13d26d613a312f114658152c5fa5157f52a5ea36e5f4650155e"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/warrior/experience.json"
@@ -326,7 +470,7 @@ hash = "78e5c7029de7ca2fbf7030e403b22d881a7ed53a0a3d7405a1f0c4bfece7ff9f"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/categories/warrior/skills.json"
-hash = "aefcac0967db87ec18ab4cb7d5d6f466410ebf90f6d93b6d32cb72c3c7c1db9f"
+hash = "b18578af0ffa60e5b4635dea484dfc721f5d774728a67abbc1fc16372c92169e"
 
 [[files]]
 file = "kubejs/data/gauntskills/puffish_skills/config.json"
@@ -349,12 +493,940 @@ file = "kubejs/data/iceandfire/recipe/dragonforge_lightning_core_disabled.json"
 hash = "f50144c5585ddbb2edfa57910585b99f9211d5c95857b1819f28182f37cac80e"
 
 [[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_hydro/attribute.json"
+hash = "f84ffe73c9e5b3c63ae716f0d32906e9e40d613dd8e4cc756d914e4db9fc5666"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_hydro/hydromancer.json"
+hash = "f84ffe73c9e5b3c63ae716f0d32906e9e40d613dd8e4cc756d914e4db9fc5666"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_hydro/mana_cost.json"
+hash = "f84ffe73c9e5b3c63ae716f0d32906e9e40d613dd8e4cc756d914e4db9fc5666"
+
+[[files]]
+file = "kubejs/data/irons_apothic/gems/external/sirens_aquamarine.json"
+hash = "f84ffe73c9e5b3c63ae716f0d32906e9e40d613dd8e4cc756d914e4db9fc5666"
+
+[[files]]
 file = "kubejs/data/irons_spellbooks/recipe/alchemist_cauldron/brew_legendary_ink.json"
 hash = "1a68f58fe2b364ed1676be6bcd2a72075fcf95d7a2d1ade2329ab1db6e8f4351"
 
 [[files]]
 file = "kubejs/data/kubejs/loot_table/ascendant/elite.json"
-hash = "deb813527b59b177359b3b962c2a5f818733467e811880fde64ca8afbd0b8355"
+hash = "da962ce8a7b0df756d3ee19762e663fc788d039053b1da5d987b52bdf203d08b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/aether/aether_aechor_petal_0_1.json"
+hash = "b68192f0aabf54e4dbfd8f54a08b37973cddd7804d8c6a772f6123a9dfc69c6f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/aether/aether_enchanted_gravitite_0_1.json"
+hash = "9c10bfd29a76f22d64a3e7310394c15fc02dd0b84bac2f5a861dbeef6676184e"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/aether/aether_enchanted_gravitite_0_2.json"
+hash = "2fa260a0ada363d099952e2a1b6ff3eb816b38bfc82328484d0789c7b176cbe8"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/aether/aether_golden_amber_0_1.json"
+hash = "13f23f521b507cdbdac13856d4d11a77d5588f44491361d5a9b30df967ad62b0"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/aether/aether_holystone_0_1.json"
+hash = "3729a2786c9a710cecb1df6637c070ac1a5570b4e1d859ddd3b03eb923799e24"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/aether/aether_skyroot_planks_0_1.json"
+hash = "42e21d34e39025cafa9998d23c4cd67572b96bf8b6e2b86fa86cac2d88cf538c"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/aether/aether_zanite_gemstone_0_1.json"
+hash = "db606dc3faceb768cb6fcf40120cbf214d33c51fad9e11d6be725ec4fcb566e5"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/aether/aether_zanite_gemstone_1_3.json"
+hash = "e8cdd305f292d911f8ab95ef2e876c5394d1ceb7fdabfcd9abbf2a7ffbee16a0"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/ars_nouveau/ars_nouveau_magebloom_fiber_0_1.json"
+hash = "d65d09b33647719f3df950b341c567febf7733ccfc62868a76f0c8db51b8529b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/ars_nouveau/ars_nouveau_manipulation_essence_0_1.json"
+hash = "9f01897bde40bb22173416e04c7ecf791fb91fee9af84e10c38ed6574542e71b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/ars_nouveau/minecraft_diamond_0_1.json"
+hash = "d23284ebd6d2aff1700a7cee5134c4dae03d8d07fc7409cbc6341d8f25efcd50"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/betternether/betternether_cincinnasite_ingot_0_1.json"
+hash = "aebc0bbf1c20c531f1109d828908a0fa01de98a73a922a358d802967b6c93c91"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/betternether/betternether_cincinnasite_ingot_1_3.json"
+hash = "bedf6432a2e782e32a85f9d5bef17a35f5f6845caa10802c10f554c444394fe1"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/betternether/betternether_nether_reed_stem_0_1.json"
+hash = "cea50d849cb9a36feb7514c3c51e0827cc1adddf5120a4ab8c9d5d1bf03abe50"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/betternether/betternether_nether_ruby_0_1.json"
+hash = "80b47872cd6899bd82276b3a3427724a9eee3a2d36c33d73064807b0cebac691"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/betternether/betternether_nether_ruby_1_3.json"
+hash = "777283c4f869c2bcebbdf3c35e562187b4086be7e6159720e9ad4bc26096e56f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/betternether/minecraft_diamond_0_1.json"
+hash = "cdf45a5e194007d9b19a2b5f46948242a8866d68553132cbc78de5d7b9110685"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/born_in_chaos_v1/born_in_chaos_v1_armor_plate_from_dark_metal_0_1.json"
+hash = "8073279955de872eae9fc7286aad8e17aa2afaa55673e3d838737bfb0c62f64a"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/born_in_chaos_v1/born_in_chaos_v1_bone_handle_0_1.json"
+hash = "7492fb0dfaac8dc9d079480ab9a635a576d84d36367322901caf11edcafdfdcd"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/born_in_chaos_v1/born_in_chaos_v1_dark_metal_block_0_1.json"
+hash = "1eb732813d0d7ba2f6d2e6ec756e3d28db5d316766093647a5174688300e8f43"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/born_in_chaos_v1/born_in_chaos_v1_dark_metal_ingot_0_1.json"
+hash = "a2d5501881fd89c21c2fbc3db0b832332aa41ab56b01ef59f691ce38ca569ab3"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/born_in_chaos_v1/born_in_chaos_v1_dark_metal_nugget_0_1.json"
+hash = "832f39369747210ca26b5bd4c5447f3794643e04efe5dfe20a7feecd91602259"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/born_in_chaos_v1/born_in_chaos_v1_dark_metal_nugget_1_2.json"
+hash = "cb27b09d14dc9ad4c727238123342109ebdef41ef86021b5d6d5a1417ef224bb"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/born_in_chaos_v1/born_in_chaos_v1_holiday_candy_0_1.json"
+hash = "e580e8b1a4b88371b55731dfaf926e528b640a86a51d4fda2617490579eee4b6"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/born_in_chaos_v1/born_in_chaos_v1_intoxicating_decoction_0_1.json"
+hash = "9e45115677e6a42d1d13c7d2a66faaffe81c1ef470fb8064afab15cd411fc66e"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/born_in_chaos_v1/born_in_chaos_v1_monster_skin_1_3.json"
+hash = "6df83e2014ad318de11796a452d7ee389f34874a936a9fde27c7e5aefe3c6404"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/born_in_chaos_v1/born_in_chaos_v1_nightmare_claw_0_1.json"
+hash = "002fe9211f2330117ad509189c2c0a1ef1d8c2d05ca3cc55c557dd344fafa21c"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/born_in_chaos_v1/born_in_chaos_v1_nightmare_stalker_skull_0_1.json"
+hash = "ed21563e75479575f7279ef1fe7b683d1ce0f09b0ecef48d9cf997fbad251001"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/born_in_chaos_v1/born_in_chaos_v1_permafrost_shard_0_1.json"
+hash = "15d98edef8e686152c7954275e65edb45fd5f11dab53e8d8970a5e7ad8419046"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/born_in_chaos_v1/born_in_chaos_v1_seedof_chaos_0_1.json"
+hash = "0030300879bb34a06759235ece02fb5b3ea5ef1de0a2ecab977ca1660eb89462"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/born_in_chaos_v1/born_in_chaos_v1_spider_mandible_0_1.json"
+hash = "e1e6f82e4cd93a0a80f04b77eb7e1582fb82eebbcfe65da859f04dc148d37c9f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/born_in_chaos_v1/born_in_chaos_v1_spiny_shell_0_1.json"
+hash = "77da07470d68eda1eb96814746087288c83381c2b5ce7059418e1480f1ebc6c3"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/born_in_chaos_v1/born_in_chaos_v1_spiny_shell_1_3.json"
+hash = "863caebb4b2382b01726b6f70ea460b4b460674b40ba20e5514991a0874b6ded"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/born_in_chaos_v1/minecraft_carrot_0_1.json"
+hash = "d423bbed715e55cd29b7bd2c24ac93388e5701fba3e66153baf44037a5f0cc7e"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/born_in_chaos_v1/minecraft_oak_log_0_1.json"
+hash = "83e368645326106fac2b8a40375a948251ed08d45dced6d64dcf4630ab20130f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/born_in_chaos_v1/minecraft_sugar_0_1.json"
+hash = "fb4475ad97dd153abfde4d3c61931eaf9fe004444e7513f7d4d56840615a13ac"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm/cataclysm_amethyst_crab_shell_1_3.json"
+hash = "6a4de68d7104f78348e2eeb2914715b9d15a9b88187c9062c192b0273c648b43"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm/cataclysm_ancient_metal_ingot_0_1.json"
+hash = "2255624d8fc8f2dfd20fb60d21e10b7710b718554d26be0dcf7e6b9444a08d77"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm/cataclysm_ancient_metal_ingot_0_2.json"
+hash = "28a03506499079939e4fa1b165e9a8797f9fb0e893acbbde8f4982ccc105bec3"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm/cataclysm_black_steel_ingot_0_1.json"
+hash = "187c332ac43b4b3d2a84b5f38eb1ff965ae7509d62c34d27a932654415fb8751"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm/cataclysm_black_steel_ingot_0_2.json"
+hash = "e57682a9c47192897a38a3102f9732e0be33c17592f51da598991402a62a218d"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm/cataclysm_crystallized_coral_0_1.json"
+hash = "5ff38fa3bd41160b7ea8408488bbe8aa6bc1cc9c235e3c249fc90f5617c3f0d5"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm/cataclysm_cursium_ingot_0_1.json"
+hash = "3f01b01ddba90f283b904313f86127c082fae137ec2640ba1cddb1ecdb469e74"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm/cataclysm_cursium_ingot_0_2.json"
+hash = "4e5ceef2fb977d5a8ef8f3bba14e996aaf8fcc856ee25f49d632f833370b4b4e"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm/cataclysm_enderite_ingot_0_1.json"
+hash = "6a8595290c7c18ba0eb6c64486447548b5f806d6bba76dc89ed254de93b74d9b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm/cataclysm_ignitium_ingot_0_1.json"
+hash = "47e3bc2264ca42bd332093aa7b34cdf332ad6014c0fb1d8f136aa8b497a98e52"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm/cataclysm_ignitium_ingot_0_2.json"
+hash = "4aeb4641c47e2f61423f2512df27dda20b3f8e883fdb7dd87c4ba67c3b530395"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm/cataclysm_koboleton_bone_1_2.json"
+hash = "152cda6241893b3434d39072b19d30f339e00eaee7c2ec643977e396292a1fe5"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm/cataclysm_koboleton_bone_1_3.json"
+hash = "935e18e6ba823e36271ae8a452477bd96ecee8e95273d7537f6f4fd0f5530cea"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm/cataclysm_lacrima_0_1.json"
+hash = "37146ff4c610062d562bc1f3459b69a32e98e69fa602c47e586b46aa338a7dbf"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm/cataclysm_monstrous_horn_0_1.json"
+hash = "0930eac07b0a701c01fd46223a9e68f315526d7e951bcd08356008e9af7082e1"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm/minecraft_netherite_scrap_0_1.json"
+hash = "580ba73bc3ade0dce5b79cfd8856c62d07fbc1bd28d76ac9b312fc0dce22ee25"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm/minecraft_redstone_0_1.json"
+hash = "e3f7f4233d034b1394b3853ab34de9396452576c2e9aeb2f3e9fcea5527d55eb"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm_spellbooks/cataclysm_amethyst_crab_shell_0_1.json"
+hash = "c9c17439dade1b7d314dbefd9afea37dd704b80c6f3d05905314c454aea70ee5"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm_spellbooks/cataclysm_crystallized_coral_0_1.json"
+hash = "ea96d31f8f241194fdeb4b82f1bdd88ccdfa10a3d0516d1fe3232120c158133f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm_spellbooks/cataclysm_cursium_ingot_0_1.json"
+hash = "1d2e9d7f458127920c8333bcabe9d285031d7036201bb208887683de0d3eac8c"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm_spellbooks/cataclysm_enderite_ingot_0_1.json"
+hash = "8d8f55e0f23dcfc896432b88157105915f7df3eb44a1310bf4253bfbea2d217d"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm_spellbooks/cataclysm_ignitium_ingot_0_1.json"
+hash = "7266fe6381f901f2ab4433308ad16a1fbb436ef1f254a2536535ad7283424468"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm_spellbooks/cataclysm_monstrous_horn_0_1.json"
+hash = "a940cb8f05b69a8d7ec8ce9ff1618316a4f540d32964d79b934f448ef4d7c105"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm_spellbooks/cataclysm_spellbooks_abyssal_rune_0_1.json"
+hash = "6bc21c9e331cd51b231a699c407895dee61fdcb02b3dd8cc875fde02d50f7a5f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm_spellbooks/cataclysm_spellbooks_ancient_amber_0_1.json"
+hash = "c9e5df47089d0c0153df42d8ee712db241902aa34530c05b5fce0fdbac629899"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm_spellbooks/cataclysm_spellbooks_technomancy_rune_0_1.json"
+hash = "23d1818cd999ec2382951eccc12bfe395270963de1d1493ce11ab50fa00dab33"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm_spellbooks/cataclysm_witherite_ingot_0_1.json"
+hash = "c8dcda0604c8943c2e5564d1c696f0a967cbc5c576dff205939d2d77b7381fee"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm_spellbooks/irons_spellbooks_cooldown_upgrade_orb_0_1.json"
+hash = "b80a97b8817c40660a1db004450d6cbe7995e0a3a89001fe516e6b9ef0d899c9"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm_spellbooks/irons_spellbooks_mana_upgrade_orb_0_1.json"
+hash = "b5c3db187a91196972dea7f2e138f34d81341c20cceeb550636bf851516f637e"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm_spellbooks/irons_spellbooks_mithril_weave_1_2.json"
+hash = "ad774adfa7e1a315c7653be62fcdd8297e386db856fb8e2bc17bf74c9276866f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm_spellbooks/irons_spellbooks_mithril_weave_1_3.json"
+hash = "900995084298981611414364698c3a1dd95944e85022249c18be18d94c52a615"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/cataclysm_spellbooks/irons_spellbooks_protection_upgrade_orb_0_1.json"
+hash = "24c07f8b92cd9b9897dd47abc8b141be433196bc2301b16958c2ac4765678a0b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/deeperdarker/deeperdarker_reinforced_echo_shard_0_1.json"
+hash = "f68229c805cec5b535a08cf97b05d2a1ba00c1ea8c9899420c983e21706ffe9b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/deeperdarker/deeperdarker_resonarium_plate_0_1.json"
+hash = "f1aceebece2750c183315f6f582c78f112132773bfdc9b11417b466349c4d3f3"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_deathworm_chitin_red_1_3.json"
+hash = "a4523dd39076a3f1cc8218bad153ee23f6fdda9db53f1c52a8fcf048b51c63fa"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_deathworm_chitin_white_1_3.json"
+hash = "858a85aea529158fa792500bbe7b764960433033b29cd650d194b876ed7bec03"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_deathworm_chitin_yellow_1_3.json"
+hash = "8c69b4be42b23330809cf1971e52f91f364f2da42881cd6ddfc711217c3c158f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_dragonbone_0_1.json"
+hash = "8b2ffb95bc8f21cd9182682cce84f2b92c240022b2a0c7403917fd31d064225c"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_dragonscales_amethyst_1_3.json"
+hash = "7adfc5cd51af613147777ceb280e540b6a0eef4bc80522e9e27d8b26978e11b4"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_dragonscales_black_1_3.json"
+hash = "fa7ff8c80d42b65a823301f24aa071104679a2f205f1fee2edc3841c0734350c"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_dragonscales_blue_1_3.json"
+hash = "603b09206c4cd3a63a2a2b3fb35524a8a3365143633681578a4125a6d76cd165"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_dragonscales_bronze_1_3.json"
+hash = "1778ebd563c62f03ec7390cc9de5f001d240870f6ac7424898b308bc5bc8d372"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_dragonscales_copper_1_3.json"
+hash = "a22ff2b9a8a2cc5ad92e141014ffdcd2add8b187251adea6db0211aa3dcea96c"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_dragonscales_electric_1_3.json"
+hash = "36dd6b20be929c0bd974ef162d1eaa3807d3dd2dbf19db5397b6e0587e5f3192"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_dragonscales_gray_1_3.json"
+hash = "4da125c66a429b203f3e1f3efd1e517d1632e3f66ccbd9961e27e7090b8dedab"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_dragonscales_green_1_3.json"
+hash = "10bf354badd5f4ca41d52d38bb26b6ae55d53a850767c4018554789cee2a45ab"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_dragonscales_red_1_3.json"
+hash = "22fa3a730cdf103f36b193d5cd0141a48e26779bcd35850ecfc338f53aa26581"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_dragonscales_sapphire_1_3.json"
+hash = "0f0071530142e450ad25a4db87405c994fadbe29d2c4959c7f3c5e065f5a6b3c"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_dragonscales_silver_1_3.json"
+hash = "b238fb952a4d54afa4563f155dc75773c18b9ea04546fb770062d49a7dc5871c"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_dragonscales_white_1_3.json"
+hash = "287d4db9ea5b1aa34ebff768e831a41325dd51e991d404abbb5de4ccc36f789b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_dragonsteel_fire_ingot_0_1.json"
+hash = "5d64f816a54d6997d38053c184fb7503161d3ae2c27ba2da2dd62d8fed4d6a5d"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_dragonsteel_fire_ingot_0_2.json"
+hash = "53e10abbabc46297a682ccce34d127c425c2b4121052d7d00e77f5bf43f4ffcb"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_dragonsteel_ice_ingot_0_1.json"
+hash = "e7cd376d072d5823f1e923860bd27154c07cc0f9a0199a486ade8e296bc2f659"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_dragonsteel_ice_ingot_0_2.json"
+hash = "180053c44d5cd016e1fc253ecf449705bdd6b4d8fc77ab05ce32f725f70dfded"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_dragonsteel_lightning_ingot_0_1.json"
+hash = "36a4bae0f44c53eee96df20b75b9e3101f938bbfe426814ef6e5e57f97747bf0"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_dragonsteel_lightning_ingot_0_2.json"
+hash = "4cc060532a4f6986fa8e7568e58bf6a8d3b9ae6697281a6822677ca32ce6574c"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_dread_shard_0_1.json"
+hash = "8c46c8aa1bf685adfd9ff7179f27da9b8968b7483ad17ea1fda2a30c782b34de"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_fire_dragon_blood_0_1.json"
+hash = "05df26798795c97cccdb6b913b323f711be2da08ca8b52e131e48381e7e5a022"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_ghost_ingot_0_1.json"
+hash = "cdaa18cb5a9234032210c2cecb974a71ce3157d71fc474a1f3e76b24566cae99"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_hippogryph_talon_0_1.json"
+hash = "ccd160963952118a3dfa20d6512ff525e89a546a4f00ddcb7906b7f17d7f2f7c"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_ice_dragon_blood_0_1.json"
+hash = "62b0c2794bf4bc44d6314dd9d31ff80369ce8af54a4f1a365d9162686db4b70e"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_lightning_dragon_blood_0_1.json"
+hash = "f11d9fd2e9dfc404e6bb5fabf8499797a137d0e498e4ebb991285a168b0139a6"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_sea_serpent_fang_0_1.json"
+hash = "0cfd3d7bde5db1d7216b64dfb423061a6bc4a6939fc3c572726ea3c7d724c851"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_sea_serpent_scales_blue_1_3.json"
+hash = "d24dbad7fcc882ea8eca213e971b1d0b082e679d4352b64c7b49d0d9dc81b25d"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_sea_serpent_scales_bronze_1_3.json"
+hash = "49971f2a90ee112e11f80c63b8c6ffd46852d9e49ef955521388b49e2beba707"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_sea_serpent_scales_deepblue_1_3.json"
+hash = "62b4206c66bc5d1f99fe6fc41aa867c60184a6fcf3ffaa790164ea807408a63f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_sea_serpent_scales_green_1_3.json"
+hash = "12b302c42fb9ab75dcf0433991b81cb84477dbb9451bf1370af30723f7f68767"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_sea_serpent_scales_purple_1_3.json"
+hash = "a2cd2ed100a54ee97400392f2fd5982695b3d342068afa2735278145389bd5c9"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_sea_serpent_scales_red_1_3.json"
+hash = "9dca716dee9946946405c37cd6be56525d88f513884fc210e1321fa5df6d5166"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_sea_serpent_scales_teal_1_3.json"
+hash = "23a712a356c9f081ebc6d2c96996c3a95cc299780699e3f6ac77ead409dce7ba"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_silver_ingot_0_1.json"
+hash = "93074d8c8f0400291f07fbbbc38a62d0ec3371ea0af51385abda9b45e32387a3"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_silver_ingot_1_3.json"
+hash = "7f1e9a6d06faf88b2b26697efbe417a6dd8340195067c4f3902ac6569556697e"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_stymphalian_bird_feather_0_1.json"
+hash = "73994877d756225d576fbd232ce97fcd7329851444be88ec474e0475a1dd4650"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_troll_leather_forest_1_3.json"
+hash = "23363ad62d7c2a1da261d0b249a126da02a4a7db2c54346a2ac738595aab3d48"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_troll_leather_frost_1_3.json"
+hash = "77e06c62de2c4dd81837fa4b69fa06b324f256385f8bc41c29da3d9be20c3254"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/iceandfire_troll_leather_mountain_1_3.json"
+hash = "e1f9d8df647017b8cd12eaab12331d8045d5fdd1f6a37253f452223e862a1055"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/minecraft_copper_ingot_0_1.json"
+hash = "9c7660d6546a45bc01c5d6bd23a60624d51b0a70c934a53fcc9134b7cb4e3290"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/minecraft_copper_ingot_1_3.json"
+hash = "df346e5f2e3c841c0d4770da855e9ab23e2cdc6ecbfd6ebab4a4f2b787ec48d2"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/iceandfire/minecraft_white_wool_0_1.json"
+hash = "a9e5d9f2082c5077d8a39e516e9bb09b55fb4c417c3cccb1e0d25ed3930e4202"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/cataclysm_spellbooks_arcane_cog_0_1.json"
+hash = "b4fbf8ad57221803267da2c8bdff705fdb2502881e990cb828c59a303a0c862d"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/irons_jewelry_moonstone_0_1.json"
+hash = "c9b2edefcf51d702d6f6e6d528e3ae6a41defb58174809d842099e7b39df4b8d"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/irons_spellbooks_arcane_essence_0_1.json"
+hash = "0407417613835cea71eeed06883bc1096e79a3cdf2097a785dc6a33ee71c8554"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/irons_spellbooks_blood_rune_0_1.json"
+hash = "69626759eed7725cd89568f8ea2c290b276f8fe678daabf6837182a393c492bd"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/irons_spellbooks_ender_rune_0_1.json"
+hash = "05ec7cc65fbfe204d42086925ef755a598631def544444abc274244810b612b9"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/irons_spellbooks_evocation_rune_0_1.json"
+hash = "a0f8b21b1b38225693b26a3ec1f4ce18353121b11c46e137fbfd982648921883"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/irons_spellbooks_fire_rune_0_1.json"
+hash = "34519243b02de771b4b4ce55b38a60d54236354b1a2c880aa3b4cc365df7a13c"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/irons_spellbooks_frosted_helve_0_1.json"
+hash = "b6ec8813980bdb89c8177bc5c4c1863fa3416c24e30788840ba5b2526b565ac7"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/irons_spellbooks_holy_rune_0_1.json"
+hash = "28286a22e3d233e1f7e958fdb9d8c3b8ee0e2c639877b807c2a7cd7941e5f034"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/irons_spellbooks_ice_rune_0_1.json"
+hash = "bef61c4ee56f623e25f32ba9862edc790aa0276a834eb15236ab3b8813b8fe49"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/irons_spellbooks_ice_venom_vial_0_1.json"
+hash = "6041649a7af9244ab374453a216da0cf2a1b9956f009e9973cc540295a26d6d5"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/irons_spellbooks_lightning_rune_0_1.json"
+hash = "9a25e56141b54b1ee6bf51b62492f76e4a0341cdb2d3890d0dc5d7a6538b9949"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/irons_spellbooks_magic_cloth_1_3.json"
+hash = "a1c1fa2983d7ed809b3f6f9c459ff84b00641bf942d6ce8c8ce6596f508ba4be"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/irons_spellbooks_mithril_ingot_0_1.json"
+hash = "95b1a65fbf366f2194f12572f47922e8e473353b72c275e784067348fd96e087"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/irons_spellbooks_nature_rune_0_1.json"
+hash = "a592631e7954e12c73b4563f5d42d5093cf76a5bf07ef65df914201d019ce4fb"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/irons_spellbooks_pyrium_ingot_0_1.json"
+hash = "837f78b48957ca6e5406f145bfb74e440c6531574d1badceb661c15470f0d3ad"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/minecraft_amethyst_shard_0_1.json"
+hash = "50a13dd966b462a6cae12f9c2702c39f25e6069208ea3ddc23dd74b5c82cb5b5"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/minecraft_carved_pumpkin_0_1.json"
+hash = "1727f0bc1b8613a52c88a4673b2ab7ee740c4aba582b391b58536c7287367f31"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/minecraft_crimson_planks_0_1.json"
+hash = "285bb40022b2864fe4b935a12d941cc64a45525215095cc2bb8a632a4931ccca"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/minecraft_feather_0_1.json"
+hash = "33cf53636eca4111641190524b5d6e3b05c47f3378951d56c45116555075c87a"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/minecraft_gold_ingot_0_1.json"
+hash = "34411b875154e9059bd1b7749244daa15d664d9eca54e322e326e5a2749b70d0"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/minecraft_hay_block_1_2.json"
+hash = "714a331b947ef0a1b077e14da0d909b5484e69c7da3fe593349e899965cd173a"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/minecraft_leather_1_3.json"
+hash = "49c176dda1380b41e80bb10f42e59bfbd3b2115d527a674f61da7dbfb8c0163a"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/irons_spellbooks/minecraft_netherite_scrap_0_2.json"
+hash = "ee78ca755cc01a9820d2c23dfa83973c3bd12fd0142315831aef668354ee6d0c"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/iceandfire_silver_ingot_0_1.json"
+hash = "aec96f2876d4fff31ae04543ddf5cf125471599c11317b20b304752dada897aa"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/magistuarmory_hilt_0_1.json"
+hash = "499573a244972431a8e66109f9e13e9c7a9590e2500b11147d00fcc50a2a7b07"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/magistuarmory_lamellar_rows_1_2.json"
+hash = "80567bc26b9f64ed76d71095f14a490a3e15e79bc3a9a5cb9481aef05c1ae73b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/magistuarmory_lamellar_rows_1_3.json"
+hash = "de6dcfa0250caf96acc3c39a7c633da275ebf82684bbd8c89ed6fb5dbc78f344"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/magistuarmory_leather_strip_1_2.json"
+hash = "e463a10f9e49f730328b81d939ca2973b82f53249ac404a4c6147cd5bdad610b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/magistuarmory_leather_strip_1_3.json"
+hash = "09b1eaadcf80906bc185191382f3dbdf89f1d69fe76b4611a5cea7d17f1b07db"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/magistuarmory_pole_0_1.json"
+hash = "50582c0bc543b0eb6ec3f065c3b0c3c72e0e03c6912e27669be4c6f95c825163"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/magistuarmory_small_steel_plate_0_1.json"
+hash = "16d272988b28f3cf733cbd1a216d5bc3cabf0907b3657c905c32380fd34ad66b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/magistuarmory_steel_chainmail_1_3.json"
+hash = "8e136a7e774f4081b452ca9c501d03811d9f27221977b306021732cfeca2a39b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/magistuarmory_steel_ingot_0_1.json"
+hash = "d3f9ea31d175ca17bb4d095cd6a4fd97e5933fb634ffd88a93aebb7a133a72f3"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/magistuarmory_steel_ingot_1_2.json"
+hash = "36ac755f2dbea3e76d291f13d29b523191b642022bdb2d18b34b569ce1d90898"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/magistuarmory_steel_ingot_1_3.json"
+hash = "2d4ccb2cf3fb82885c59fa315493bdcc84cc7c7171b77f7678ef576ad91d83e4"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/magistuarmory_steel_nugget_0_1.json"
+hash = "4b6a62371f6645684b73d3d68b6722110e2d060046f291268a3856d3569ac5b1"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/magistuarmory_steel_plate_0_1.json"
+hash = "e4d1d82ad4ab007590ea7c30282e5762b61ca3407e60a66659fc1472cb7bef26"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/magistuarmory_steel_plate_1_2.json"
+hash = "4186dbd5a5a6c03d1b832624bdf21d61e40ee4fb810931d0386d4b999a239d07"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/magistuarmory_steel_plate_1_3.json"
+hash = "f69d9c50c1df436aa8d74d40fbf7f7e22b6dd25ae092b14d7853dde7c5064a71"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/magistuarmory_woolen_fabric_0_1.json"
+hash = "12f719c9046cbf9021f7a52c2297b9fd876aaee68cfdc2f4c0d0d40120ac0c29"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/magistuarmory_woolen_fabric_1_2.json"
+hash = "8fa84390f8adf9e3c08fb2ff8e50dd8ecdae2be7c22df9746e907cae205ae285"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/magistuarmory_woolen_fabric_1_3.json"
+hash = "5086f6e787cb8c5402a343e847184b9088ff5ef3da9b3607e82ff17d30d4a8e3"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/minecraft_allium_1_3.json"
+hash = "ae586df8b346c5e1e5b5ae20547feddc5176e3acf09385c57d89434b42132d12"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/minecraft_blaze_powder_0_1.json"
+hash = "63899b71dc911388ffd0fa61638d9231330be8a330ff133fea51c257da24daa0"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/minecraft_cobblestone_0_1.json"
+hash = "0aff218eec132ab62c862585ac16e884d9565de026529313359373a07629164d"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/minecraft_copper_ingot_0_1.json"
+hash = "8c54ae2918b0de006d610756b010a339c5f1162eea5abcac50546a96f8bc28fb"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/minecraft_diamond_0_1.json"
+hash = "90eb297bccaf6b5887a8cf8d383162b9e3e5f7447effc49c8f20a41b6ed2188d"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/minecraft_feather_0_1.json"
+hash = "836a521cf73e621836fe74f8ec6a55328f7e29a5e05b173ea88cca67e6e95590"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/minecraft_gold_ingot_0_1.json"
+hash = "b2602811318d7f2fa4b38fdea0484a434585a8cc946adb1e71c2fdcd2250fbf5"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/minecraft_iron_ingot_0_1.json"
+hash = "649aa2233a5b735d567a8e1b569c2a46a3a0c74e9b8a2e46487a10964fdb4d52"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/minecraft_iron_nugget_0_2.json"
+hash = "05c51cec6b5436b3cedd4d7535888f18657403a94bb919831827a105632d11f4"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/minecraft_iron_nugget_1_3.json"
+hash = "cdc5cdbd469cbaca65f4930854cb74ddf6877b8228987ca3f110bf1b042c77c3"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/minecraft_leather_1_3.json"
+hash = "3356fe650e928ed9462f70297a517698dcea2cc27bb4461a7f82387773c1a00f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/minecraft_netherite_scrap_0_2.json"
+hash = "eebcd36b08aac32c6c43c1d7e25166294221aa8f00681ec4df96c986ed5f6c9f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/magistuarmory/minecraft_oak_planks_0_1.json"
+hash = "684264ddf46b625a268b8b7135081e9f797b35d4f4852309ca22da44a5117659"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/mowziesmobs/minecraft_bamboo_0_1.json"
+hash = "3dc14e9d779a2893669eee36bde6ee14f41a5551f90ce5ce90b41e1a5a7e46df"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/mowziesmobs/minecraft_emerald_0_1.json"
+hash = "da20af9dd8fa027d116452052a6c13253cac6311eb7813e320c3b58f410cb4da"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/mowziesmobs/minecraft_flint_0_1.json"
+hash = "dea3960fe42ac95411b117a66b295f908b8093aa0ff6d47b82e9b5822a9d6d4d"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/mowziesmobs/minecraft_gold_ingot_0_1.json"
+hash = "d2dfb893f7f87c88b4c97616ca0e45dd5cb13793aeb6c970db4112176d34c563"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/mowziesmobs/minecraft_iron_ingot_0_1.json"
+hash = "c3f81644501a9e858d99ef5b834492173907c740bde9971bf9a5bf04c45108cd"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/mowziesmobs/mowziesmobs_naga_fang_0_1.json"
+hash = "60e779d42a8a855ceb97930787474e8a85864c9f0107fa3acdedf3a6dbe0e2ee"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/simplyswords/minecraft_diamond_0_1.json"
+hash = "e2230124dadd21cd19813a20770e9063b7003012bd042a9a8192f137d3dd59b6"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/simplyswords/minecraft_gold_ingot_0_1.json"
+hash = "dbc505b3acffe0b092d97d2827a9d71ba9ea0e2074c8286f601cdb9a31474baa"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/simplyswords/minecraft_iron_ingot_0_1.json"
+hash = "9f5170189340f0a097d22fe92738b5fff140e2eab0bd8b4a7cbcee399977cd8b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/simplyswords/minecraft_iron_nugget_0_1.json"
+hash = "158e748cd09675b4ebcd0f8f5d567f8b0568e5e70e53cee37998fc8c3ab0fc54"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/simplyswords/minecraft_netherite_scrap_0_2.json"
+hash = "ee53ecc5d38b4ff62cc09e4c519da9fd60f4663c11f902bb4e48bb98225f5bed"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/simplyswords/minecraft_string_0_1.json"
+hash = "d6a5ee3ea2bb5d375940a997465d5eb0e5e9b86b40dbe5882c64b97ec87d05d9"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/simplyswords/simplyswords_empowered_remnant_1_1.json"
+hash = "b8c76a2cd58426c0aecb9dff40515b97b8b33367640fb3caf14a48511078967d"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/minecraft_copper_ingot_1_3.json"
+hash = "77883707e24a56ee2c298e68f1c3771bbbbf99b19c135f107fe12573f7ed28cb"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/minecraft_diamond_0_1.json"
+hash = "ced0c6ca658e5155ffecc0e64b503d7a765776bde9b6a79e124f9b64a20e9a1f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/minecraft_ender_pearl_0_1.json"
+hash = "011018b2f7fa458b54f1234598b89b3fc6dfe246d0682b1b2d459efe68d4bce1"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/minecraft_glass_0_1.json"
+hash = "9dc68e115705d2b8419600205a07342931ff314953846f5f36b498dbb109cb57"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/minecraft_gold_ingot_0_1.json"
+hash = "742d51e2a2cdf88735a7df7b9e815b51f710b9493722f1b5b5529188395eb9c1"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/minecraft_packed_ice_0_1.json"
+hash = "ea16349c802fc47b9014b1fef6311ff3f54b9e4ecc726bd32ee29ce87a737883"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/twilightforest_alpha_yeti_fur_1_3.json"
+hash = "23d0e93de675575324c3a4627eb20b249ec0e329e30325531d3add7e5c5b306d"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/twilightforest_arctic_fur_1_3.json"
+hash = "87ad6f202c5d50595c77284f3e045ab666ff21e7dab6a3ab926a0943678beb0e"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/twilightforest_fiery_blood_0_1.json"
+hash = "85220f7d25fa6b35c01ca23ae547d67fa9cc542fb0fa00526b1868cd89f21f2b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/twilightforest_fiery_ingot_0_2.json"
+hash = "d36c5899088928a1a5f4409bf351baf9b7d2f0538b14508f24ccf38295980ebe"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/twilightforest_giant_cobblestone_0_1.json"
+hash = "4a2b91833b02dfe7354e364b43b286939a188f9ad293387e33f1192d16dfd9b6"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/twilightforest_ironwood_ingot_0_1.json"
+hash = "d9361ca6148f4b75da127a9291bbc1ed9ea92983787cfbdff7f7e49163540dd8"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/twilightforest_ironwood_ingot_1_3.json"
+hash = "fdf2c835549da8adc4db0ef6d7cb22b80c6c16c2030c37e1d8df725a3090ac00"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/twilightforest_knightmetal_block_0_1.json"
+hash = "5fdd3399ab139b063f2614d744cda651ee0a2aab3e2e96d42c3642ca3de4b0f2"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/twilightforest_knightmetal_ingot_0_1.json"
+hash = "2dd8f7cd31aa781a62608637f102491c2a3d9cc1a526d3889a0c08a1f109963b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/twilightforest_knightmetal_ingot_0_2.json"
+hash = "a6306aeebc3a421d3d4e1a1923cbe99ff0042f4197eb46847c05e4f8e325bb59"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/twilightforest_naga_scale_1_3.json"
+hash = "2e40b17c405b01586193850f07e2d5234e2664bae3aa2368e1e2979c6efdeee2"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/twilightforest_raven_feather_0_1.json"
+hash = "870dcba7852f3797f529f75cd909cdce75a7619b2d24a1a8f551e97363dcf242"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/twilightforest_steeleaf_ingot_0_1.json"
+hash = "9c125c0fb99c51651b79b164e02c7714feb6c9891ae454c7564868292b0816a4"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/twilightforest_steeleaf_ingot_1_3.json"
+hash = "1219b3cd6ea396d719e34006001bf151ccafee1dd826afe994850c2b35deb71c"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/twilightforest_tanned_leather_1_2.json"
+hash = "ff22dbf05ef39b86b578f9c179adf746a8ef8ae658fd1b7c707a37e956812241"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging/twilightforest/twilightforest_tanned_leather_1_3.json"
+hash = "3ae7eaf96f1161674c6c6f97fc508758df61798812235b854c38dabbe1bf10f6"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/affinity_ring.json"
+hash = "c6a084c0e1b8917ade40ab68dae21029ccb4d2db15618d033618fed89e5fc52f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/amethyst_resonance_charm.json"
+hash = "bf158c1a760454e51767043029e5fa78cec04d9fd22f45938003bbb686b3253f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/betrayer_signet.json"
+hash = "62cf6590202904da4176dca152f6f1c564902feb641e4e29d6b6380174f138a1"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/cast_time_ring.json"
+hash = "d42bfcf4c6a87cd2e9da300e070550882000e5c0f39f44f2f2f21252b8098b8e"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/concentration_amulet.json"
+hash = "67dca4c0126bde61bad4e427e2a6fac53329ff74fb9af2b68e1638a97e2efc1d"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/conjurers_talisman.json"
+hash = "22f06d67d0b77e97f729fd4fe3b4da26172313d05cefda3cd73556fa28a2cc38"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/cooldown_ring.json"
+hash = "3c9e39d16824c65127afa4f7112d2c2489ffc95edeb67ec9d2e61b9fb3fa5901"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/emerald_stoneplate_ring.json"
+hash = "19d882319dc9e3486f93775e164aa0cafd042847b976150904d65ea015e24be0"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/enchanted_ward_amulet.json"
+hash = "e0c72677515f2460475a17a20267ea1594c4444f45d54bcba8c3f26e6a0decfb"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/expulsion_ring.json"
+hash = "97bd9afdfcecfcf9a4b9da5e741ec0d377b2c341696cb9e57eadc9e286e02b06"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/fireward_ring.json"
+hash = "a9fd3bfa3e11e46b49c51d30f2f4d9c1e3ec8a8a1ea96188e85dfecccc121e4c"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/frostward_ring.json"
+hash = "9dc9876fbf5ddad7ef928a903f0786bd309aa15e271b818b0503ccd9f46b6ab1"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/greater_conjurers_talisman.json"
+hash = "825063df62c52982c2296674b4df44a40440c4de9cefe104cfcdda02645c7af8"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/heavy_chain_necklace.json"
+hash = "3e106a6d5753d809c8c2c83d7debdeffd8678b86b59b2bab168ddc892a903f3d"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/invisibility_ring.json"
+hash = "53c401d5c0a7cd7ed2f6639bb43dffc6f91d88b39ed65588791e2af6221ad5e9"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/lurker_ring.json"
+hash = "1839735ff405a3e968ac5ade2a319bcf8a7ec959c3911cf9d7d7b41778d8b462"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/mana_ring.json"
+hash = "417439720659e972b995c7a6e921188b334d470cef68da5a5c0ea534f940e107"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/poisonward_ring.json"
+hash = "71ad80033b7c6320ce51dc6d29ec6c9bb36ebdf99d95c61b2452cf6274be4d74"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/silver_ring.json"
+hash = "395fc173024d8a40321510d7d0148d9a5f0d4da006cff20617749f0f490ad67d"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/teleportation_amulet.json"
+hash = "161c527d700b361a820352c33f3955694719e22900c02dfe6cc891d4825ce81e"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/visibility_ring.json"
+hash = "e7a3e1459f85f21048015d802be7336ac0b762b53438cb6d6ad15616e0f7957b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/wicked_bone_ring.json"
+hash = "218ed053dc72836aae982a0940bf9d2b204e13e4c9f2cff2471b2d9bcdb4409d"
 
 [[files]]
 file = "kubejs/data/minecraft/enchantment/mending.json"
@@ -402,11 +1474,19 @@ hash = "ac7f885730aa183faab68befb82359873b4a7908a025165eb1c4168382a04103"
 
 [[files]]
 file = "kubejs/server_scripts/blood_moon.js"
-hash = "6acdc18a007085180222600b61ee990232661c145a8061ff28646ed5576a2642"
+hash = "821a3ebb6a2d8672a9f8e6cb22267ba5f4234a327758f877e74a66487259e358"
+
+[[files]]
+file = "kubejs/server_scripts/blood_moon_event.js"
+hash = "399adef2cbe5128909148f68105cb227bdb5801552c93565e7fb36ce9066696e"
 
 [[files]]
 file = "kubejs/server_scripts/born_in_chaos_no_flies.js"
 hash = "3a22e786184d883c1169a5a3ef0a37929b9a8ea1a06d882f9fe234549c9e5f07"
+
+[[files]]
+file = "kubejs/server_scripts/boss_no_fly.js"
+hash = "4350fec2f1f64f89be49699292643c81b73375ec8d2608854c7c524082183a96"
 
 [[files]]
 file = "kubejs/server_scripts/class_command.js"
@@ -423,6 +1503,10 @@ hash = "b10d770debf6a945d3b6ca65fcfa4b16f34d5bb9736e4366b913d08c2bb2cbdf"
 [[files]]
 file = "kubejs/server_scripts/quest_book.js"
 hash = "45ec3b8c6bab78553b658bc7a98c32ac89334d6f02ab864d02e1c594bd27b61c"
+
+[[files]]
+file = "kubejs/server_scripts/quest_gear.js"
+hash = "4b348569dc40c3202d5d43ef65bc729df8d6b33eaa5d071b828f0d46421330f5"
 
 [[files]]
 file = "kubejs/server_scripts/zenith.js"
@@ -567,6 +1651,11 @@ hash = "93285aa5fee1b269f1cd2bb601236a69de22e92fa6c09e4e39fead26caf41e69"
 metafile = true
 
 [[files]]
+file = "mods/betterend-neoforge.pw.toml"
+hash = "e11810355fe766d8b5855b608d9f635add7f420a7aad4d8b9ee310328f3b4702"
+metafile = true
+
+[[files]]
 file = "mods/betternether-neoforge.pw.toml"
 hash = "10a5bebb4ca2e486071fedf763d708cdd40222f4008de30b4541a89cc76d3fb8"
 metafile = true
@@ -662,8 +1751,18 @@ hash = "64bdeecf2b2217fc22d5237a6bcc3b5f54a4352233040aaa0dbec4e8216f6536"
 metafile = true
 
 [[files]]
+file = "mods/deeper-and-darker-spellbooks.pw.toml"
+hash = "7c66a219b6fb84db40585c2527bea0693e8ddce427459cb4cb59e9014294a4d1"
+metafile = true
+
+[[files]]
 file = "mods/deeperdarker.pw.toml"
 hash = "eb36f829d1359aca875ea994c2b2f8fb3523ff12917a3daf52f0f63ed263d472"
+metafile = true
+
+[[files]]
+file = "mods/dive-into-the-abyss.pw.toml"
+hash = "285503fbd050f19c1351879215cbef9d077cfbf5eec3d5db3096586e2247aa68"
 metafile = true
 
 [[files]]
@@ -753,7 +1852,7 @@ metafile = true
 
 [[files]]
 file = "mods/gauntabilities-1.0.0.jar"
-hash = "a862f7573c809a3ece2670494d1ce65101fa08262d9e6ea219cc131c5cb692cc"
+hash = "2c3854758568bb4f169ae9a4ffad1c81b6a481cb5754a0752880e312e6b39271"
 
 [[files]]
 file = "mods/geckolib.pw.toml"
@@ -1078,6 +2177,11 @@ hash = "a9afe82b3d1b4975dd9f8b3272898450aeb29365678b3779059977301f88c101"
 metafile = true
 
 [[files]]
+file = "mods/twilight-endgame.pw.toml"
+hash = "3f4c1ef847e6b1bd6535b9a228ded3bb2828dd3819648664bff179c287a6961c"
+metafile = true
+
+[[files]]
 file = "mods/uranus.pw.toml"
 hash = "eeb1edabba02c007b8027168dd73fa430140d0cc8394a0d543c3936e7a9fa34d"
 metafile = true
@@ -1177,11 +2281,11 @@ hash = "d91296d19fa60f85dab51e1ab41c686cfaba815f9dbd94f558a3695d347b34f9"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/aces_spell_utils/lang/ja_jp.json"
-hash = "0338292ce91a34bd7a24a4fa233f97f74f4f2222456d32c8b57fe604cc9bbcd0"
+hash = "490a171628d5944092c6d339553ecea6c1e28133ff71314b4941025be930e18d"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/apotheosis/lang/ja_jp.json"
-hash = "ddd970243d99ad036ac3e23d47b7de7d1754495bbd602c117bcfe02ef45d35e9"
+hash = "c2b31454f49b347e52e7b1f969b5fa48ff914063736f892bf82a284910152f15"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/apotheosis/patchouli_books/apoth_chronicle/ja_jp/categories/adventure/gems.json"
@@ -1253,11 +2357,15 @@ hash = "f75a6c501e2720b8ea0a11775a42622e04f98174b7302f0b98ad8dbe37489151"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/ars_nouveau/lang/ja_jp.json"
-hash = "6bd839a4b4e62b2a0a022ffee1e62673a8c5b5c4a6ced269440e5fca7cf845a8"
+hash = "d26e416e499389226d01849772a76b7eb8207b941e6f4737296dab9f766aed4f"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/artifacts/lang/ja_jp.json"
-hash = "4fdfd02b96e7ccf390f92b7872965007612debb75f4bcdee1c8308ee5f778343"
+hash = "43be7031f3677d9d9d680c0de64c4b52e56caa5fb22f37eddb0bc320b398e519"
+
+[[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/betterend/lang/ja_jp.json"
+hash = "10c2695758f2c1d5bc9164a9e6587b34c688626b722826bb61d52b1f5a149399"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/betternether/lang/ja_jp.json"
@@ -1269,11 +2377,15 @@ hash = "8bafc76afd260858f031556f4b50d36e93408574b3e0a2f635e3323264f80376"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/cataclysm/lang/ja_jp.json"
-hash = "9eb16e34b493b054f62442fecab601d34f2606702edf779e93249381660a9c9b"
+hash = "b33566009c7d7fea5e563af48f62d0ff28ff0a6a4ec1f46cf1eddbad3c174178"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/cataclysm_spellbooks/lang/ja_jp.json"
-hash = "8e4e447056050b05520063d90c3c0296e39466dd21bed473530c16d0240087ed"
+hash = "361a363b57ac4a7cf188e72d0e5ffe61d41b9cea83ecfe24f498f8918069828b"
+
+[[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/darkermagic/lang/ja_jp.json"
+hash = "b70f399c1f5f978c12e48ba9ae646a5d0e346fff55abe007d32793e05a94146a"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/deeperdarker/lang/ja_jp.json"
@@ -1288,12 +2400,24 @@ file = "resourcepacks/claude3-ja-supplement/assets/dungeons_arise/lang/ja_jp.jso
 hash = "76b5b39b2c0f70a2ee901fbe034a993f0323bb361b911070c015aba726b4fd79"
 
 [[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/emi/lang/ja_jp.json"
+hash = "14d4b31835cf56d6c7722e776d6b212f33137ff1903ac9fa3c1070e335282740"
+
+[[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/ftbultimine/lang/ja_jp.json"
 hash = "5081e6cce31a811ac133b220dd6a9d58049cb88d8a35597383b6ca3cc52e1926"
 
 [[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/iceandfire/lang/ja_jp.json"
+hash = "90739e1c638ed79ec8b42bedbf01b10676de9c58cf5f7b94b1bafdc6cda01a87"
+
+[[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/irons_apothic/lang/ja_jp.json"
 hash = "6ae79e82c14ceb4dd276616c18b9688b707b63adb0f6af4aa8632b067329f4c7"
+
+[[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/irons_jewelry/lang/ja_jp.json"
+hash = "3abd07b5750c26d2521cf6b9b5e5e0d49880cb8df3ba05cee5bed373cf6daa8e"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/irons_lib/lang/ja_jp.json"
@@ -1301,15 +2425,23 @@ hash = "2e840fd91e679b93d9daad83e22381d3bebe2c50f1ec524d8a09c55cedc13a47"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/irons_spellbooks/lang/ja_jp.json"
-hash = "575b59c21cc5dbbd964b7c40522b1a159297ecdfc3e27e93c74d28c9c3cf98fd"
+hash = "4590b484ed677208bd8b6b95416dc0e4bc38a94bc6413e6da8f4c2f36123d946"
+
+[[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/magistuarmory/lang/ja_jp.json"
+hash = "2c27323e5bce8a381e06d7e466ebb047768ebd549362efa1f02943efc6c9367e"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/minecraft/lang/ja_jp.json"
-hash = "ce87ea4e3dea2cb02a9f42783e8a161f02147af61e3a4267d0336cfcd7b679e2"
+hash = "0e134599dfd95f2525491a112e7b66656c1da8c795341b71bc6ff450bdd3f03f"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/placebo/lang/ja_jp.json"
 hash = "770c427f2ebe2a7f63d99f43f281688c78f456fcb7d3b6b0d516c174f39d7767"
+
+[[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/puffish_attributes/lang/ja_jp.json"
+hash = "ebc68e2a741c029d35473f9aef4302d5abbc3a5481d605aa2ce5ac1ccd861557"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/simplyswords/lang/ja_jp.json"
@@ -1322,6 +2454,22 @@ hash = "8e984d694db3d7b774819d9fd7ca7b7f98a057af8edc4e3155f23261731df7f9"
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/sophisticatedbackpacks/lang/ja_jp.json"
 hash = "0948b12f701c9a8755542af57b3fa8df84e3337b091910d9ab44d4dff2399100"
+
+[[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/toms_storage/lang/ja_jp.json"
+hash = "702c05272423a58969fd53c609ff06b14400a958abeef0cdf252351e9443be8a"
+
+[[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/twilight_endgame/lang/ja_jp.json"
+hash = "8de24c4e0c2397e2a4be82893478ab8efec1ab5a44708568b42f8fbcd00b1634"
+
+[[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/twilightforest/lang/ja_jp.json"
+hash = "e6aaf8d076ea0578f09bac604374f70272ff283f7f5be4a4514a923e13b0ce93"
+
+[[files]]
+file = "resourcepacks/claude3-ja-supplement/assets/wardentools/lang/ja_jp.json"
+hash = "50d7a8a494065da4088184e6d26bb032bc05b0dbfe1c345d791df6b4d0866ff0"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/xaerobetterpvp/lang/ja_jp.json"

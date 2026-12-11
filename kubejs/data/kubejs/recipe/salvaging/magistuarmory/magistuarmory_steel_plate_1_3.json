@@ -1,0 +1,42 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "magistuarmory:cuirassier_helmet"
+    },
+    {
+      "item": "magistuarmory:gothic_boots"
+    },
+    {
+      "item": "magistuarmory:gothic_leggings"
+    },
+    {
+      "item": "magistuarmory:kastenbrust_boots"
+    },
+    {
+      "item": "magistuarmory:kastenbrust_leggings"
+    },
+    {
+      "item": "magistuarmory:knight_boots"
+    },
+    {
+      "item": "magistuarmory:knight_leggings"
+    },
+    {
+      "item": "magistuarmory:xivcenturyknight_chestplate"
+    },
+    {
+      "item": "magistuarmory:xivcenturyknight_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 3,
+      "min_count": 1,
+      "stack": {
+        "count": 1,
+        "id": "magistuarmory:steel_plate"
+      }
+    }
+  ]
+}

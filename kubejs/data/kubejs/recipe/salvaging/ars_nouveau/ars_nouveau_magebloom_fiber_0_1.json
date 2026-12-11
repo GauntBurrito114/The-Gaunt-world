@@ -1,0 +1,54 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "ars_nouveau:arcanist_boots"
+    },
+    {
+      "item": "ars_nouveau:arcanist_hood"
+    },
+    {
+      "item": "ars_nouveau:arcanist_leggings"
+    },
+    {
+      "item": "ars_nouveau:arcanist_robes"
+    },
+    {
+      "item": "ars_nouveau:battlemage_boots"
+    },
+    {
+      "item": "ars_nouveau:battlemage_hood"
+    },
+    {
+      "item": "ars_nouveau:battlemage_leggings"
+    },
+    {
+      "item": "ars_nouveau:battlemage_robes"
+    },
+    {
+      "item": "ars_nouveau:enchanters_fishing_rod"
+    },
+    {
+      "item": "ars_nouveau:sorcerer_boots"
+    },
+    {
+      "item": "ars_nouveau:sorcerer_hood"
+    },
+    {
+      "item": "ars_nouveau:sorcerer_leggings"
+    },
+    {
+      "item": "ars_nouveau:sorcerer_robes"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "ars_nouveau:magebloom_fiber"
+      }
+    }
+  ]
+}

@@ -41,5 +41,22 @@
   "enchantment.minecraft.thorns.desc": "攻撃してきた相手に、確率でダメージを返す。発動すると防具の耐久値が減る",
   "enchantment.minecraft.unbreaking.desc": "耐久値が減りにくくなる(この構成では、防具にも道具と同じ割合で効く)",
   "enchantment.minecraft.vanishing_curse.desc": "死んだとき、このアイテムは消滅する",
-  "enchantment.minecraft.wind_burst.desc": "メイスの落下攻撃を当てると、自分が上へ吹き飛ばされる"
+  "enchantment.minecraft.wind_burst.desc": "メイスの落下攻撃を当てると、自分が上へ吹き飛ばされる",
+  "attribute.name.player.block_interaction_range.desc": "ブロックを壊したり置いたりできる距離",
+  "attribute.name.player.entity_interaction_range.desc": "Mobに攻撃が届く距離。武器ごとのリーチはこの値に足される",
+  "attribute.name.generic.burning_time.desc": "燃えている時間の長さ",
+  "attribute.name.generic.explosion_knockback_resistance.desc": "爆発で吹き飛ばされにくさ",
+  "attribute.name.generic.fall_damage_multiplier.desc": "受ける落下ダメージの倍率",
+  "attribute.name.generic.safe_fall_distance.desc": "落下ダメージを受けずに落ちられる高さ",
+  "attribute.name.generic.jump_strength.desc": "ジャンプの高さ",
+  "attribute.name.generic.max_absorption.desc": "衝撃吸収(黄色のハート)の上限",
+  "attribute.name.player.mining_efficiency.desc": "適した道具で掘るときの速さ。効率強化と同じ効果",
+  "attribute.name.generic.movement_efficiency.desc": "ソウルサンドなどで足が遅くなりにくくなる",
+  "attribute.name.generic.water_movement_efficiency.desc": "水中での移動の速さ。水中歩行と同じ効果",
+  "attribute.name.generic.oxygen_bonus.desc": "水中で息が減りにくくなる。水中呼吸と同じ効果",
+  "attribute.name.player.submerged_mining_speed.desc": "水中でブロックを掘る速さ",
+  "attribute.name.generic.scale.desc": "体の大きさ",
+  "attribute.name.player.sneaking_speed.desc": "スニーク中の移動の速さ",
+  "attribute.name.generic.step_height.desc": "歩くだけで登れる段差の高さ",
+  "attribute.name.player.sweeping_damage_ratio.desc": "複数の敵にまとめて当てたとき、ダメージが減りにくくなる"
 }

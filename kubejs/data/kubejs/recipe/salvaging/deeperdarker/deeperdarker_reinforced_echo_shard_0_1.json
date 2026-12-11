@@ -1,0 +1,42 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "deeperdarker:warden_axe"
+    },
+    {
+      "item": "deeperdarker:warden_boots"
+    },
+    {
+      "item": "deeperdarker:warden_chestplate"
+    },
+    {
+      "item": "deeperdarker:warden_helmet"
+    },
+    {
+      "item": "deeperdarker:warden_hoe"
+    },
+    {
+      "item": "deeperdarker:warden_leggings"
+    },
+    {
+      "item": "deeperdarker:warden_pickaxe"
+    },
+    {
+      "item": "deeperdarker:warden_shovel"
+    },
+    {
+      "item": "deeperdarker:warden_sword"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "deeperdarker:reinforced_echo_shard"
+      }
+    }
+  ]
+}

@@ -19,5 +19,21 @@
   "kubejs.blood_moon.scheduled.blood_moon.next_night": "角笛が響く……次の夜は赤月が昇るだろう。",
   "kubejs.blood_moon.scheduled.super_blood_moon.tonight": "角笛が響く……今夜は紅蝕の月が世界を呑み込むだろう。",
   "kubejs.blood_moon.scheduled.super_blood_moon.next_night": "角笛が響く……次の夜は紅蝕の月が世界を呑み込むだろう。",
-  "accessories.slot.talisman": "タリスマン"
+  "accessories.slot.talisman": "タリスマン",
+  "kubejs.blood_moon.too_early.tier3": "まだ角笛に応える月は無い(ワールドティア 3 から)",
+  "kubejs.blood_moon.too_early.tier4": "紅蝕の月はまだ遠い(ワールドティア 4 から)",
+  "kubejs.blood_moon.bar.count": "血の月 — 残り %s 体を倒せ",
+  "kubejs.blood_moon.lord_appeared": "%s が現れた！",
+  "kubejs.blood_moon.super_lord_appeared": "紅蝕の %s が現れた！",
+  "kubejs.blood_moon.lord_left": "領主は夜明けとともに去った……",
+  "kubejs.blood_moon.ended": "血の月が沈んだ……",
+  "kubejs.blood_moon.cleared": "領主は倒れ、血の月は退いた。",
+  "kubejs.blood_moon.summon_disabled": "領主は血の月の夜にしか現れない",
+  "kubejs.blood_moon.bar.count_super": "紅蝕の月 — 残り %s 体を倒せ",
+  "kubejs.blood_moon.form_name": "%s",
+  "kubejs.blood_moon.form_name_super": "紅蝕の%s",
+  "kubejs.blood_moon.form.born_in_chaos_v1.lord_pumpkinhead": "カボチャ頭の領主",
+  "kubejs.blood_moon.form.born_in_chaos_v1.lord_pumpkinhead_withouta_horse": "馬を失った領主",
+  "kubejs.blood_moon.form.born_in_chaos_v1.lord_the_headless": "首なしの領主",
+  "kubejs.blood_moon.form.born_in_chaos_v1.lord_pumpkinhead_head": "領主の頭"
 }

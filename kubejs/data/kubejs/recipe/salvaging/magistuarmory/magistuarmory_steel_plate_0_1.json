@@ -1,0 +1,60 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "magistuarmory:armet"
+    },
+    {
+      "item": "magistuarmory:bascinet"
+    },
+    {
+      "item": "magistuarmory:gothic_chestplate"
+    },
+    {
+      "item": "magistuarmory:grand_bascinet"
+    },
+    {
+      "item": "magistuarmory:jousting_boots"
+    },
+    {
+      "item": "magistuarmory:jousting_chestplate"
+    },
+    {
+      "item": "magistuarmory:jousting_leggings"
+    },
+    {
+      "item": "magistuarmory:kastenbrust_chestplate"
+    },
+    {
+      "item": "magistuarmory:knight_chestplate"
+    },
+    {
+      "item": "magistuarmory:maximilian_boots"
+    },
+    {
+      "item": "magistuarmory:maximilian_chestplate"
+    },
+    {
+      "item": "magistuarmory:maximilian_helmet"
+    },
+    {
+      "item": "magistuarmory:maximilian_leggings"
+    },
+    {
+      "item": "magistuarmory:sallet"
+    },
+    {
+      "item": "magistuarmory:stechhelm"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "magistuarmory:steel_plate"
+      }
+    }
+  ]
+}

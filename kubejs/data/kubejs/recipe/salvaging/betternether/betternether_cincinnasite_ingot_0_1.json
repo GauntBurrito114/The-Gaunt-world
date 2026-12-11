@@ -1,0 +1,33 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "betternether:cincinnasite_axe"
+    },
+    {
+      "item": "betternether:cincinnasite_hoe"
+    },
+    {
+      "item": "betternether:cincinnasite_pickaxe"
+    },
+    {
+      "item": "betternether:cincinnasite_shears"
+    },
+    {
+      "item": "betternether:cincinnasite_shovel"
+    },
+    {
+      "item": "betternether:cincinnasite_sword"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "betternether:cincinnasite_ingot"
+      }
+    }
+  ]
+}

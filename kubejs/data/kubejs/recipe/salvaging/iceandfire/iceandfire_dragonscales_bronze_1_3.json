@@ -1,0 +1,27 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "iceandfire:armor_bronze_boots"
+    },
+    {
+      "item": "iceandfire:armor_bronze_chestplate"
+    },
+    {
+      "item": "iceandfire:armor_bronze_helmet"
+    },
+    {
+      "item": "iceandfire:armor_bronze_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 3,
+      "min_count": 1,
+      "stack": {
+        "count": 1,
+        "id": "iceandfire:dragonscales_bronze"
+      }
+    }
+  ]
+}

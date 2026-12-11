@@ -19,5 +19,21 @@
   "kubejs.blood_moon.scheduled.blood_moon.next_night": "The horn echoes... Next night, a red moon will rise.",
   "kubejs.blood_moon.scheduled.super_blood_moon.tonight": "The horn echoes... Tonight, the crimson eclipse will swallow the world.",
   "kubejs.blood_moon.scheduled.super_blood_moon.next_night": "The horn echoes... Next night, the crimson eclipse will swallow the world.",
-  "accessories.slot.talisman": "Talisman"
+  "accessories.slot.talisman": "Talisman",
+  "kubejs.blood_moon.too_early.tier3": "No moon answers the horn yet (World Tier 3+)",
+  "kubejs.blood_moon.too_early.tier4": "The crimson eclipse is still far away (World Tier 4+)",
+  "kubejs.blood_moon.bar.count": "Blood Moon — slay %s more",
+  "kubejs.blood_moon.lord_appeared": "%s has appeared!",
+  "kubejs.blood_moon.super_lord_appeared": "The Crimson %s has appeared!",
+  "kubejs.blood_moon.lord_left": "The Lord vanished with the dawn...",
+  "kubejs.blood_moon.ended": "The Blood Moon has set...",
+  "kubejs.blood_moon.cleared": "The Lord has fallen and the Blood Moon recedes.",
+  "kubejs.blood_moon.summon_disabled": "The Lord only appears on a Blood Moon night",
+  "kubejs.blood_moon.bar.count_super": "Crimson Eclipse — slay %s more",
+  "kubejs.blood_moon.form_name": "%s",
+  "kubejs.blood_moon.form_name_super": "Crimson %s",
+  "kubejs.blood_moon.form.born_in_chaos_v1.lord_pumpkinhead": "Lord Pumpkinhead",
+  "kubejs.blood_moon.form.born_in_chaos_v1.lord_pumpkinhead_withouta_horse": "Unhorsed Lord Pumpkinhead",
+  "kubejs.blood_moon.form.born_in_chaos_v1.lord_the_headless": "Lord The Headless",
+  "kubejs.blood_moon.form.born_in_chaos_v1.lord_pumpkinhead_head": "Lord Pumpkinhead's Head"
 }

@@ -1,0 +1,30 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "iceandfire:silver_axe"
+    },
+    {
+      "item": "iceandfire:silver_hoe"
+    },
+    {
+      "item": "iceandfire:silver_pickaxe"
+    },
+    {
+      "item": "iceandfire:silver_shovel"
+    },
+    {
+      "item": "iceandfire:silver_sword"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "iceandfire:silver_ingot"
+      }
+    }
+  ]
+}

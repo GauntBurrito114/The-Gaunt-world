@@ -1,0 +1,18 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "born_in_chaos_v1:nightmare_mantleofthe_night_helmet"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "born_in_chaos_v1:nightmare_stalker_skull"
+      }
+    }
+  ]
+}

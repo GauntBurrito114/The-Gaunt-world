@@ -1,0 +1,27 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "iceandfire:mountain_troll_leather_boots"
+    },
+    {
+      "item": "iceandfire:mountain_troll_leather_chestplate"
+    },
+    {
+      "item": "iceandfire:mountain_troll_leather_helmet"
+    },
+    {
+      "item": "iceandfire:mountain_troll_leather_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 3,
+      "min_count": 1,
+      "stack": {
+        "count": 1,
+        "id": "iceandfire:troll_leather_mountain"
+      }
+    }
+  ]
+}

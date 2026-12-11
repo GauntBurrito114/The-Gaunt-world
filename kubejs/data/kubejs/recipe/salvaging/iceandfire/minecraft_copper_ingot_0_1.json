@@ -1,0 +1,30 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "iceandfire:copper_axe"
+    },
+    {
+      "item": "iceandfire:copper_hoe"
+    },
+    {
+      "item": "iceandfire:copper_pickaxe"
+    },
+    {
+      "item": "iceandfire:copper_shovel"
+    },
+    {
+      "item": "iceandfire:copper_sword"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "minecraft:copper_ingot"
+      }
+    }
+  ]
+}

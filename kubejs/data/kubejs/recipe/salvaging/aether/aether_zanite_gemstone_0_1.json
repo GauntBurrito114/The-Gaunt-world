@@ -1,0 +1,123 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "aether:candy_cane_sword"
+    },
+    {
+      "item": "aether:enchanted_dart_shooter"
+    },
+    {
+      "item": "aether:flaming_sword"
+    },
+    {
+      "item": "aether:hammer_of_kingbdogz"
+    },
+    {
+      "item": "aether:holy_sword"
+    },
+    {
+      "item": "aether:lightning_sword"
+    },
+    {
+      "item": "aether:neptune_boots"
+    },
+    {
+      "item": "aether:neptune_chestplate"
+    },
+    {
+      "item": "aether:neptune_helmet"
+    },
+    {
+      "item": "aether:neptune_leggings"
+    },
+    {
+      "item": "aether:obsidian_boots"
+    },
+    {
+      "item": "aether:obsidian_chestplate"
+    },
+    {
+      "item": "aether:obsidian_helmet"
+    },
+    {
+      "item": "aether:obsidian_leggings"
+    },
+    {
+      "item": "aether:phoenix_boots"
+    },
+    {
+      "item": "aether:phoenix_bow"
+    },
+    {
+      "item": "aether:phoenix_chestplate"
+    },
+    {
+      "item": "aether:phoenix_helmet"
+    },
+    {
+      "item": "aether:phoenix_leggings"
+    },
+    {
+      "item": "aether:pig_slayer"
+    },
+    {
+      "item": "aether:sentry_boots"
+    },
+    {
+      "item": "aether:valkyrie_axe"
+    },
+    {
+      "item": "aether:valkyrie_boots"
+    },
+    {
+      "item": "aether:valkyrie_chestplate"
+    },
+    {
+      "item": "aether:valkyrie_helmet"
+    },
+    {
+      "item": "aether:valkyrie_hoe"
+    },
+    {
+      "item": "aether:valkyrie_lance"
+    },
+    {
+      "item": "aether:valkyrie_leggings"
+    },
+    {
+      "item": "aether:valkyrie_pickaxe"
+    },
+    {
+      "item": "aether:valkyrie_shovel"
+    },
+    {
+      "item": "aether:vampire_blade"
+    },
+    {
+      "item": "aether:zanite_axe"
+    },
+    {
+      "item": "aether:zanite_hoe"
+    },
+    {
+      "item": "aether:zanite_pickaxe"
+    },
+    {
+      "item": "aether:zanite_shovel"
+    },
+    {
+      "item": "aether:zanite_sword"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "aether:zanite_gemstone"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "magistuarmory:rustedbarbute"
+    },
+    {
+      "item": "magistuarmory:rustedchainmail_boots"
+    },
+    {
+      "item": "magistuarmory:rustedchainmail_chestplate"
+    },
+    {
+      "item": "magistuarmory:rustedchainmail_helmet"
+    },
+    {
+      "item": "magistuarmory:rustedchainmail_leggings"
+    },
+    {
+      "item": "magistuarmory:rustedcrusader_boots"
+    },
+    {
+      "item": "magistuarmory:rustedcrusader_chestplate"
+    },
+    {
+      "item": "magistuarmory:rustedgreathelm"
+    },
+    {
+      "item": "magistuarmory:rustedhalfarmor_chestplate"
+    },
+    {
+      "item": "magistuarmory:rustedkettlehat"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 3,
+      "min_count": 1,
+      "stack": {
+        "count": 1,
+        "id": "minecraft:iron_nugget"
+      }
+    }
+  ]
+}

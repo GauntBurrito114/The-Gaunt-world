@@ -1,0 +1,21 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "born_in_chaos_v1:nightmare_mantleofthe_night_chestplate"
+    },
+    {
+      "item": "born_in_chaos_v1:nightmare_mantleofthe_night_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 3,
+      "min_count": 1,
+      "stack": {
+        "count": 1,
+        "id": "born_in_chaos_v1:monster_skin"
+      }
+    }
+  ]
+}

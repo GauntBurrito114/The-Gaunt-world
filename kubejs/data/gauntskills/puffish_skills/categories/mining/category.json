@@ -8,6 +8,35 @@
       "item": "minecraft:iron_pickaxe"
     }
   },
-  "background": "textures/gui/advancements/backgrounds/stone.png",
-  "unlocked_by_default": true
+  "unlocked_by_default": true,
+  "background": {
+    "texture": "gauntskills:textures/gui/skilltree/bg_mining.png",
+    "width": 1400,
+    "height": 672,
+    "position": "none"
+  },
+  "colors": {
+    "connections": {
+      "locked": {
+        "fill": "#2c3042",
+        "stroke": "#0c0d14"
+      },
+      "available": {
+        "fill": "#8a92b0",
+        "stroke": "#0c0d14"
+      },
+      "affordable": {
+        "fill": "#b8c0dc",
+        "stroke": "#0c0d14"
+      },
+      "unlocked": {
+        "fill": "#ffe6a0",
+        "stroke": "#4a3410"
+      },
+      "excluded": {
+        "fill": "#401818",
+        "stroke": "#0c0d14"
+      }
+    }
+  }
 }

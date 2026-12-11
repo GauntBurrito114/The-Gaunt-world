@@ -1,0 +1,183 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "magistuarmory:bronze_ahlspiess"
+    },
+    {
+      "item": "magistuarmory:bronze_bastardsword"
+    },
+    {
+      "item": "magistuarmory:bronze_chainmorgenstern"
+    },
+    {
+      "item": "magistuarmory:bronze_chivalrylance"
+    },
+    {
+      "item": "magistuarmory:bronze_claymore"
+    },
+    {
+      "item": "magistuarmory:bronze_concavehalberd"
+    },
+    {
+      "item": "magistuarmory:bronze_estoc"
+    },
+    {
+      "item": "magistuarmory:bronze_guisarme"
+    },
+    {
+      "item": "magistuarmory:bronze_heavymace"
+    },
+    {
+      "item": "magistuarmory:bronze_heavywarhammer"
+    },
+    {
+      "item": "magistuarmory:bronze_katzbalger"
+    },
+    {
+      "item": "magistuarmory:bronze_lochaberaxe"
+    },
+    {
+      "item": "magistuarmory:bronze_lucernhammer"
+    },
+    {
+      "item": "magistuarmory:bronze_morgenstern"
+    },
+    {
+      "item": "magistuarmory:bronze_pike"
+    },
+    {
+      "item": "magistuarmory:bronze_shortsword"
+    },
+    {
+      "item": "magistuarmory:bronze_stylet"
+    },
+    {
+      "item": "magistuarmory:bronze_zweihander"
+    },
+    {
+      "item": "magistuarmory:copper_ahlspiess"
+    },
+    {
+      "item": "magistuarmory:copper_bastardsword"
+    },
+    {
+      "item": "magistuarmory:copper_chainmorgenstern"
+    },
+    {
+      "item": "magistuarmory:copper_chivalrylance"
+    },
+    {
+      "item": "magistuarmory:copper_claymore"
+    },
+    {
+      "item": "magistuarmory:copper_concavehalberd"
+    },
+    {
+      "item": "magistuarmory:copper_estoc"
+    },
+    {
+      "item": "magistuarmory:copper_flamebladedsword"
+    },
+    {
+      "item": "magistuarmory:copper_guisarme"
+    },
+    {
+      "item": "magistuarmory:copper_heavymace"
+    },
+    {
+      "item": "magistuarmory:copper_heavywarhammer"
+    },
+    {
+      "item": "magistuarmory:copper_katzbalger"
+    },
+    {
+      "item": "magistuarmory:copper_lochaberaxe"
+    },
+    {
+      "item": "magistuarmory:copper_lucernhammer"
+    },
+    {
+      "item": "magistuarmory:copper_morgenstern"
+    },
+    {
+      "item": "magistuarmory:copper_pike"
+    },
+    {
+      "item": "magistuarmory:copper_ranseur"
+    },
+    {
+      "item": "magistuarmory:copper_shortsword"
+    },
+    {
+      "item": "magistuarmory:copper_stylet"
+    },
+    {
+      "item": "magistuarmory:copper_zweihander"
+    },
+    {
+      "item": "magistuarmory:tin_ahlspiess"
+    },
+    {
+      "item": "magistuarmory:tin_bastardsword"
+    },
+    {
+      "item": "magistuarmory:tin_chainmorgenstern"
+    },
+    {
+      "item": "magistuarmory:tin_chivalrylance"
+    },
+    {
+      "item": "magistuarmory:tin_claymore"
+    },
+    {
+      "item": "magistuarmory:tin_concavehalberd"
+    },
+    {
+      "item": "magistuarmory:tin_estoc"
+    },
+    {
+      "item": "magistuarmory:tin_guisarme"
+    },
+    {
+      "item": "magistuarmory:tin_heavymace"
+    },
+    {
+      "item": "magistuarmory:tin_heavywarhammer"
+    },
+    {
+      "item": "magistuarmory:tin_katzbalger"
+    },
+    {
+      "item": "magistuarmory:tin_lochaberaxe"
+    },
+    {
+      "item": "magistuarmory:tin_lucernhammer"
+    },
+    {
+      "item": "magistuarmory:tin_morgenstern"
+    },
+    {
+      "item": "magistuarmory:tin_pike"
+    },
+    {
+      "item": "magistuarmory:tin_shortsword"
+    },
+    {
+      "item": "magistuarmory:tin_stylet"
+    },
+    {
+      "item": "magistuarmory:tin_zweihander"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "minecraft:copper_ingot"
+      }
+    }
+  ]
+}

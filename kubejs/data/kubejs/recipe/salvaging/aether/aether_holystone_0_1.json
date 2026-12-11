@@ -1,0 +1,30 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "aether:holystone_axe"
+    },
+    {
+      "item": "aether:holystone_hoe"
+    },
+    {
+      "item": "aether:holystone_pickaxe"
+    },
+    {
+      "item": "aether:holystone_shovel"
+    },
+    {
+      "item": "aether:holystone_sword"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "aether:holystone"
+      }
+    }
+  ]
+}

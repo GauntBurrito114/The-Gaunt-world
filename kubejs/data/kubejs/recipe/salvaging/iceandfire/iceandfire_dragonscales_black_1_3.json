@@ -1,0 +1,27 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "iceandfire:armor_black_boots"
+    },
+    {
+      "item": "iceandfire:armor_black_chestplate"
+    },
+    {
+      "item": "iceandfire:armor_black_helmet"
+    },
+    {
+      "item": "iceandfire:armor_black_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 3,
+      "min_count": 1,
+      "stack": {
+        "count": 1,
+        "id": "iceandfire:dragonscales_black"
+      }
+    }
+  ]
+}

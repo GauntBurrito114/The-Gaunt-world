@@ -1,0 +1,30 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "cataclysm_spellbooks:bloom_stone_chestplate"
+    },
+    {
+      "item": "cataclysm_spellbooks:bloom_stone_greaves"
+    },
+    {
+      "item": "cataclysm_spellbooks:bloom_stone_hat"
+    },
+    {
+      "item": "cataclysm_spellbooks:bloom_stone_skirt"
+    },
+    {
+      "item": "cataclysm_spellbooks:bloom_stone_staff"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "cataclysm:amethyst_crab_shell"
+      }
+    }
+  ]
+}

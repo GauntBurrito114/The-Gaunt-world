@@ -1,0 +1,27 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "cataclysm_spellbooks:engineer_boots"
+    },
+    {
+      "item": "cataclysm_spellbooks:engineer_hood"
+    },
+    {
+      "item": "cataclysm_spellbooks:engineer_leggings"
+    },
+    {
+      "item": "cataclysm_spellbooks:engineer_suit"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "cataclysm_spellbooks:technomancy_rune"
+      }
+    }
+  ]
+}

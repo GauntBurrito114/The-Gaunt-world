@@ -1,0 +1,27 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "irons_spellbooks:hellrazor"
+    },
+    {
+      "item": "irons_spellbooks:infernal_sorcerer_chestplate"
+    },
+    {
+      "item": "irons_spellbooks:legionnaire_flamberge"
+    },
+    {
+      "item": "irons_spellbooks:pyrium_staff"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "irons_spellbooks:pyrium_ingot"
+      }
+    }
+  ]
+}

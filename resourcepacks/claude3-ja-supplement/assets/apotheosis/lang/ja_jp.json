@@ -225,5 +225,7 @@
   "wave_entity.apotheosis.killer_bunny": "キラーバニー",
   "wave_entity.apotheosis.nether_herald": "ネザーの先触れ",
   "wave_entity.apotheosis.true_random_invader": "完全ランダムなApothicボス",
-  "wave_entity.apotheosis.vampiric_phantom": "吸血ファントム"
+  "wave_entity.apotheosis.vampiric_phantom": "吸血ファントム",
+  "bonus.apotheosis:twilight_fortification.desc": "ダメージを受けると、%s%%の確率でTwilight Shieldsを付与する。%s",
+  "death.attack.apotheosis:execute": "%sは%sに処された"
 }

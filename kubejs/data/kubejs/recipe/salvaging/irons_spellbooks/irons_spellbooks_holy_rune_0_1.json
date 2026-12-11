@@ -1,0 +1,27 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "irons_spellbooks:priest_boots"
+    },
+    {
+      "item": "irons_spellbooks:priest_chestplate"
+    },
+    {
+      "item": "irons_spellbooks:priest_helmet"
+    },
+    {
+      "item": "irons_spellbooks:priest_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "irons_spellbooks:holy_rune"
+      }
+    }
+  ]
+}

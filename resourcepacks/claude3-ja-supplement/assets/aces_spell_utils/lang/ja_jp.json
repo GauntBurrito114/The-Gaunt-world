@@ -31,5 +31,7 @@
   "attribute.aces_spell_utils.technomancy_spell_power": "機械魔術の威力",
   "attribute.aces_spell_utils.vigor_reap": "活力の刈り取り",
   "attribute.aces_spell_utils.vigor_reap.desc": "近接攻撃が当たると、減っている体力の一定割合を回復する",
-  "school.aces_spell_utils.ritual": "オカルト"
+  "school.aces_spell_utils.ritual": "オカルト",
+  "attribute.aces_spell_utils.technomancy_spell_power.desc": "機械魔術系統の呪文の威力を上げる",
+  "attribute.aces_spell_utils.technomancy_magic_resist.desc": "機械魔術系統の呪文から受けるダメージを減らす"
 }

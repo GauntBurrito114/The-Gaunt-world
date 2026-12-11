@@ -1,0 +1,36 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "cataclysm_spellbooks:cursium_mage_boots"
+    },
+    {
+      "item": "cataclysm_spellbooks:cursium_mage_chestplate"
+    },
+    {
+      "item": "cataclysm_spellbooks:cursium_mage_circlet"
+    },
+    {
+      "item": "cataclysm_spellbooks:cursium_mage_elytra"
+    },
+    {
+      "item": "cataclysm_spellbooks:cursium_mage_skirt"
+    },
+    {
+      "item": "cataclysm_spellbooks:soul_brazier"
+    },
+    {
+      "item": "cataclysm_spellbooks:spirit_sunderer"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "cataclysm:cursium_ingot"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "magistuarmory:chainmail_chestplate"
+    },
+    {
+      "item": "magistuarmory:chainmail_helmet"
+    },
+    {
+      "item": "magistuarmory:chainmail_leggings"
+    },
+    {
+      "item": "magistuarmory:platemail_chestplate"
+    },
+    {
+      "item": "magistuarmory:platemail_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 3,
+      "min_count": 1,
+      "stack": {
+        "count": 1,
+        "id": "magistuarmory:steel_chainmail"
+      }
+    }
+  ]
+}

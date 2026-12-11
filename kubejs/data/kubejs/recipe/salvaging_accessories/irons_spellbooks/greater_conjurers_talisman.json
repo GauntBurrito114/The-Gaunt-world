@@ -1,0 +1,34 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "irons_spellbooks:greater_conjurers_talisman"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 2,
+      "min_count": 2,
+      "stack": {
+        "count": 1,
+        "id": "irons_spellbooks:bloody_vellum"
+      }
+    },
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "irons_spellbooks:conjurers_talisman"
+      }
+    },
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "irons_spellbooks:arcane_rune"
+      }
+    }
+  ]
+}

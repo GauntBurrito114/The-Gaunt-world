@@ -1,0 +1,33 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "irons_spellbooks:pumpkin_chestplate"
+    },
+    {
+      "item": "irons_spellbooks:wizard_boots"
+    },
+    {
+      "item": "irons_spellbooks:wizard_chestplate"
+    },
+    {
+      "item": "irons_spellbooks:wizard_hat"
+    },
+    {
+      "item": "irons_spellbooks:wizard_helmet"
+    },
+    {
+      "item": "irons_spellbooks:wizard_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 3,
+      "min_count": 1,
+      "stack": {
+        "count": 1,
+        "id": "irons_spellbooks:magic_cloth"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "magistuarmory:coif"
+    },
+    {
+      "item": "magistuarmory:cuirassier_leggings"
+    },
+    {
+      "item": "magistuarmory:gambeson_chestplate"
+    },
+    {
+      "item": "magistuarmory:hood_decoration"
+    },
+    {
+      "item": "magistuarmory:pantyhose"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 3,
+      "min_count": 1,
+      "stack": {
+        "count": 1,
+        "id": "magistuarmory:woolen_fabric"
+      }
+    }
+  ]
+}

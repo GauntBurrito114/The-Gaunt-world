@@ -1,0 +1,21 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "betternether:flaming_ruby_shovel"
+    },
+    {
+      "item": "betternether:nether_ruby_shovel"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "betternether:nether_reed_stem"
+      }
+    }
+  ]
+}

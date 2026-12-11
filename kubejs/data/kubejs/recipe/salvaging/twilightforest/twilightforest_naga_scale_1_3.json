@@ -1,0 +1,21 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "twilightforest:naga_chestplate"
+    },
+    {
+      "item": "twilightforest:naga_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 3,
+      "min_count": 1,
+      "stack": {
+        "count": 1,
+        "id": "twilightforest:naga_scale"
+      }
+    }
+  ]
+}

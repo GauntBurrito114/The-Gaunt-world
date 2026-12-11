@@ -5,89 +5,309 @@
     "y": 0,
     "root": true
   },
-  "m0_0_1": {
-    "definition": "m0_0",
-    "x": 21,
-    "y": -28
+  "move1_1": {
+    "definition": "move1",
+    "x": -36,
+    "y": -66
   },
-  "m0_1_2": {
-    "definition": "m0_1",
-    "x": 26,
-    "y": -56
+  "move2_2": {
+    "definition": "move2",
+    "x": -40,
+    "y": -98
   },
-  "m0_2_3": {
-    "definition": "m0_2",
-    "x": 21,
-    "y": -84
+  "move3_3": {
+    "definition": "move3",
+    "x": -50,
+    "y": -130
   },
-  "m1_0_4": {
-    "definition": "m1_0",
-    "x": -21,
-    "y": -28
+  "move4_4": {
+    "definition": "move4",
+    "x": -65,
+    "y": -152
   },
-  "m1_1_5": {
-    "definition": "m1_1",
-    "x": -26,
-    "y": -56
+  "move5_5": {
+    "definition": "move5",
+    "x": -61,
+    "y": -188
   },
-  "m1_2_6": {
-    "definition": "m1_2",
-    "x": -21,
-    "y": -84
+  "move6_6": {
+    "definition": "move6",
+    "x": -58,
+    "y": -51
   },
-  "tip_7": {
-    "definition": "tip",
-    "x": 0,
-    "y": -118
+  "move7_7": {
+    "definition": "move7",
+    "x": -68,
+    "y": -103
   },
-  "s0_0_8": {
-    "definition": "s0_0",
-    "x": 44,
-    "y": 12
+  "move8_8": {
+    "definition": "move8",
+    "x": -95,
+    "y": -95
   },
-  "s0_1_9": {
-    "definition": "s0_1",
-    "x": 71,
-    "y": 19
+  "move9_9": {
+    "definition": "move9",
+    "x": -32,
+    "y": -198
   },
-  "s0_2_10": {
-    "definition": "s0_2",
-    "x": 99,
-    "y": 26
+  "move10_10": {
+    "definition": "move10",
+    "x": -3,
+    "y": -192
   },
-  "s1_0_11": {
-    "definition": "s1_0",
-    "x": 19,
-    "y": 42
+  "move11_11": {
+    "definition": "move11",
+    "x": -56,
+    "y": -80
   },
-  "s1_1_12": {
-    "definition": "s1_1",
-    "x": 31,
-    "y": 67
+  "move12_12": {
+    "definition": "move12",
+    "x": -27,
+    "y": -143
   },
-  "s1_2_13": {
-    "definition": "s1_2",
+  "move13_13": {
+    "definition": "move13",
+    "x": -4,
+    "y": -156
+  },
+  "fall1_14": {
+    "definition": "fall1",
+    "x": -77,
+    "y": -3
+  },
+  "fall2_15": {
+    "definition": "fall2",
+    "x": -112,
+    "y": -8
+  },
+  "fall3_16": {
+    "definition": "fall3",
+    "x": -138,
+    "y": -12
+  },
+  "fall4_17": {
+    "definition": "fall4",
+    "x": -162,
+    "y": -25
+  },
+  "fall5_18": {
+    "definition": "fall5",
+    "x": -192,
+    "y": -38
+  },
+  "fall6_19": {
+    "definition": "fall6",
+    "x": -219,
+    "y": -34
+  },
+  "fall7_20": {
+    "definition": "fall7",
+    "x": -112,
+    "y": 22
+  },
+  "fall8_21": {
+    "definition": "fall8",
+    "x": -210,
+    "y": -58
+  },
+  "fall9_22": {
+    "definition": "fall9",
+    "x": -180,
+    "y": -62
+  },
+  "fall10_23": {
+    "definition": "fall10",
+    "x": -197,
+    "y": -79
+  },
+  "step1_24": {
+    "definition": "step1",
+    "x": -52,
+    "y": 55
+  },
+  "step2_25": {
+    "definition": "step2",
+    "x": -83,
+    "y": 72
+  },
+  "swim1_26": {
+    "definition": "swim1",
+    "x": 18,
+    "y": 60
+  },
+  "swim2_27": {
+    "definition": "swim2",
+    "x": 25,
+    "y": 94
+  },
+  "swim3_28": {
+    "definition": "swim3",
+    "x": 20,
+    "y": 130
+  },
+  "swim4_29": {
+    "definition": "swim4",
+    "x": 27,
+    "y": 167
+  },
+  "swim5_30": {
+    "definition": "swim5",
+    "x": 45,
+    "y": 194
+  },
+  "swim6_31": {
+    "definition": "swim6",
+    "x": 64,
+    "y": 176
+  },
+  "swim7_32": {
+    "definition": "swim7",
+    "x": 63,
+    "y": 144
+  },
+  "swim8_33": {
+    "definition": "swim8",
+    "x": 75,
+    "y": 195
+  },
+  "swim9_34": {
+    "definition": "swim9",
+    "x": 100,
+    "y": 178
+  },
+  "swim10_35": {
+    "definition": "swim10",
+    "x": 104,
+    "y": 153
+  },
+  "swim11_36": {
+    "definition": "swim11",
+    "x": -4,
+    "y": 81
+  },
+  "swim12_37": {
+    "definition": "swim12",
+    "x": -29,
+    "y": 96
+  },
+  "swim13_38": {
+    "definition": "swim13",
+    "x": 51,
+    "y": 160
+  },
+  "swim14_39": {
+    "definition": "swim14",
+    "x": 79,
+    "y": 158
+  },
+  "swim15_40": {
+    "definition": "swim15",
+    "x": 47,
+    "y": 53
+  },
+  "luck1_41": {
+    "definition": "luck1",
+    "x": 61,
+    "y": 5
+  },
+  "luck2_42": {
+    "definition": "luck2",
+    "x": 92,
+    "y": 16
+  },
+  "luck3_43": {
+    "definition": "luck3",
+    "x": 84,
+    "y": -11
+  },
+  "luck4_44": {
+    "definition": "luck4",
+    "x": 108,
+    "y": -16
+  },
+  "move14_45": {
+    "definition": "move14",
     "x": 43,
-    "y": 92
+    "y": -51
   },
-  "s2_0_14": {
-    "definition": "s2_0",
-    "x": -19,
-    "y": 42
+  "move15_46": {
+    "definition": "move15",
+    "x": 75,
+    "y": -66
   },
-  "s2_1_15": {
-    "definition": "s2_1",
-    "x": -31,
-    "y": 67
+  "move16_47": {
+    "definition": "move16",
+    "x": 94,
+    "y": -97
   },
-  "s3_0_16": {
-    "definition": "s3_0",
-    "x": -44,
-    "y": 12
+  "move17_48": {
+    "definition": "move17",
+    "x": 119,
+    "y": -114
   },
-  "s3_1_17": {
-    "definition": "s3_1",
-    "x": -71,
-    "y": 19
+  "move18_49": {
+    "definition": "move18",
+    "x": 147,
+    "y": -131
+  },
+  "move19_50": {
+    "definition": "move19",
+    "x": 50,
+    "y": -27
+  },
+  "move20_51": {
+    "definition": "move20",
+    "x": 137,
+    "y": -153
+  },
+  "move21_52": {
+    "definition": "move21",
+    "x": 127,
+    "y": -177
+  },
+  "move22_53": {
+    "definition": "move22",
+    "x": 120,
+    "y": -79
+  },
+  "move23_54": {
+    "definition": "move23",
+    "x": 75,
+    "y": -117
+  },
+  "move24_55": {
+    "definition": "move24",
+    "x": 94,
+    "y": -126
+  },
+  "move25_56": {
+    "definition": "move25",
+    "x": 78,
+    "y": -147
+  },
+  "tip_57": {
+    "definition": "tip",
+    "x": 187,
+    "y": -108
+  },
+  "anchor0_58": {
+    "definition": "anchor0",
+    "x": -660,
+    "y": 0
+  },
+  "anchor1_59": {
+    "definition": "anchor1",
+    "x": 660,
+    "y": 0
+  },
+  "anchor2_60": {
+    "definition": "anchor2",
+    "x": 0,
+    "y": -296
+  },
+  "anchor3_61": {
+    "definition": "anchor3",
+    "x": 0,
+    "y": 296
   }
 }

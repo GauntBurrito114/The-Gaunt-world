@@ -1,0 +1,24 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "cataclysm_spellbooks:pharaoh_chestplate"
+    },
+    {
+      "item": "cataclysm_spellbooks:pharaoh_helmet"
+    },
+    {
+      "item": "cataclysm_spellbooks:pharaoh_leggings"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 3,
+      "min_count": 1,
+      "stack": {
+        "count": 1,
+        "id": "irons_spellbooks:mithril_weave"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "aether:skyroot_axe"
+    },
+    {
+      "item": "aether:skyroot_hoe"
+    },
+    {
+      "item": "aether:skyroot_pickaxe"
+    },
+    {
+      "item": "aether:skyroot_shovel"
+    },
+    {
+      "item": "aether:skyroot_sword"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "aether:skyroot_planks"
+      }
+    }
+  ]
+}

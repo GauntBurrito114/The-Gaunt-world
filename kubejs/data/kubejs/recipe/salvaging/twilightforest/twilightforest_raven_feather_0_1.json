@@ -1,0 +1,21 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "twilightforest:seeker_bow"
+    },
+    {
+      "item": "twilightforest:triple_bow"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "twilightforest:raven_feather"
+      }
+    }
+  ]
+}

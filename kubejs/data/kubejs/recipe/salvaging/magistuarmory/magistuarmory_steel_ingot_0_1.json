@@ -1,0 +1,84 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "magistuarmory:blacksmith_hammer"
+    },
+    {
+      "item": "magistuarmory:heavy_crossbow"
+    },
+    {
+      "item": "magistuarmory:pitchfork"
+    },
+    {
+      "item": "magistuarmory:steel_ahlspiess"
+    },
+    {
+      "item": "magistuarmory:steel_bastardsword"
+    },
+    {
+      "item": "magistuarmory:steel_chainmorgenstern"
+    },
+    {
+      "item": "magistuarmory:steel_chivalrylance"
+    },
+    {
+      "item": "magistuarmory:steel_claymore"
+    },
+    {
+      "item": "magistuarmory:steel_concavehalberd"
+    },
+    {
+      "item": "magistuarmory:steel_estoc"
+    },
+    {
+      "item": "magistuarmory:steel_flamebladedsword"
+    },
+    {
+      "item": "magistuarmory:steel_guisarme"
+    },
+    {
+      "item": "magistuarmory:steel_heavymace"
+    },
+    {
+      "item": "magistuarmory:steel_heavywarhammer"
+    },
+    {
+      "item": "magistuarmory:steel_katzbalger"
+    },
+    {
+      "item": "magistuarmory:steel_lochaberaxe"
+    },
+    {
+      "item": "magistuarmory:steel_lucernhammer"
+    },
+    {
+      "item": "magistuarmory:steel_morgenstern"
+    },
+    {
+      "item": "magistuarmory:steel_pike"
+    },
+    {
+      "item": "magistuarmory:steel_ranseur"
+    },
+    {
+      "item": "magistuarmory:steel_shortsword"
+    },
+    {
+      "item": "magistuarmory:steel_stylet"
+    },
+    {
+      "item": "magistuarmory:steel_zweihander"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "magistuarmory:steel_ingot"
+      }
+    }
+  ]
+}

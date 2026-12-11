@@ -1,0 +1,51 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "betternether:flaming_ruby_axe"
+    },
+    {
+      "item": "betternether:flaming_ruby_boots"
+    },
+    {
+      "item": "betternether:flaming_ruby_chestplate"
+    },
+    {
+      "item": "betternether:flaming_ruby_helmet"
+    },
+    {
+      "item": "betternether:flaming_ruby_hoe"
+    },
+    {
+      "item": "betternether:flaming_ruby_leggings"
+    },
+    {
+      "item": "betternether:flaming_ruby_pickaxe"
+    },
+    {
+      "item": "betternether:flaming_ruby_sword"
+    },
+    {
+      "item": "betternether:nether_ruby_axe"
+    },
+    {
+      "item": "betternether:nether_ruby_hoe"
+    },
+    {
+      "item": "betternether:nether_ruby_pickaxe"
+    },
+    {
+      "item": "betternether:nether_ruby_sword"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "betternether:nether_ruby"
+      }
+    }
+  ]
+}

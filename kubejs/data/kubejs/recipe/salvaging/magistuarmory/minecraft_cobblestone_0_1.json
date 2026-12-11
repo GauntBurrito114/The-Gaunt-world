@@ -1,0 +1,75 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "magistuarmory:stone_ahlspiess"
+    },
+    {
+      "item": "magistuarmory:stone_bastardsword"
+    },
+    {
+      "item": "magistuarmory:stone_chainmorgenstern"
+    },
+    {
+      "item": "magistuarmory:stone_chivalrylance"
+    },
+    {
+      "item": "magistuarmory:stone_claymore"
+    },
+    {
+      "item": "magistuarmory:stone_concavehalberd"
+    },
+    {
+      "item": "magistuarmory:stone_estoc"
+    },
+    {
+      "item": "magistuarmory:stone_flamebladedsword"
+    },
+    {
+      "item": "magistuarmory:stone_guisarme"
+    },
+    {
+      "item": "magistuarmory:stone_heavymace"
+    },
+    {
+      "item": "magistuarmory:stone_heavywarhammer"
+    },
+    {
+      "item": "magistuarmory:stone_katzbalger"
+    },
+    {
+      "item": "magistuarmory:stone_lochaberaxe"
+    },
+    {
+      "item": "magistuarmory:stone_lucernhammer"
+    },
+    {
+      "item": "magistuarmory:stone_morgenstern"
+    },
+    {
+      "item": "magistuarmory:stone_pike"
+    },
+    {
+      "item": "magistuarmory:stone_ranseur"
+    },
+    {
+      "item": "magistuarmory:stone_shortsword"
+    },
+    {
+      "item": "magistuarmory:stone_stylet"
+    },
+    {
+      "item": "magistuarmory:stone_zweihander"
+    }
+  ],
+  "outputs": [
+    {
+      "max_count": 1,
+      "min_count": 0,
+      "stack": {
+        "count": 1,
+        "id": "minecraft:cobblestone"
+      }
+    }
+  ]
+}

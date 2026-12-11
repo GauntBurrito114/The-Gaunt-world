@@ -1,7 +1,7 @@
 {
   "root": {
     "title": "採掘の基本",
-    "description": "採掘速度 +5%",
+    "description": "採掘速度 +1%",
     "icon": {
       "type": "item",
       "data": {
@@ -9,9 +9,11 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
       }
     },
     "rewards": [
@@ -19,26 +21,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "apothic_attributes:mining_speed",
-          "value": 0.05,
+          "value": 0.01,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 1.2
   },
-  "m0_0": {
-    "title": "採掘速度 +5%",
+  "spd1": {
+    "title": "採掘速度 +1%",
     "description": "採掘",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:golden_pickaxe"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
       }
     },
     "rewards": [
@@ -46,26 +51,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "apothic_attributes:mining_speed",
-          "value": 0.05,
+          "value": 0.01,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "m0_1": {
-    "title": "採掘速度 +5%",
+  "spd2": {
+    "title": "採掘速度 +1%",
     "description": "採掘",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:golden_pickaxe"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
       }
     },
     "rewards": [
@@ -73,26 +81,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "apothic_attributes:mining_speed",
-          "value": 0.05,
+          "value": 0.01,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "m0_2": {
-    "title": "採掘速度 +5%",
+  "spd3": {
+    "title": "採掘速度 +1%",
     "description": "採掘",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:golden_pickaxe"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
       }
     },
     "rewards": [
@@ -100,26 +111,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "apothic_attributes:mining_speed",
-          "value": 0.05,
+          "value": 0.01,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "m0_3": {
-    "title": "採掘速度 +5%",
+  "spd4": {
+    "title": "採掘速度 +1%",
     "description": "採掘",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:golden_pickaxe"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
       }
     },
     "rewards": [
@@ -127,26 +141,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "apothic_attributes:mining_speed",
-          "value": 0.05,
+          "value": 0.01,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "m1_0": {
-    "title": "採掘速度 +5%",
+  "spd5": {
+    "title": "採掘速度 +1%",
     "description": "採掘",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:golden_pickaxe"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
       }
     },
     "rewards": [
@@ -154,26 +171,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "apothic_attributes:mining_speed",
-          "value": 0.05,
+          "value": 0.01,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "m1_1": {
-    "title": "採掘速度 +5%",
+  "spd6": {
+    "title": "採掘速度 +1%",
     "description": "採掘",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:golden_pickaxe"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
       }
     },
     "rewards": [
@@ -181,26 +201,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "apothic_attributes:mining_speed",
-          "value": 0.05,
+          "value": 0.01,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "m1_2": {
-    "title": "採掘速度 +5%",
+  "spd7": {
+    "title": "採掘速度 +1%",
     "description": "採掘",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:golden_pickaxe"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
       }
     },
     "rewards": [
@@ -208,51 +231,419 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "apothic_attributes:mining_speed",
-          "value": 0.05,
+          "value": 0.01,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "tip": {
-    "title": "鉱脈の勘",
-    "description": "鉱石を掘ると、近く(6 ブロック)の同じ鉱石の枠が 3 秒間 壁越しに見える",
+  "spd8": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:diamond_ore"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "goal"
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
       }
     },
     "rewards": [
       {
-        "type": "puffish_skills:tag",
+        "type": "puffish_skills:attribute",
         "data": {
-          "tag": "gauntskills.vein_sense"
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
         }
       }
     ],
-    "cost": 3
+    "cost": 1,
+    "size": 0.6
   },
-  "s0_0": {
-    "title": "ブロックに届く距離 +0.25",
+  "spd9": {
+    "title": "採掘速度 +1%",
     "description": "採掘",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:stick"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd10": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd11": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd12": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd13": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd14": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd15": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd16": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd17": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd18": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd19": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd20": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "reach1": {
+    "title": "ブロックに届く距離 +1",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -260,26 +651,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "minecraft:player.block_interaction_range",
-          "value": 0.25,
+          "value": 1.0,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "s0_1": {
-    "title": "ブロックに届く距離 +0.25",
+  "reach2": {
+    "title": "ブロックに届く距離 +1",
     "description": "採掘",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:stick"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -287,26 +681,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "minecraft:player.block_interaction_range",
-          "value": 0.25,
+          "value": 1.0,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "s0_2": {
-    "title": "ブロックに届く距離 +0.25",
+  "reach3": {
+    "title": "ブロックに届く距離 +1",
     "description": "採掘",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:stick"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -314,26 +711,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "minecraft:player.block_interaction_range",
-          "value": 0.25,
+          "value": 1.0,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "s0_3": {
-    "title": "ブロックに届く距離 +0.25",
+  "reach4": {
+    "title": "ブロックに届く距離 +1",
     "description": "採掘",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:stick"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_cyan_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_cyan_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_cyan_unlocked.png"
       }
     },
     "rewards": [
@@ -341,26 +741,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "minecraft:player.block_interaction_range",
-          "value": 0.25,
+          "value": 1.0,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "s1_0": {
-    "title": "水中での採掘速度 +0.1",
+  "sub1": {
+    "title": "水中での採掘速度 +0.02",
     "description": "採掘",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:turtle_helmet"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
       }
     },
     "rewards": [
@@ -368,26 +771,29 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "minecraft:player.submerged_mining_speed",
-          "value": 0.1,
+          "value": 0.02,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "s1_1": {
-    "title": "水中での採掘速度 +0.1",
+  "sub2": {
+    "title": "水中での採掘速度 +0.02",
     "description": "採掘",
     "icon": {
-      "type": "item",
+      "type": "texture",
       "data": {
-        "item": "minecraft:turtle_helmet"
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
       }
     },
     "rewards": [
@@ -395,14 +801,825 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "minecraft:player.submerged_mining_speed",
-          "value": 0.1,
+          "value": 0.02,
           "operation": "addition"
         }
       }
     ],
-    "cost": 1
+    "cost": 1,
+    "size": 0.6
   },
-  "s1_2": {
+  "sub3": {
+    "title": "水中での採掘速度 +0.02",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.submerged_mining_speed",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "sub4": {
+    "title": "水中での採掘速度 +0.02",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.submerged_mining_speed",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "sub5": {
+    "title": "水中での採掘速度 +0.02",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.submerged_mining_speed",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "sub6": {
+    "title": "水中での採掘速度 +0.02",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.submerged_mining_speed",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "sub7": {
+    "title": "水中での採掘速度 +0.02",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.submerged_mining_speed",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "sub8": {
+    "title": "水中での採掘速度 +0.02",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.submerged_mining_speed",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "sub9": {
+    "title": "水中での採掘速度 +0.02",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.submerged_mining_speed",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "sub10": {
+    "title": "水中での採掘速度 +0.02",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_blue_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_blue_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_blue_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.submerged_mining_speed",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd21": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd22": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd23": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd24": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd25": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd26": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd27": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd28": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd29": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd30": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd31": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd32": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd33": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd34": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd35": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd36": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd37": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd38": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "spd39": {
+    "title": "採掘速度 +1%",
+    "description": "採掘",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/star_gold_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/star_gold_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/star_gold_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:mining_speed",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 0.6
+  },
+  "fortune": {
     "title": "幸運 +1",
     "description": "ドロップが増える(幸運のエンチャントと同じ)",
     "icon": {
@@ -412,9 +1629,11 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
       }
     },
     "rewards": [
@@ -427,6 +1646,119 @@
         }
       }
     ],
-    "cost": 3
+    "cost": 3,
+    "size": 1.2
+  },
+  "tip": {
+    "title": "鉱脈の勘",
+    "description": "鉱石を掘ると、近く(6 ブロック)の同じ鉱石の枠が 3 秒間 壁越しに見える",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:diamond_ore"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/ring_locked.png",
+        "available": "gauntskills:textures/gui/skilltree/ring_available.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/ring_unlocked.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "gauntskills.vein_sense"
+        }
+      }
+    ],
+    "cost": 3,
+    "size": 1.2
+  },
+  "anchor0": {
+    "title": " ",
+    "description": " ",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/blank.png",
+        "available": "gauntskills:textures/gui/skilltree/blank.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "rewards": [],
+    "cost": 1,
+    "size": 0.1
+  },
+  "anchor1": {
+    "title": " ",
+    "description": " ",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/blank.png",
+        "available": "gauntskills:textures/gui/skilltree/blank.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "rewards": [],
+    "cost": 1,
+    "size": 0.1
+  },
+  "anchor2": {
+    "title": " ",
+    "description": " ",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/blank.png",
+        "available": "gauntskills:textures/gui/skilltree/blank.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "rewards": [],
+    "cost": 1,
+    "size": 0.1
+  },
+  "anchor3": {
+    "title": " ",
+    "description": " ",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "gauntskills:textures/gui/skilltree/blank.png",
+        "available": "gauntskills:textures/gui/skilltree/blank.png",
+        "unlocked": "gauntskills:textures/gui/skilltree/blank.png"
+      }
+    },
+    "rewards": [],
+    "cost": 1,
+    "size": 0.1
   }
 }
