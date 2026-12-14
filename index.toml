@@ -14,7 +14,7 @@ hash = "fddd798cee759e403254baf2d07a96398f9e541274ff7ddd6dcb11cb0a82bc00"
 
 [[files]]
 file = "config/apotheosis/enchantments.cfg"
-hash = "8c92d7f0ceca73b7b04b2a6aa186ef52354654f01bf18cd6d031d3c665960f1f"
+hash = "86229df028052f4f1cbf1837c9e65a6845efedc1f16fb13c992eefe5e88cbefe"
 
 [[files]]
 file = "config/better-advanced-tooltips-client.toml"
@@ -51,26 +51,6 @@ hash = "7084b06f7bb6f98ad91852e6666b8b163cba2b1c683a282c2e936e2598729318"
 [[files]]
 file = "config/twilightforest-common.toml"
 hash = "668c994e8aed6a9eb2e660374301eea891f85c2fb55a999a091e88308cb950ec"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/ink_brew_epic_ink.json"
-hash = "50143026c2e23289b3fafd01f05f6ad33e51434a4772efdaa7f9d4ce3a473f70"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/ink_brew_legendary_ink.json"
-hash = "cd27d0335cd7358c92ab7d7b47c172bf5808f87ce5a3c2ec50d2d48283c2f732"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/ink_brew_rare_ink.json"
-hash = "f10c6c2e9d8c9e7a7886c5928ca2865762970dd370a07988dd70654f7fb49fd2"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/ink_brew_uncommon_ink.json"
-hash = "b0192c442a0425e471069c9825460b4634c1adb4a3afbb50e3ab46f7e93d0972"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/ink_guide.json"
-hash = "43c0f47b021cd102afe4b5ef506c7ab2796e5fe420d77fe629faee28ffceb949"
 
 [[files]]
 file = "kubejs/assets/emi/recipe/additions/jewelry_overview.json"
@@ -214,11 +194,11 @@ hash = "0491bb6b593c56f57323c1814e1ea0b0ad61c8f7ef6acc76b39c681c87154137"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "8f02536a9454fce5795a369a8978ca3650fba7ab41434bab58cf1ef0eb2e2e2e"
+hash = "40415f8f77824b7a5fb3439d3fd661715e1f5fc77a4beeff8c3b1b144a69a82d"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/ja_jp.json"
-hash = "04f676cc9beb4f29780e016c9097f6b4cac2ee1210cace9bdb1c94261a9f57e8"
+hash = "0f279399af9837c058c0fc3eed158452175d98b60d022eced20dfdc547fdf5b9"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/blood_moon_horn.json"
@@ -1657,6 +1637,10 @@ file = "kubejs/data/kubejs/recipe/salvaging_accessories/irons_spellbooks/wicked_
 hash = "218ed053dc72836aae982a0940bf9d2b204e13e4c9f2cff2471b2d9bcdb4409d"
 
 [[files]]
+file = "kubejs/data/kubejs/recipe/salvaging_relics/relics.json"
+hash = "e2624e9b9d2ac2ad01e2f1c70527217afb1c027fac9a266c33ca2aa7777163e8"
+
+[[files]]
 file = "kubejs/data/minecraft/enchantment/mending.json"
 hash = "33b7d21fe43ed73a1cdf71167c372f5944f226dae3c0246e76d43302442ca1fd"
 
@@ -2136,7 +2120,7 @@ metafile = true
 
 [[files]]
 file = "mods/gauntabilities-1.0.0.jar"
-hash = "4b7c543be6f250211568eaa9aa4d3142d79f0a93b38f06be61e85d30bc861e07"
+hash = "6f6e1b413b43e1b1cfe8308e1c24bd64ba8db869d930d7973f4cd724ca60e52c"
 
 [[files]]
 file = "mods/geckolib.pw.toml"

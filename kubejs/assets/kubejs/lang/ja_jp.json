@@ -45,13 +45,5 @@
   "enchantment.kubejs.warding_sigil": "守りの紋",
   "enchantment.kubejs.warding_sigil.desc": "魔導書を装備している間、受ける呪文のダメージが減る(1 レベルごとに 3%)。",
   "enchantment.kubejs.familiar_pact": "使い魔の契約",
-  "enchantment.kubejs.familiar_pact.desc": "魔導書を装備している間、召喚した仲間の攻撃が強くなる(1 レベルごとに +5%)。",
-  "kubejs.emi.ink_guide.0": "インクの作り方(巻物を作る巻物台で使う)",
-  "kubejs.emi.ink_guide.1": "コモンインク: 作業台で ガラス瓶 + イカスミ + 秘術のエッセンス → 1 本",
-  "kubejs.emi.ink_guide.2": "それより上のインクは錬金術の大釜で作る。大釜を 1 つ下のインク 4 本で満たし(インクの瓶で右クリック)、材料を 1 つ入れると、上のインク 2 本分になる",
-  "kubejs.emi.ink_guide.3": "・アンコモンインク: コモンインク 4 本 + 銅インゴット",
-  "kubejs.emi.ink_guide.4": "・レアインク: アンコモンインク 4 本 + 鉄インゴット",
-  "kubejs.emi.ink_guide.5": "・エピックインク: レアインク 4 本 + 金インゴット",
-  "kubejs.emi.ink_guide.6": "・レジェンダリーインク: エピックインク 4 本 + 血月の欠片",
-  "kubejs.emi.ink_guide.7": "出来たインクは空のガラス瓶で大釜を右クリックして汲む(1 回で 1 本)"
+  "enchantment.kubejs.familiar_pact.desc": "魔導書を装備している間、召喚した仲間の攻撃が強くなる(1 レベルごとに +5%)。"
 }

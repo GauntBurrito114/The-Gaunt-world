@@ -1,0 +1,219 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": [
+    {
+      "item": "relics:leafy_mantle"
+    },
+    {
+      "item": "relics:midnight_mantle"
+    },
+    {
+      "item": "relics:glitchy_mantle"
+    },
+    {
+      "item": "relics:ghostly_mantle"
+    },
+    {
+      "item": "relics:springy_boot"
+    },
+    {
+      "item": "relics:roller_skate"
+    },
+    {
+      "item": "relics:cut_glass_boot"
+    },
+    {
+      "item": "relics:kinetic_belt"
+    },
+    {
+      "item": "relics:hunting_belt"
+    },
+    {
+      "item": "relics:reflective_necklace"
+    },
+    {
+      "item": "relics:jellyfish_necklace"
+    },
+    {
+      "item": "relics:piglin_mask"
+    },
+    {
+      "item": "relics:chef_hat"
+    },
+    {
+      "item": "relics:experience_disperser"
+    },
+    {
+      "item": "relics:ring_of_the_seven_deadly_sins"
+    },
+    {
+      "item": "relics:chorus_staff"
+    },
+    {
+      "item": "relics:clot_of_time"
+    },
+    {
+      "item": "relics:rider_flute"
+    },
+    {
+      "item": "relics:sphere_of_self_sacrifice"
+    },
+    {
+      "item": "relics:shield_of_retaliation"
+    },
+    {
+      "item": "artifacts:umbrella"
+    },
+    {
+      "item": "artifacts:plastic_drinking_hat"
+    },
+    {
+      "item": "artifacts:whoopee_cushion"
+    },
+    {
+      "item": "artifacts:novelty_drinking_hat"
+    },
+    {
+      "item": "artifacts:snorkel"
+    },
+    {
+      "item": "artifacts:night_vision_goggles"
+    },
+    {
+      "item": "artifacts:villager_hat"
+    },
+    {
+      "item": "artifacts:superstitious_hat"
+    },
+    {
+      "item": "artifacts:cowboy_hat"
+    },
+    {
+      "item": "artifacts:anglers_hat"
+    },
+    {
+      "item": "artifacts:lucky_scarf"
+    },
+    {
+      "item": "artifacts:scarf_of_invisibility"
+    },
+    {
+      "item": "artifacts:cross_necklace"
+    },
+    {
+      "item": "artifacts:panic_necklace"
+    },
+    {
+      "item": "artifacts:shock_pendant"
+    },
+    {
+      "item": "artifacts:flame_pendant"
+    },
+    {
+      "item": "artifacts:thorn_pendant"
+    },
+    {
+      "item": "artifacts:charm_of_sinking"
+    },
+    {
+      "item": "artifacts:charm_of_shrinking"
+    },
+    {
+      "item": "artifacts:cloud_in_a_bottle"
+    },
+    {
+      "item": "artifacts:obsidian_skull"
+    },
+    {
+      "item": "artifacts:antidote_vessel"
+    },
+    {
+      "item": "artifacts:universal_attractor"
+    },
+    {
+      "item": "artifacts:crystal_heart"
+    },
+    {
+      "item": "artifacts:helium_flamingo"
+    },
+    {
+      "item": "artifacts:chorus_totem"
+    },
+    {
+      "item": "artifacts:warp_drive"
+    },
+    {
+      "item": "artifacts:digging_claws"
+    },
+    {
+      "item": "artifacts:feral_claws"
+    },
+    {
+      "item": "artifacts:power_glove"
+    },
+    {
+      "item": "artifacts:fire_gauntlet"
+    },
+    {
+      "item": "artifacts:pocket_piston"
+    },
+    {
+      "item": "artifacts:vampiric_glove"
+    },
+    {
+      "item": "artifacts:golden_hook"
+    },
+    {
+      "item": "artifacts:onion_ring"
+    },
+    {
+      "item": "artifacts:pickaxe_heater"
+    },
+    {
+      "item": "artifacts:withered_bracelet"
+    },
+    {
+      "item": "artifacts:bunny_hoppers"
+    },
+    {
+      "item": "artifacts:kitty_slippers"
+    },
+    {
+      "item": "artifacts:running_shoes"
+    },
+    {
+      "item": "artifacts:snowshoes"
+    },
+    {
+      "item": "artifacts:steadfast_spikes"
+    },
+    {
+      "item": "artifacts:flippers"
+    },
+    {
+      "item": "artifacts:rooted_boots"
+    },
+    {
+      "item": "artifacts:everlasting_beef"
+    },
+    {
+      "item": "artifacts:eternal_steak"
+    },
+    {
+      "item": "artifacts:aqua_dashers"
+    },
+    {
+      "item": "artifacts:strider_shoes"
+    }
+  ],
+  "outputs": [
+    {
+      "min_count": 2,
+      "max_count": 4,
+      "stack": {
+        "count": 1,
+        "id": "relics:relic_experience_bottle"
+      }
+    }
+  ]
+}
