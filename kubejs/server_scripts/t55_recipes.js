@@ -18,8 +18,8 @@ const T55_ABYSS_WEAPONS = [
   'wardentools:warden_heart',
 ]
 
-// 輝きの防具(Abyss の防具)= T5 の入り口の防具(2026-12-11 ユーザーの決定): ウォーデンの防具 + 輝きのインゴットの鍛冶。
-// 輝きのインゴットは Contagion Incarnation(T4 の条件のボス)が近くにいた人数分落とす(下)。作業台のレシピ(インゴット 5〜8 個)は消す
+// 光輝の防具(Abyss の防具)= T5 の入り口の防具(2026-12-11 ユーザーの決定): ウォーデンの防具 + 光輝のインゴットの鍛冶。
+// 光輝のインゴットは Contagion Incarnation(T4 の条件のボス)が近くにいた人数分落とす(下)。作業台のレシピ(インゴット 5〜8 個)は消す
 const T55_RADIANT_PARTS = ['helmet', 'chestplate', 'leggings', 'boots']
 const T55_RADIANCE_PER_PLAYER = 4 // 防具 1 式分
 const T55_CONTAGION_RANGE = 64 // 倒した扱い(gauntabilities のティアの条件)と同じ距離
@@ -88,7 +88,7 @@ EntityEvents.drops('minecraft:warden', event => {
   event.getDrops().removeIf(drop => String(drop.getItem().id) === 'wardentools:warden_heart')
 })
 
-// Contagion Incarnation が輝きのインゴットを落とす(元は飾りの頭だけ)。近くにいたプレイヤーの人数分
+// Contagion Incarnation が光輝のインゴットを落とす(元は飾りの頭だけ)。近くにいたプレイヤーの人数分
 EntityEvents.drops('wardentools:contagion_incarnation', event => {
   var boss = event.entity
   var players = 0

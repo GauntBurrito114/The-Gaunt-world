@@ -12,6 +12,7 @@ const QG_GEAR = {
   't3_entry': ['cataclysm:ignitium_chestplate', 'cataclysm:the_incinerator', 'iceandfire:dragonsteel_fire_chestplate', 'iceandfire:dragonsteel_fire_sword', 'cataclysm_spellbooks:ignis_spell_book', 'cataclysm_spellbooks:ignis_chestplate'],
   't4_reach': ['deeperdarker:warden_chestplate', 'deeperdarker:warden_sword', 'cataclysm:ceraunus', 'darkermagic:volume_of_the_deep', 'darkermagic:warden_mage_chestplate', 'darkermagic:whisper_staff', 'cataclysm_spellbooks:excelsius_power_chestplate', 'cataclysm_spellbooks:excelsius_resist_chestplate', 'cataclysm_spellbooks:excelsius_speed_chestplate', 'ars_nouveau:archmage_spell_book'],
   't4_entry': ['cataclysm:tidal_claws', 'cataclysm_spellbooks:abyssal_rune', 'cataclysm_spellbooks:leviathans_blessing', 'kubejs:crimson_eclipse_crystal'],
+  't5_entry': ['wardentools:radiance_cristal_helmet', 'wardentools:radiance_cristal_chestplate', 'wardentools:radiance_cristal_leggings', 'wardentools:radiance_cristal_boots'],
   't5_reach': ['betterend:aeternium_chestplate', 'betterend:aeternium_sword', 'betterend:crystalite_chestplate', 'betterend:terminite_chestplate', 'betterend:thallasium_chestplate', 'cataclysm:void_forge', 'cataclysm_spellbooks:abyssal_warlock_chestplate'],
   't5_final': ['zenith:zenith', 'gauntabilities:astral_staff'],
 }

@@ -30,7 +30,11 @@ hash = "4ce0bd34b13e7ba2848e27791707daa9245a18b62c95b22533c271fad3afc747"
 
 [[files]]
 file = "config/gauntabilities/gear.json"
-hash = "a3c167218df0a878e5a35652968c012c1618ede4488f48d1b01e0708f955b65a"
+hash = "62305fda884ca9a0ea272303ca3e153dc117ce65895cde6f2fe58cfb6de2a5ea"
+
+[[files]]
+file = "config/gauntabilities/world_tier.json"
+hash = "173a16ca3ef2a6076422dc99cef9d641aee33aef5da0e42fb1b012ae039c5838"
 
 [[files]]
 file = "config/rpgmoblevelingsystem/global_settings.json"
@@ -735,6 +739,10 @@ hash = "07a9b477088964ab95c8d80c84c5d619212d4162840053b336bea297bda0baa8"
 [[files]]
 file = "kubejs/data/kubejs/recipe/common_ink.json"
 hash = "e13208a02c933f94a3323dfb5b09ad6c7d98b16757b1f668e333f4325f1b861a"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/glowstone_from_glow_berries.json"
+hash = "2c2905c3c5ad349ea8ad44e4c2df51620697473995b95415571dcd3bc4f67724"
 
 [[files]]
 file = "kubejs/data/kubejs/recipe/salvaging/aether/aether_aechor_petal_0_1.json"
@@ -1774,11 +1782,11 @@ hash = "45ec3b8c6bab78553b658bc7a98c32ac89334d6f02ab864d02e1c594bd27b61c"
 
 [[files]]
 file = "kubejs/server_scripts/quest_gear.js"
-hash = "4b348569dc40c3202d5d43ef65bc729df8d6b33eaa5d071b828f0d46421330f5"
+hash = "b223ea79fe5503eca099bfb2640092edcdfc748d60a16247c7c85525ed983cf9"
 
 [[files]]
 file = "kubejs/server_scripts/t55_recipes.js"
-hash = "e19840c6181a652dd86345d00fc8123153c1b1b463bd22e3b5d3e5128fe79801"
+hash = "abca385f2dbf1930fe01cbdaa3f71725e2e6a778648ac38ec293a9fded279283"
 
 [[files]]
 file = "kubejs/server_scripts/test_loot_command.js"
@@ -2128,7 +2136,7 @@ metafile = true
 
 [[files]]
 file = "mods/gauntabilities-1.0.0.jar"
-hash = "cffc12fadc1f8b309678d73bd61ed666cb4fdb44c421fc58ebc280826b8508a6"
+hash = "4b7c543be6f250211568eaa9aa4d3142d79f0a93b38f06be61e85d30bc861e07"
 
 [[files]]
 file = "mods/geckolib.pw.toml"
