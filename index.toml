@@ -565,6 +565,10 @@ file = "kubejs/data/irons_apothic/gems/external/sirens_aquamarine.json"
 hash = "f84ffe73c9e5b3c63ae716f0d32906e9e40d613dd8e4cc756d914e4db9fc5666"
 
 [[files]]
+file = "kubejs/data/irons_spellbooks/recipe/alchemist_cauldron.json"
+hash = "23072d7d9c78c3d469fd1b40eecf9385c0256252e9119034c1ee2feea3bbd043"
+
+[[files]]
 file = "kubejs/data/irons_spellbooks/recipe/alchemist_cauldron/brew_epic_ink.json"
 hash = "09cf607d7455628eacacc7d1976f4ef9315d15a6c3dee378f14b0b20182ba6c8"
 
@@ -2558,7 +2562,7 @@ hash = "490a171628d5944092c6d339553ecea6c1e28133ff71314b4941025be930e18d"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/apotheosis/lang/ja_jp.json"
-hash = "c2b31454f49b347e52e7b1f969b5fa48ff914063736f892bf82a284910152f15"
+hash = "f1e1a29221c370701cc6a5c50e806486c30d2e289742df43636b3771ddf9f776"
 
 [[files]]
 file = "resourcepacks/claude3-ja-supplement/assets/apotheosis/patchouli_books/apoth_chronicle/ja_jp/categories/adventure/gems.json"

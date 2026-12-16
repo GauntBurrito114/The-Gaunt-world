@@ -1,12 +1,12 @@
 name = "claude選定鬼畜構成"
 author = "GauntBurrito114"
-version = "0.1.7"
+version = "0.1.8"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "6a8e4147c44c8c7dd87c1e2697cf34cd10c20fa03cd8756e54023d3f0d99561f"
+hash = "f8507dcd7d026034ff943afb391542cf4da44bf4f73a155e1116ce9e3be4ec53"
 
 [versions]
 minecraft = "1.21.1"
