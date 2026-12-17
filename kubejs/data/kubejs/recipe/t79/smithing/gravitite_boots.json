@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "gauntabilities:gravitite_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "aether:zanite_boots"
+  },
+  "addition": {
+    "item": "aether:enchanted_gravitite"
+  },
+  "result": {
+    "id": "aether:gravitite_boots",
+    "count": 1
+  }
+}

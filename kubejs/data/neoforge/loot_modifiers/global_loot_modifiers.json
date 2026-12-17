@@ -7,6 +7,14 @@
     "kubejs:abyss_pale_wanderer",
     "kubejs:abyss_temper",
     "kubejs:abyss_shadow",
-    "kubejs:nether_wart"
+    "kubejs:nether_wart",
+    "kubejs:t79_bronze_reward",
+    "kubejs:t79_silver_reward",
+    "kubejs:t79_gold_reward",
+    "kubejs:t79_lich_tower",
+    "kubejs:t79_labyrinth",
+    "kubejs:t79_stronghold",
+    "kubejs:t79_darktower",
+    "kubejs:t79_alpha_yeti"
   ]
 }

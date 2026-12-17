@@ -1,13 +1,13 @@
 name = "Improved Mobs"
-filename = "improvedmobs-1.21.1-1.16.0.b-neoforge.jar"
+filename = "improvedmobs-1.21.1-1.16.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/23MovWyi/versions/bgyn3PYl/improvedmobs-1.21.1-1.16.0.b-neoforge.jar"
+url = "https://cdn.modrinth.com/data/23MovWyi/versions/KVvfBlMx/improvedmobs-1.21.1-1.16.1-neoforge.jar"
 hash-format = "sha512"
-hash = "412a0672ca5e80cf9b7a62dbc0d69c6bee9d33b3a9234cd939c6dc53c43ac647e04afe4801192e4c301708f08c65f9f4da6ef203bab18f6e30bf441f776269eb"
+hash = "37acebf6210bc7ac7ae7b4771f8656d25a95fc281788a3d368b2bda03a57d5d6949a158481ae78474e950d325ab013e9a6b26e030ef003a796db247721a397bb"
 
 [update]
 [update.modrinth]
 mod-id = "23MovWyi"
-version = "bgyn3PYl"
+version = "KVvfBlMx"

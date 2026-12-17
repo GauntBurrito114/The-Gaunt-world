@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "gauntabilities:zanite_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "minecraft:diamond_boots"
+  },
+  "addition": {
+    "item": "aether:zanite_block"
+  },
+  "result": {
+    "id": "aether:zanite_boots",
+    "count": 1
+  }
+}

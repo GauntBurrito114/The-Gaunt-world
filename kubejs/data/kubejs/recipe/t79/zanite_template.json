@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ZZZ",
+    "ZDZ",
+    "ZZZ"
+  ],
+  "key": {
+    "Z": {
+      "item": "aether:zanite_gemstone"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "id": "gauntabilities:zanite_upgrade_smithing_template",
+    "count": 1
+  }
+}

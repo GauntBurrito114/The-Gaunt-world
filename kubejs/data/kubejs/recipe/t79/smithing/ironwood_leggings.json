@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "gauntabilities:ironwood_upgrade_smithing_template"
+  },
+  "base": [
+    {
+      "item": "aether:phoenix_leggings"
+    },
+    {
+      "item": "aether:obsidian_leggings"
+    }
+  ],
+  "addition": {
+    "item": "twilightforest:ironwood_ingot"
+  },
+  "result": {
+    "id": "twilightforest:ironwood_leggings",
+    "count": 1
+  }
+}

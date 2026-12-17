@@ -1,13 +1,13 @@
 name = "BetterEnd: New Dawn"
-filename = "BetterEnd-21.0.42.jar"
+filename = "BetterEnd-21.0.44.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/IcERKldh/versions/dOFc0c2U/BetterEnd-21.0.42.jar"
+url = "https://cdn.modrinth.com/data/IcERKldh/versions/mwFBZOkD/BetterEnd-21.0.44.jar"
 hash-format = "sha512"
-hash = "946d94e47582a6ae3c4ae4c7841f09929211b109775b058656e591ab3721dddc4452a24966e1b82c1f3a352371045d16ba71ee46b2857a0071600e126c4123e7"
+hash = "3d072e04b315e5eff7a0c3c6072d07158cbcbf970d455e3f77a4b595a0760f484fd56dd27f8861e6f3233cad6378dbfdfd73aec0eb2d3a28c9c236ac517bb62d"
 
 [update]
 [update.modrinth]
 mod-id = "IcERKldh"
-version = "dOFc0c2U"
+version = "mwFBZOkD"

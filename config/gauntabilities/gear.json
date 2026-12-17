@@ -1,5 +1,5 @@
 {
-  "_comment": "T53 装備とワールドティア(gauntabilities)。値は攻略チャート第 5 版の強さの目安。/worldtier reload で読み直す",
+  "_comment": "T53 装備とワールドティア(gauntabilities)。値は攻略チャート第 5 版の強さの目安。/worldtier reload で読み直す。armor の health は一式(4 部位)で足す最大体力(1 部位 health/4、T78)",
   "armor_cap": 60,
   "toughness_cap": 40,
   "spell_rarity_cap": true,
@@ -114,11 +114,6 @@
       "iceandfire:tide_teal_chestplate",
       "iceandfire:tide_teal_helmet",
       "iceandfire:tide_teal_leggings",
-      "aether:valkyrie_helmet",
-      "aether:valkyrie_chestplate",
-      "aether:valkyrie_leggings",
-      "aether:valkyrie_boots",
-      "aether:valkyrie_gloves",
       "aether:phoenix_helmet",
       "aether:phoenix_chestplate",
       "aether:phoenix_leggings",
@@ -319,34 +314,144 @@
   },
   "armor": [
     {
-      "_name": "ワルキューレ 20 → 21",
+      "_name": "T78 ① ザナイト 15 → 21・体力 +2",
+      "items": [
+        "aether:zanite_helmet",
+        "aether:zanite_chestplate",
+        "aether:zanite_leggings",
+        "aether:zanite_boots"
+      ],
+      "total": 21,
+      "health": 2
+    },
+    {
+      "_name": "T78 ② グラビタイト 20 → 23・体力 +4",
+      "items": [
+        "aether:gravitite_helmet",
+        "aether:gravitite_chestplate",
+        "aether:gravitite_leggings",
+        "aether:gravitite_boots"
+      ],
+      "total": 23,
+      "health": 4
+    },
+    {
+      "_name": "T78 ② ネプチューン 15 → 23・体力 +4",
+      "items": [
+        "aether:neptune_helmet",
+        "aether:neptune_chestplate",
+        "aether:neptune_leggings",
+        "aether:neptune_boots"
+      ],
+      "total": 23,
+      "health": 4
+    },
+    {
+      "_name": "T78 ③ ワルキューレ 20 → 25・体力 +6(段は T1)",
       "items": [
         "aether:valkyrie_helmet",
         "aether:valkyrie_chestplate",
         "aether:valkyrie_leggings",
         "aether:valkyrie_boots"
       ],
-      "total": 21
+      "total": 25,
+      "health": 6
     },
     {
-      "_name": "不死鳥 20 → 21",
+      "_name": "T78 ④ 不死鳥 20 → 28・体力 +10",
       "items": [
         "aether:phoenix_helmet",
         "aether:phoenix_chestplate",
         "aether:phoenix_leggings",
         "aether:phoenix_boots"
       ],
-      "total": 21
+      "total": 28,
+      "health": 10
     },
     {
-      "_name": "灼熱 24 → 26",
+      "_name": "T78 ④ 黒曜石 20 → 28・体力 +10(不死鳥と同じ)",
+      "items": [
+        "aether:obsidian_helmet",
+        "aether:obsidian_chestplate",
+        "aether:obsidian_leggings",
+        "aether:obsidian_boots"
+      ],
+      "total": 28,
+      "health": 10
+    },
+    {
+      "_name": "T78 ⑤ 樹鉄 16 → 30・体力 +12",
+      "items": [
+        "twilightforest:ironwood_helmet",
+        "twilightforest:ironwood_chestplate",
+        "twilightforest:ironwood_leggings",
+        "twilightforest:ironwood_boots"
+      ],
+      "total": 30,
+      "health": 12
+    },
+    {
+      "_name": "T78 ⑤ ナーガ(胸・脚だけ)13 → 22.5・体力は 1 部位 3(樹鉄の胸・脚の分)",
+      "items": [
+        "twilightforest:naga_chestplate",
+        "twilightforest:naga_leggings"
+      ],
+      "total": 22.5,
+      "health": 12
+    },
+    {
+      "_name": "T78 ⑥ 葉鋼 20 → 33・体力 +16",
+      "items": [
+        "twilightforest:steeleaf_helmet",
+        "twilightforest:steeleaf_chestplate",
+        "twilightforest:steeleaf_leggings",
+        "twilightforest:steeleaf_boots"
+      ],
+      "total": 33,
+      "health": 16
+    },
+    {
+      "_name": "T78 ⑥ ナイトメタル 20 → 33・体力 +16",
+      "items": [
+        "twilightforest:knightmetal_helmet",
+        "twilightforest:knightmetal_chestplate",
+        "twilightforest:knightmetal_leggings",
+        "twilightforest:knightmetal_boots"
+      ],
+      "total": 33,
+      "health": 16
+    },
+    {
+      "_name": "T78 ⑦ 灼熱 24 → 36・体力 +20",
       "items": [
         "twilightforest:fiery_helmet",
         "twilightforest:fiery_chestplate",
         "twilightforest:fiery_leggings",
         "twilightforest:fiery_boots"
       ],
-      "total": 26
+      "total": 36,
+      "health": 20
+    },
+    {
+      "_name": "T78 ⑦ イエティ 20 → 36・体力 +20",
+      "items": [
+        "twilightforest:yeti_helmet",
+        "twilightforest:yeti_chestplate",
+        "twilightforest:yeti_leggings",
+        "twilightforest:yeti_boots"
+      ],
+      "total": 36,
+      "health": 20
+    },
+    {
+      "_name": "T78 マクシミリアン 22 → 20(Epic Knights の上限はダイヤモンド)",
+      "items": [
+        "magistuarmory:maximilian_helmet",
+        "magistuarmory:maximilian_chestplate",
+        "magistuarmory:maximilian_leggings",
+        "magistuarmory:maximilian_boots"
+      ],
+      "total": 20
     },
     {
       "_name": "カーシウム 28 → 33",

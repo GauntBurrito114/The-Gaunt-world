@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#S#",
+    "#C#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "aether:zanite_gemstone"
+    },
+    "S": {
+      "item": "gauntabilities:valkyrie_upgrade_smithing_template"
+    },
+    "C": {
+      "item": "aether:holystone"
+    }
+  },
+  "result": {
+    "id": "gauntabilities:valkyrie_upgrade_smithing_template",
+    "count": 2
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "gauntabilities:knightmetal_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "twilightforest:ironwood_boots"
+  },
+  "addition": {
+    "item": "twilightforest:knightmetal_ingot"
+  },
+  "result": {
+    "id": "twilightforest:knightmetal_boots",
+    "count": 1
+  }
+}

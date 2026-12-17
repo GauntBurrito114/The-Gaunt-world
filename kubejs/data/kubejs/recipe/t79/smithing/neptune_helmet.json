@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "gauntabilities:neptune_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "aether:zanite_helmet"
+  },
+  "addition": {
+    "item": "minecraft:prismarine_crystals"
+  },
+  "result": {
+    "id": "aether:neptune_helmet",
+    "count": 1
+  }
+}

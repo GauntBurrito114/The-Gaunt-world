@@ -1,18 +1,13 @@
-filename = 'modernfix-neoforge-5.27.24+mc1.21.1.jar'
-name = 'ModernFix'
-side = 'both'
-x-prismlauncher-dependencies = []
-x-prismlauncher-loaders = [ 'neoforge' ]
-x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '5.27.24+mc1.21.1'
+name = "ModernFix"
+filename = "modernfix-neoforge-5.28.0+mc1.21.1.jar"
+side = "both"
 
 [download]
-hash = 'da13fa15b2c96a74a7d5f8ea94ea404c96237b97d52c9a77e7e34ac918d28c40760a68cf3897691b317d5119ab9b85035142c3624108b13dda3516c340b96131'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/nmDcB62a/versions/5HLHxQ2F/modernfix-neoforge-5.27.24%2Bmc1.21.1.jar'
+url = "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "360e6f10ca3c88c65d3a579a17990bb9a385221376948e69b07856f71400b283815b746b7e8c844a1cb53830a2bf34fb7d4f2f060fda46a8355f45b3a2b88d90"
 
+[update]
 [update.modrinth]
-mod-id = 'nmDcB62a'
-version = '5HLHxQ2F'
+mod-id = "nmDcB62a"
+version = "bxqTIGhS"

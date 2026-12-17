@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "gauntabilities:knightmetal_upgrade_smithing_template"
+  },
+  "base": [
+    {
+      "item": "twilightforest:ironwood_chestplate"
+    },
+    {
+      "item": "twilightforest:naga_chestplate"
+    }
+  ],
+  "addition": {
+    "item": "twilightforest:knightmetal_ingot"
+  },
+  "result": {
+    "id": "twilightforest:knightmetal_chestplate",
+    "count": 1
+  }
+}

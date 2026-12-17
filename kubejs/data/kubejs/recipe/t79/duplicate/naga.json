@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#S#",
+    "#C#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "twilightforest:ironwood_ingot"
+    },
+    "S": {
+      "item": "gauntabilities:naga_upgrade_smithing_template"
+    },
+    "C": {
+      "item": "twilightforest:twilight_oak_log"
+    }
+  },
+  "result": {
+    "id": "gauntabilities:naga_upgrade_smithing_template",
+    "count": 2
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "gauntabilities:ironwood_upgrade_smithing_template"
+  },
+  "base": [
+    {
+      "item": "aether:phoenix_chestplate"
+    },
+    {
+      "item": "aether:obsidian_chestplate"
+    }
+  ],
+  "addition": {
+    "item": "twilightforest:ironwood_ingot"
+  },
+  "result": {
+    "id": "twilightforest:ironwood_chestplate",
+    "count": 1
+  }
+}

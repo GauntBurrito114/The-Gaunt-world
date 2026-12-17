@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "gauntabilities:steeleaf_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "twilightforest:ironwood_boots"
+  },
+  "addition": {
+    "item": "twilightforest:steeleaf_ingot"
+  },
+  "result": {
+    "id": "twilightforest:steeleaf_boots",
+    "count": 1
+  }
+}

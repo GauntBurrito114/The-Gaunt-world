@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "gauntabilities:phoenix_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "aether:valkyrie_chestplate"
+  },
+  "addition": {
+    "item": "aether:golden_amber"
+  },
+  "result": {
+    "id": "aether:phoenix_chestplate",
+    "count": 1
+  }
+}

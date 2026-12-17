@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "gauntabilities:valkyrie_upgrade_smithing_template"
+  },
+  "base": [
+    {
+      "item": "aether:gravitite_leggings"
+    },
+    {
+      "item": "aether:neptune_leggings"
+    }
+  ],
+  "addition": {
+    "item": "aether:victory_medal"
+  },
+  "result": {
+    "id": "aether:valkyrie_leggings",
+    "count": 1
+  }
+}

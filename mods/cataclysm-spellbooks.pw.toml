@@ -1,33 +1,13 @@
-filename = 'cataclysm_spellbooks-1.1.14-1.21.jar'
-name = 'Cataclysm: Spellbooks'
-side = 'both'
-x-prismlauncher-loaders = [ 'neoforge' ]
-x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = '1.1.14-1.21'
+name = "Cataclysm: Spellbooks"
+filename = "cataclysm_spellbooks-1.1.15-1.21.jar"
+side = "both"
 
 [download]
-hash = '2559530705d56f092bf9f5427e84bcf2b0289f711d48658c123eb97d14a54c339162ea019836da49416d0e29654c2b36da823b9cd3cc7e295afdc068ed56f0a7'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/3FEg0A8D/versions/RhD1njZh/cataclysm_spellbooks-1.1.14-1.21.jar'
+url = "https://cdn.modrinth.com/data/3FEg0A8D/versions/7fmcTGwb/cataclysm_spellbooks-1.1.15-1.21.jar"
+hash-format = "sha512"
+hash = "358e87690ea1b1a341d6edfe3b0ec145acc0e668a4872e32f3c0530b466303f645fd5a572af27fca740e5ce1b9bc4c74c6e0b2ca31b08588c36dac4f46e4fa6c"
 
+[update]
 [update.modrinth]
-mod-id = '3FEg0A8D'
-version = 'RhD1njZh'
-
-[[x-prismlauncher-dependencies]]
-addonId = '7Jy4rK9m'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = 's4OWxYQQ'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = '46KJle7n'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = '7zlUOZvb'
-type = 'REQUIRED'
+mod-id = "3FEg0A8D"
+version = "7fmcTGwb"

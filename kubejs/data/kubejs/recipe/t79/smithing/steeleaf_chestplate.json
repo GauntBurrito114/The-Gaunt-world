@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "gauntabilities:steeleaf_upgrade_smithing_template"
+  },
+  "base": [
+    {
+      "item": "twilightforest:ironwood_chestplate"
+    },
+    {
+      "item": "twilightforest:naga_chestplate"
+    }
+  ],
+  "addition": {
+    "item": "twilightforest:steeleaf_ingot"
+  },
+  "result": {
+    "id": "twilightforest:steeleaf_chestplate",
+    "count": 1
+  }
+}

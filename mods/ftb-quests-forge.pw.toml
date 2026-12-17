@@ -1,13 +1,13 @@
 name = "FTB Quests (NeoForge)"
-filename = "ftb-quests-neoforge-2101.1.36.jar"
+filename = "ftb-quests-neoforge-2101.1.41.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b2ede29b98a3022c22065fbe9b1761e385a28683"
+hash = "775d2baf1de8005db76b89dc88c8de566f535729"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8885017
+file-id = 10134835
 project-id = 289412

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "gauntabilities:naga_upgrade_smithing_template"
+  },
+  "base": [
+    {
+      "item": "aether:phoenix_chestplate"
+    },
+    {
+      "item": "aether:obsidian_chestplate"
+    }
+  ],
+  "addition": {
+    "item": "twilightforest:naga_scale"
+  },
+  "result": {
+    "id": "twilightforest:naga_chestplate",
+    "count": 1
+  }
+}

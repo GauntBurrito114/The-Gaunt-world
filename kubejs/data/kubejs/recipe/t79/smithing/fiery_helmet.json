@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "gauntabilities:fiery_upgrade_smithing_template"
+  },
+  "base": [
+    {
+      "item": "twilightforest:steeleaf_helmet"
+    },
+    {
+      "item": "twilightforest:knightmetal_helmet"
+    }
+  ],
+  "addition": {
+    "item": "twilightforest:fiery_ingot"
+  },
+  "result": {
+    "id": "twilightforest:fiery_helmet",
+    "count": 1
+  }
+}

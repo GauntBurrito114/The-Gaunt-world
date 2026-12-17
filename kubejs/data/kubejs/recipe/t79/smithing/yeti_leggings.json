@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "gauntabilities:yeti_upgrade_smithing_template"
+  },
+  "base": [
+    {
+      "item": "twilightforest:steeleaf_leggings"
+    },
+    {
+      "item": "twilightforest:knightmetal_leggings"
+    }
+  ],
+  "addition": {
+    "item": "twilightforest:alpha_yeti_fur"
+  },
+  "result": {
+    "id": "twilightforest:yeti_leggings",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "apothic_enchanting",
+  "key": {
+    "B": {
+      "item": "minecraft:book"
+    },
+    "L": {
+      "item": "minecraft:breeze_rod"
+    }
+  },
+  "pattern": [
+    "B B",
+    "BLB",
+    "BBB"
+  ],
+  "result": {
+    "count": 7,
+    "id": "apothic_enchanting:leggings_tome"
+  }
+}

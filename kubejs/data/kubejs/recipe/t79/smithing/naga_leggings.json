@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "gauntabilities:naga_upgrade_smithing_template"
+  },
+  "base": [
+    {
+      "item": "aether:phoenix_leggings"
+    },
+    {
+      "item": "aether:obsidian_leggings"
+    }
+  ],
+  "addition": {
+    "item": "twilightforest:naga_scale"
+  },
+  "result": {
+    "id": "twilightforest:naga_leggings",
+    "count": 1
+  }
+}
