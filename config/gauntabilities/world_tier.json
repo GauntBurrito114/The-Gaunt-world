@@ -67,6 +67,9 @@
   "player_scaled_bosses": ["aether:sun_spirit", "aether:valkyrie_queen", "mowziesmobs:ferrous_wroughtnaut", "twilight_endgame:ruler_of_the_land", "irons_spellbooks:dead_king", "twilightforest:naga", "twilightforest:lich", "twilightforest:minoshroom", "twilightforest:hydra", "twilightforest:knight_phantom", "twilightforest:ur_ghast", "twilightforest:alpha_yeti", "twilightforest:snow_queen"],
   "_boss_damage": "ボスごとの倍率(2026-12-16 T53)。taken = 受けるダメージ(0.3 なら体力 3.3 倍と同じ)、dealt = 与えるダメージ。黄昏の森のボスは RML のレベルが付かない(mobs_list_settings の banned)ので、ここで段に合わせる",
   "boss_damage": {
+    "aether:slider": {"dealt": 3.5},
+    "aether:valkyrie_queen": {"dealt": 1.6},
+    "aether:sun_spirit": {"dealt": 1.6},
     "twilight_endgame:ruler_of_the_land": {"dealt": 1.2},
     "twilightforest:naga": {"taken": 0.6, "dealt": 3},
     "twilightforest:lich": {"taken": 0.5, "dealt": 1.0},

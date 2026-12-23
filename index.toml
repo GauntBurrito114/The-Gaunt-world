@@ -34,7 +34,7 @@ hash = "6b5cd9ee0d43e8ef2dfa686e4da646d99f0e8f56f870d11e26b46870130794af"
 
 [[files]]
 file = "config/gauntabilities/world_tier.json"
-hash = "6c898f3688e0e1b78d58cf734fadbc35d20f0c18ecfde327eacb3490e4e5f17c"
+hash = "5d296e76d3a4fe369c767e79caeb71effaa74dcb6b531ce178b9f9f9d37146a3"
 
 [[files]]
 file = "config/rpgmoblevelingsystem/global_settings.json"
@@ -2588,7 +2588,7 @@ metafile = true
 
 [[files]]
 file = "mods/gauntabilities-1.0.0.jar"
-hash = "d260c77f708deb176f23d6691c36a6d0e2259236887dc49e114887755c33cc73"
+hash = "48bbb76f024993f22440abd4298368f5fe82087f73d73d5842639d9aa05e83da"
 
 [[files]]
 file = "mods/geckolib.pw.toml"
