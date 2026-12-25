@@ -1,0 +1,13 @@
+{
+  "_comment1": "claude4 (2026-10-04): ユーザーの決定で、リコールの消費マナを 100 → 10、待ち時間を 300 → 150 秒にした",
+  "_comment2": "消費マナ = (基本 100 + 1 x (レベル - 1)) x mana_cost_multiplier。最大レベル 1 なので 100 x 0.1 = 10",
+  "_comment3": "詠唱時間 (4 秒) は呪文の中の固定値で、ここでは変えられない",
+  "irons_spellbooks:enabled": true,
+  "irons_spellbooks:mana_cost_multiplier": 0.1,
+  "irons_spellbooks:max_level": 1,
+  "irons_spellbooks:cooldown_in_seconds": 150.0,
+  "irons_spellbooks:allow_crafting": true,
+  "irons_spellbooks:power_multiplier": 1.0,
+  "irons_spellbooks:school": "irons_spellbooks:ender",
+  "irons_spellbooks:min_rarity": "uncommon"
+}

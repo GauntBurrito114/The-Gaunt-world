@@ -37,6 +37,38 @@ file = "config/gauntabilities/world_tier.json"
 hash = "5d296e76d3a4fe369c767e79caeb71effaa74dcb6b531ce178b9f9f9d37146a3"
 
 [[files]]
+file = "config/irons_spellbooks-server.toml"
+hash = "1d618d70b7d47df189c243af25d847120b168ac9a6c0c15e031ca8c43c364bb1"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/global_config.json"
+hash = "2524da85a2a098205e3cbb3658cf12ef4b3d5bd9f126374cd6091eeb02419ce9"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/blight.json"
+hash = "f0257af571ce8d4a22e1f6bccbc2167b0cb3f4b9677b7de50f79524e6aa22bed"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/frostwave.json"
+hash = "dfae9c08116263b9891980a3e63ce5caae61adda57aea07e4346883860b10cc8"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/heat_surge.json"
+hash = "a476c7e656cde9d7dcc01a55ad35a3a4028e012a4351067398c866e34e839d86"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/recall.json"
+hash = "d67d851d1761eb07f341cce9d6ea80fc3aeea105bc2a9e50d012987626ee61c3"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/root.json"
+hash = "a359c9bd492ebac5d8cb2f174b73548aff0e8e6d83341f2357e3fca5f81e2033"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/slow.json"
+hash = "10cc7a9bd866a9a7284f40fd66065d00d8a484ecf636a78a06e1a416ddf72563"
+
+[[files]]
 file = "config/rpgmoblevelingsystem/global_settings.json"
 hash = "eeed3e3edbf05d34bc6c89180d49610e28cb8e042d243a7c74d31adb6807b0ae"
 
@@ -2588,7 +2620,7 @@ metafile = true
 
 [[files]]
 file = "mods/gauntabilities-1.0.0.jar"
-hash = "48bbb76f024993f22440abd4298368f5fe82087f73d73d5842639d9aa05e83da"
+hash = "52e1ef1922b2d9803539563591394a7eba4896728cdca05999f2532c7439f71d"
 
 [[files]]
 file = "mods/geckolib.pw.toml"
